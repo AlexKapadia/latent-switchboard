@@ -19,6 +19,7 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - 2026-12-27: "in the authors make sure Claude is included; I do not want to lie to people." Intent: full honesty about AI involvement. Plan: (a) the repository README and CITATION file name Claude (Anthropic) as the AI system that carried out most of the work under Alex's direction; (b) the paper carries a prominent title-page note and a detailed "Author contributions and use of AI tools" statement saying exactly what Claude did; (c) before the paper stage, the reference checker confirms the current authorship policies of arXiv and the target venues. To my knowledge these do not allow an AI system as a named author, which would conflict with "publishable"; if that is confirmed, Claude appears in the note and statement, not the formal author list, and the point goes into `reviews/needs_human.md` for Alex to decide.
 - 2026-12-27: "the whole point is you research and try and make a framework that works." The aim is the best working framework we can build, informed by where published attempts failed. Method: a development phase on development data to make it work, then a frozen confirmatory test on held-out tasks. Honest reporting still applies.
 - 2026-12-27: "do all of our own experiments also and there are other datasets you can try with." Every reported number comes from our own runs. Use more datasets than the brief names; the pre-registration separates primary datasets (per hypothesis) from robustness datasets.
+- 2026-12-27: Alex named his inspiration: "The Economics of Intelligence" (Imas, Koh and Legg, Google DeepMind, 2026; he recalled it as "Automating Intelligence") and its "supercooperative AI" regime. He wants it used as background and motivation ("to help get to super coordination"). Topic `t10_econ_coordination` added to the review. The paper's Introduction uses it as motivation, with claims limited to what our study actually tests (the routing step of one supervisor system).
 
 ## Done
 
@@ -33,7 +34,8 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 ## In progress
 
 - Data engineer A (brief `briefs/stage3_data_eventlogs.md`): BPI 2012, sepsis and traffic fines are on disk; BPI 2017 and the rest were pending when the session restarted. Resumed.
-- Testbed engineer (brief `briefs/stage4_testbed.md`): system built; pilot on training templates running as a background process (`runs/pilot/run.log`); local models downloaded (about 35 GB in `~/.ollama`). Resumed after the restart.
+- Reviewer `t10_econ_coordination`: reading the primary documents behind Alex's inspiration.
+- Testbed engineer (brief `briefs/stage4_testbed.md`): system built; task counts cut to 27 (model choice) and 54 (main runs) to stay near four hours; pilot on training templates running as a background process (`runs/pilot/run.log`); local models downloaded (about 35 GB in `~/.ollama`). Resumed after the restart.
 
 ## Next
 
