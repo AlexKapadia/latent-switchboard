@@ -171,6 +171,21 @@ What was known when this was written: dataset counts and the trivial baselines i
 - **Baselines at the same prefix:** acting-agent sequence (order-1 Markov surprise), Mahalanobis distance of the mean text embedding, text length of the prefix, random, and the learned comparator of section 8. "Number of steps so far" is constant at a fixed k and is reported for whole runs only, as context.
 - **Verdict:** as in section 9. In addition, a supervised probe on the same prefix (logistic regression on mean text embeddings, trained on training-room outcomes) is reported as a reference for how much outcome signal the first k steps contain at all. It is not one of the baselines the score must beat, because it uses failure labels and the score does not.
 
+### 12.2 Readings of section 9 fixed in code on 2026-12-27, before any test-split result existed
+
+The decision rules were implemented in `src/eventjepa/stats.py` and `scripts/aggregate.py` before any confirmatory run. Writing them as code showed places where section 9 could be read in two ways. The readings below are the ones implemented. Each is the stricter of the available readings unless stated. The full list of sixteen is in `reports/stats_notes.md`.
+
+- **Ceiling:** H1's time criterion is declared unreachable if the mean or the median routing share of wall-clock time is under 5%. The median for M is taken over tasks, with repeats averaged within task first.
+- **Holm:** applied on top of each stated bound in H1, H3 and H4, using two-sided bootstrap p-values (t-test p-values for H3 and H4). This is stricter than the bounds alone. Every report also says what the verdict would be without it.
+- **H1 combination:** supported if success is non-inferior and the time criterion is met; not supported if success is inferior or the time criterion is not met; otherwise inconclusive.
+- **H2:** tasks are weighted by their number of scored decisions; the verdict uses offline rows from the learned router alone, with no fallback to the LLM. Live accuracy is shown beside it.
+- **H3, H4:** the paired t-interval over the five seeds decides (it is the wider one and matches the power statement). A cell with a void seed does not pass.
+- **H5:** "exceeds the best trivial baseline's" is read as: the paired 95% interval of the difference in within-task AUROC is above zero against each trivial baseline at the same prefix. The scrambled-order control passes if the mean paired difference, scrambled minus intact, has an interval above zero.
+- **H5, what can downgrade the verdict:** only our own testbed results (failed runs and misrouted steps), as section 9 says. **AFTraj-2K cannot change the verdict:** it has only 7 tasks with both a success and a natural failure, and its injected failures are edited copies of safe runs. It is reported as description only. (Section 9 named "the secondary dataset" as able to downgrade; this narrows that, and is recorded here before any model was fitted to AFTraj-2K.)
+- **H5, added sensitivity analysis:** tasks of one room share puzzles, so an interval from resampling tasks may be too narrow. The within-task AUROC is also reported with a bootstrap over rooms. If the room-level interval includes 0.5, the verdict is at most "partly supported".
+- **H0:** a "partly supported" H2 does not count as support.
+- **H3 secondary analysis over test cases:** confirmatory runs store per-prefix predictions so that this bootstrap can be computed.
+
 ## Deviations
 
 Recorded as they occur, with reasons. None of these was made after seeing a result it could affect.
