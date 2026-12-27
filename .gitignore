@@ -1,6 +1,10 @@
 # raw data and run artefacts are never committed
 data/*
 !data/README.md
+!data/checksums.sha256
+!data/checksums_traces.sha256
+!data/TRACES.md
+!data/stats/
 runs/
 # python
 .venv/
