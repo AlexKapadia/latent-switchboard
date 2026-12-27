@@ -155,9 +155,21 @@ To be completed after the ceiling check and before any router is trained or any 
 - Headroom check result:
 - H1 time margin M (half of the median routing share):
 - Step cap; repeats per task; number of test tasks; pilot variances; achievable non-inferiority margin at 80% power:
-- H5 prefix length k:
+- H5 prefix length k: at most 4; the value is chosen on development data and entered here at the freeze (see 12.1).
 - Sentence-embedding model:
 - Frozen final configurations (`configs/final/`), hashes and git commit:
+
+### 12.1 H5 design on MAADBench-Full, fixed on 2026-12-27 before any model saw the traces
+
+What was known when this was written: dataset counts and the trivial baselines in `data/TRACES.md` (for example, "the failed run has fewer steps" gives a within-task AUROC of 0.807 over whole runs). No learned model had been fitted to any trace.
+
+- **Split:** by room, with rooms that share a clue problem kept together, so that no clue problem occurs on two sides. File `configs/splits/maadbench.json`, written by `scripts/make_trace_splits.py` (seed 20261227), which reads no outcome. One linked set holds 85 of the 100 livecodebench rooms and cannot be divided; it is placed in the test split. Result: 69 rooms train (58 gsm-hard, 11 livecodebench), 16 validation (12, 4), 115 test (30, 85). The test split is therefore mostly livecodebench and the training split mostly gsm-hard. This is a harder test than a random split of rooms and is reported as such.
+- **Unit of analysis:** the task is clue domain by room by model by tool condition; its repeats differ in temperature. Pairs are runs of one task with different outcomes.
+- **Inputs:** the placeholder steps that the benchmark's checker inserted are removed (they act as failure labels). The `notes` field is never a model input.
+- **Prefix:** the score uses the first k steps only, with k at most 4, because step 5 of a one-puzzle room states the outcome. k is chosen on development data.
+- **Primary analysis:** all test tasks with mixed outcomes. **Sensitivity analyses, pre-specified:** (a) excluding runs in which a model call timed out; (b) per clue domain; (c) per worker model.
+- **Baselines at the same prefix:** acting-agent sequence (order-1 Markov surprise), Mahalanobis distance of the mean text embedding, text length of the prefix, random, and the learned comparator of section 8. "Number of steps so far" is constant at a fixed k and is reported for whole runs only, as context.
+- **Verdict:** as in section 9. In addition, a supervised probe on the same prefix (logistic regression on mean text embeddings, trained on training-room outcomes) is reported as a reference for how much outcome signal the first k steps contain at all. It is not one of the baselines the score must beat, because it uses failure labels and the score does not.
 
 ## Deviations
 
