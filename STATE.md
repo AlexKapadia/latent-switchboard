@@ -20,6 +20,7 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - 2026-12-27: "the whole point is you research and try and make a framework that works." The aim is the best working framework we can build, informed by where published attempts failed. Method: a development phase on development data to make it work, then a frozen confirmatory test on held-out tasks. Honest reporting still applies.
 - 2026-12-27: "do all of our own experiments also and there are other datasets you can try with." Every reported number comes from our own runs. Use more datasets than the brief names; the pre-registration separates primary datasets (per hypothesis) from robustness datasets.
 - 2026-12-27: Alex named his inspiration: "The Economics of Intelligence" (Imas, Koh and Legg, Google DeepMind, 2026; he recalled it as "Automating Intelligence") and its "supercooperative AI" regime. He wants it used as background and motivation ("to help get to super coordination"). Topic `t10_econ_coordination` added to the review. The paper's Introduction uses it as motivation, with claims limited to what our study actually tests (the routing step of one supervisor system).
+- 2026-12-27: Alex judged the test data "nowhere near enough". Standing rule from now on: test on large, established data for every hypothesis. Done so far: `PREREGISTRATION.md` 12.3 (extended event-log evaluation with more logs and two label-rich tasks, fixed before any test result); a data engineer is obtaining the extra logs; a scout is vetting a second task benchmark and larger public trace sets.
 
 ## Done
 
@@ -30,14 +31,16 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - Stage 2, Phase 1: `PREREGISTRATION.md` committed (843000d).
 - Stage 3A: event logs (BPI 2012, BPI 2017, Sepsis, Traffic Fines) obtained, verified against 4TU's published checksums, labelled and split; counts match the published tables. Deviations 8 to 10 recorded. `results/TEST_ACCESS.md` started.
 - Literature topic t10 (economics of coordination): matrix now 549 records, 212 read in full.
+- Stage 9 code: `src/eventjepa/stats.py` and `scripts/aggregate.py` implement the section 9 decision rules (70 tests), written before any confirmatory result; readings fixed in `PREREGISTRATION.md` 12.2.
 - Stage 3B: public agent traces downloaded, pinned, converted (manager reran 35 tests and the statistics).
 - Free tools installed: Tectonic, elan (Lean), Ollama, Poppler.
 
 ## In progress
 
 - Testbed engineer (brief `briefs/stage4_testbed.md`): system built; pilot on training templates running (`runs/pilot/run.log`); task counts cut to 27 per model (model choice) and 54 (main runs) to stay near four hours. No ceiling or headroom figure yet.
+- Extended event-log data engineer (brief `briefs/stage3c_data_eventlogs_extended.md`): more and larger logs, next-activity and remaining-time tasks for every log.
+- Agent-data scout (brief `briefs/stage3d_scout_agent_data.md`): second benchmark for H1 and H2, larger trace sets for H5, logged routing decisions.
 - H5 monitoring engineer (brief `briefs/stage7_h5_monitoring.md`): JEPA prediction-error score on the first k steps of MAADBench-Full runs, development rooms only. Design and split fixed in `PREREGISTRATION.md` 12.1 beforehand.
-- Statistics engineer (brief `briefs/stage9_statistics.md`): `src/eventjepa/stats.py` and `scripts/aggregate.py`, implementing the section 9 decision rules in code before any confirmatory result exists.
 - References engineer (brief `briefs/stage12_references.md`): `paper/refs.bib`, `scripts/check_refs.py`, `make refs`.
 - Event-log experiment engineer (brief `briefs/stage6_eventlog_experiments.md`): all arms, search and five-seed runs on training and validation data only (H3, H4). CPU only, so the GPU stays free for the pilot's timings.
 
