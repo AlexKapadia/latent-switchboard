@@ -1,0 +1,201 @@
+{
+  "dataset": "bpic2017",
+  "cases": 31509,
+  "events": 1202267,
+  "activities": 26,
+  "resources": 149,
+  "events_without_resource": 0,
+  "first_event": "2016-01-01T09:51:15.304000+00:00",
+  "last_event": "2017-02-01T14:11:03.499000+00:00",
+  "case_length": {
+    "q0": 10.0,
+    "q25": 25.0,
+    "q50": 35.0,
+    "q75": 47.0,
+    "q90": 60.0,
+    "q99": 93.0,
+    "q100": 180.0
+  },
+  "case_duration_days": {
+    "q0": 0.002,
+    "q25": 11.325,
+    "q50": 19.088,
+    "q75": 31.496,
+    "q90": 35.055,
+    "q99": 59.465,
+    "q100": 286.072
+  },
+  "split": {
+    "val_start": "2016-08-04T13:12:03.903000+00:00",
+    "test_start": "2016-10-10T07:28:00.723000+00:00",
+    "test_end": "2016-12-14T21:20:41.113000+00:00",
+    "first_month": null,
+    "last_month": "2017-01",
+    "max_days": 47.81,
+    "max_days_source": "published",
+    "max_days_from_search": 47.8614,
+    "train_plus_val_pool_from_search": 21408,
+    "cases_total": 31509,
+    "cases_after_outlier_months": 31497,
+    "removed_starts_too_early": 0,
+    "removed_ends_too_late": 12,
+    "removed_too_long": 1022,
+    "removed_starts_in_final_window": 1169,
+    "dropped_overlaps_validation": 1961,
+    "train": 15162,
+    "val": 4281,
+    "test": 7902,
+    "train_plus_val_pool": 21404,
+    "test_cases_started_before_test_start": 2040,
+    "test_cases_running_past_test_end": 1754
+  },
+  "tasks": {
+    "accepted": {
+      "cases": 31413,
+      "positive_share": 0.4072,
+      "published_cases_and_share": [
+        31413,
+        0.41
+      ],
+      "unlabelled_cases": 96,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 7.0,
+        "q25": 22.0,
+        "q50": 31.0,
+        "q75": 43.0,
+        "q90": 56.0,
+        "q99": 89.0,
+        "q100": 175.0
+      },
+      "splits": {
+        "train": {
+          "cases": 15162,
+          "positive_cases": 6488,
+          "prefixes": 530781,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 151,
+            "0.1": 1516,
+            "1": 15162
+          }
+        },
+        "val": {
+          "cases": 4281,
+          "positive_cases": 2051,
+          "prefixes": 139946,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 42,
+            "0.1": 428,
+            "1": 4281
+          }
+        },
+        "test": {
+          "cases": 7087,
+          "positive_cases": 2928,
+          "prefixes": 203965,
+          "labelled_cases_without_usable_prefix": 802
+        }
+      }
+    },
+    "refused": {
+      "cases": 31413,
+      "positive_share": 0.1184,
+      "published_cases_and_share": [
+        31413,
+        0.12
+      ],
+      "unlabelled_cases": 96,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 7.0,
+        "q25": 22.0,
+        "q50": 31.0,
+        "q75": 43.0,
+        "q90": 56.0,
+        "q99": 89.0,
+        "q100": 175.0
+      },
+      "splits": {
+        "train": {
+          "cases": 15162,
+          "positive_cases": 1835,
+          "prefixes": 530781,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 151,
+            "0.1": 1516,
+            "1": 15162
+          }
+        },
+        "val": {
+          "cases": 4281,
+          "positive_cases": 524,
+          "prefixes": 139946,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 42,
+            "0.1": 428,
+            "1": 4281
+          }
+        },
+        "test": {
+          "cases": 7087,
+          "positive_cases": 951,
+          "prefixes": 203965,
+          "labelled_cases_without_usable_prefix": 802
+        }
+      }
+    },
+    "cancelled": {
+      "cases": 31413,
+      "positive_share": 0.4744,
+      "published_cases_and_share": [
+        31413,
+        0.47
+      ],
+      "unlabelled_cases": 96,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 7.0,
+        "q25": 22.0,
+        "q50": 31.0,
+        "q75": 43.0,
+        "q90": 56.0,
+        "q99": 89.0,
+        "q100": 175.0
+      },
+      "splits": {
+        "train": {
+          "cases": 15162,
+          "positive_cases": 6839,
+          "prefixes": 530781,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 151,
+            "0.1": 1516,
+            "1": 15162
+          }
+        },
+        "val": {
+          "cases": 4281,
+          "positive_cases": 1706,
+          "prefixes": 139946,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 42,
+            "0.1": 428,
+            "1": 4281
+          }
+        },
+        "test": {
+          "cases": 7087,
+          "positive_cases": 3208,
+          "prefixes": 203965,
+          "labelled_cases_without_usable_prefix": 802
+        }
+      }
+    }
+  }
+}

@@ -14,6 +14,8 @@ import numpy as np
 import pandas as pd
 import torch
 
+from .xes import read_xes
+
 COLUMNS = ["case_id", "activity", "resource", "timestamp"]
 PAD_ID = 0
 UNK_ID = 1
@@ -98,23 +100,16 @@ def make_synthetic_log(
 def load_xes(path, outcome_attribute: str | None = None, positive_value=None) -> pd.DataFrame:
     """Read an XES file into the canonical frame.
 
-    ``outcome_attribute`` names a trace attribute (without the ``case:`` prefix pm4py
-    adds); the outcome is 1 where it equals ``positive_value``. A missing resource, or a
-    log with no resource attribute, becomes ``"<missing>"``.
+    ``outcome_attribute`` names a trace attribute; the outcome is 1 where it equals
+    ``positive_value``. A missing resource becomes ``"<missing>"``.
     """
-    import pm4py  # slow import, and prints a banner
-
-    raw = pm4py.read_xes(str(path), return_legacy_log_object=False)
-    out = pd.DataFrame(
-        {
-            "case_id": raw["case:concept:name"],
-            "activity": raw["concept:name"],
-            "resource": raw["org:resource"] if "org:resource" in raw.columns else MISSING,
-            "timestamp": raw["time:timestamp"],
-        }
-    )
+    wanted = [outcome_attribute] if outcome_attribute is not None else []
+    out = read_xes(path, case_attributes=wanted)
     if outcome_attribute is not None:
-        out["outcome"] = (raw[f"case:{outcome_attribute}"] == positive_value).astype(int)
+        values = out[f"case:{outcome_attribute}"]
+        if values.isna().all():
+            raise ValueError(f"{path}: no trace has the attribute {outcome_attribute!r}")
+        out["outcome"] = (values == positive_value).astype(int)
     return canonicalise(out)
 
 

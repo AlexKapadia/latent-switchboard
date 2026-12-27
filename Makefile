@@ -1,4 +1,4 @@
-.PHONY: all test smoke experiments figures lean refs paper
+.PHONY: all data test smoke experiments figures lean refs paper
 
 all: test smoke experiments figures lean refs paper
 
@@ -10,6 +10,11 @@ smoke:
 	rm -f runs/smoke/results.jsonl runs/smoke/train_log.jsonl
 	uv run python scripts/run_experiment.py --config configs/smoke.yaml
 	uv run python scripts/check_smoke.py
+
+# Downloads what is missing, verifies every checksum, then writes data/processed/ and data/stats/.
+data:
+	uv run python scripts/download_data.py bpic2012 bpic2017 sepsis traffic_fines
+	uv run python scripts/data_stats.py
 
 experiments:
 	@echo "not implemented yet (Stage 7)"; exit 1
