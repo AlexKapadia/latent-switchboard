@@ -1,0 +1,23 @@
+# raw data and run artefacts are never committed
+data/*
+!data/README.md
+runs/
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# lean
+lean/.lake/
+# latex build artefacts
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+# os
+.DS_Store
