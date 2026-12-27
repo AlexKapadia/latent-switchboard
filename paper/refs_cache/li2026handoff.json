@@ -1,0 +1,575 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2605.19140": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2605.19140v1</id>\n    <title>Learning to Hand Off: Provably Convergent Workflow Learning under Interface Constraints</title>\n    <updated>2026-05-18T21:48:02Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.19140v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2605.19140v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>We study workflow learning in a setting where specialized agents hand off control through a shared artifact, each agent observes only a local function of that artifact and its own private state, and no centralized learner accesses joint trajectories -- the operating regime of multi-agent LLM pipelines that span organizational, vendor, or trust boundaries. We formalize this regime as an interface-constrained semi-Markov decision process (IC-SMDP), whose decision epochs occur at handoff times, and design IC-$Q$, an asynchronous decentralized $Q$-learning algorithm in which cross-agent coordination at every handoff is exactly one scalar. Our main result is a finite-sample bound for neural IC-$Q$ that decomposes into three independently controllable error sources: neural function-approximation error, interface representation gap, and a mixing-time residual, under the random option-duration discount. Establishing this bound requires lifting the approximate information state (AIS) framework from single-agent primitive-step MDPs to multi-agent SMDPs and controlling Markovian noise under random duration, neither of which has been done in prior work. To our knowledge this is the first finite-sample guarantee for neural $Q$-learning under decentralized partial observability. Four experiments: a controlled synthetic IC-SMDP that validates the bound term-by-term, multi-LLM mathematical reasoning, multi-agent routing, and multi-agent CPU programming, show that IC-$Q$ matches a centralized oracle without any agent observing joint trajectories, with each of the three error sources scaling along its corresponding axis as the bound predicts.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-05-18T21:48:02Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Jiayu Li</name>\n    </author>\n    <author>\n      <name>Enpei Zhang</name>\n    </author>\n    <author>\n      <name>Dawei Zhou</name>\n    </author>\n    <author>\n      <name>Elynn Chen</name>\n    </author>\n    <author>\n      <name>Yujun Yan</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Learning+to+Hand+Off%3A+Provably+Convergent+Workflow+Learning+under+Interface+Constraints&query.author=Jiayu+Li&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 307513,
+   "items": [
+    {
+     "DOI": "10.1609/aaai.v35i9.16941",
+     "title": [
+      "Learning Model-Based Privacy Protection under Budget Constraints"
+     ],
+     "author": [
+      {
+       "given": "Junyuan",
+       "family": "Hong",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Haotao",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhangyang",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jiayu",
+       "family": "Zhou",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Proceedings of the AAAI Conference on Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        5,
+        18
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        5,
+        18
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.eswa.2024.124017",
+     "title": [
+      "Mixed experience sampling for off-policy reinforcement learning"
+     ],
+     "author": [
+      {
+       "given": "Jiayu",
+       "family": "Yu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jingyao",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8081-4498",
+       "authenticated-orcid": false,
+       "given": "Shuai",
+       "family": "Lü",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shuai",
+       "family": "Han",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Expert Systems with Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        10
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tifs.2026.3655513",
+     "title": [
+      "EndPCA: Ensemble Defense With Provably Convergent Aggregation Against Poisoning Attacks in Federated Learning"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-3003-8902",
+       "authenticated-orcid": false,
+       "given": "Mingyue",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0004-9123-4036",
+       "authenticated-orcid": false,
+       "given": "Chenyu",
+       "family": "Hu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2227-9896",
+       "authenticated-orcid": false,
+       "given": "Xuelian",
+       "family": "Cao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0445-0573",
+       "authenticated-orcid": false,
+       "given": "Atul",
+       "family": "Sajjanhar",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8610-9936",
+       "authenticated-orcid": false,
+       "given": "Zheng",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5109-9547",
+       "authenticated-orcid": false,
+       "given": "Muneeb Ul",
+       "family": "Hassan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-1087-226X",
+       "authenticated-orcid": false,
+       "given": "Zhi",
+       "family": "Jin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4327-1807",
+       "authenticated-orcid": false,
+       "given": "Jialong",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Information Forensics and Security"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.23919/ccc58697.2023.10240068",
+     "title": [
+      "Self-Detection and Comprehensive Learning-Based BRO for Cloud Workflow Scheduling Under Budget Constraints"
+     ],
+     "author": [
+      {
+       "given": "Luzhi",
+       "family": "Tian",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Huifang",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jingwei",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hongyu",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Senchun",
+       "family": "Chai",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yuanqing",
+       "family": "Xia",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2023 42nd Chinese Control Conference (CCC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        7,
+        24
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        7,
+        24
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        6,
+        15
+       ]
+      ]
+     },
+     "DOI": "10.1145/3717823.3718174",
+     "type": "proceedings-article",
+     "title": [
+      "Provably Learning a Multi-head Attention Layer"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9450-3332",
+       "authenticated-orcid": false,
+       "given": "Sitan",
+       "family": "Chen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4604-0468",
+       "authenticated-orcid": false,
+       "given": "Yuanzhi",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        6,
+        15
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 57th Annual ACM Symposium on Theory of Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        6,
+        15
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.52202/085713-3904",
+     "title": [
+      "Learning to Reason under Off-Policy Guidance"
+     ],
+     "author": [
+      {
+       "given": "Jianhao",
+       "family": "Yan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yafu",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zican",
+       "family": "Hu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhi",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ganqu",
+       "family": "Cui",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaoye",
+       "family": "Qu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yu",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yue",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Advances in Neural Information Processing Systems 38"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

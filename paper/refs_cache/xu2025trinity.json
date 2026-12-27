@@ -1,0 +1,414 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2512.04695": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2512.04695v3</id>\n    <title>TRINITY: An Evolved LLM Coordinator</title>\n    <updated>2026-04-27T04:31:24Z</updated>\n    <link href=\"https://arxiv.org/abs/2512.04695v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2512.04695v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Combining diverse foundation models is promising, but weight-merging is limited by mismatched architectures and closed APIs. Trinity addresses this with a lightweight coordinator that orchestrates collaboration among large language models (LLMs). The coordinator, comprising a compact language model (approximately $0.6$B parameters) and a lightweight head (approximately $10$K parameters), is optimized with an evolutionary strategy for efficient and adaptive delegation. Trinity processes queries over multiple turns, where at each turn the coordinator assigns one of three roles (Thinker, Worker, or Verifier) to a selected LLM, effectively offloading complex skill acquisition from the coordinator itself. Experiments show that Trinity consistently outperforms individual models and existing methods across coding, math, reasoning, and domain knowledge tasks, and generalizes robustly to out-of-distribution tasks. On standard benchmarks, Trinity achieves state-of-the-art results, including a score of 86.2% on LiveCodeBench. Theoretical and empirical analyses identify two main factors behind this performance: (1) the coordinator's hidden-state representations provide rich contextualization of inputs, and (2) under high dimensionality and strict budget constraints, the separable Covariance Matrix Adaptation Evolution Strategy offers advantages over reinforcement learning, imitation learning, and random search by exploiting potential block-epsilon-separability.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-12-04T11:45:21Z</published>\n    <ns1:comment>To appear at the 14th International Conference on Learning Representation (ICLR 2026)</ns1:comment>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Jinglue Xu</name>\n    </author>\n    <author>\n      <name>Qi Sun</name>\n    </author>\n    <author>\n      <name>Peter Schwendeman</name>\n    </author>\n    <author>\n      <name>Stefan Nielsen</name>\n    </author>\n    <author>\n      <name>Edoardo Cetin</name>\n    </author>\n    <author>\n      <name>Yujin Tang</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=TRINITY%3A+An+Evolved+LLM+Coordinator&query.author=Jinglue+Xu&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 1936,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-981-95-8597-7_5",
+     "type": "book-chapter",
+     "title": [
+      "Toward Scalable, Robust, and Open-Ended LLM-EC Integration"
+     ],
+     "author": [
+      {
+       "given": "Hitoshi",
+       "family": "Iba",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "João E.",
+       "family": "Batista",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jinglue",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        4
+       ]
+      ]
+     },
+     "container-title": [
+      "Natural Computing Series",
+      "Large Language Models and Evolutionary Computation"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.65109/tggd8549",
+     "title": [
+      "SAT: Sequential Agent Tuning for Coordinator-Free Plug-and-Play Multi-LLM Training with Monotonic Improvement Guarantees"
+     ],
+     "author": [
+      {
+       "given": "Yi",
+       "family": "Xie",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yangyang",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yi",
+       "family": "Fan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bo",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        10
+       ]
+      ]
+     },
+     "DOI": "10.1145/3815598.3815608",
+     "type": "proceedings-article",
+     "title": [
+      "(Perlin) Noise as AI coordinator"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0009-7562-4989",
+       "authenticated-orcid": false,
+       "given": "Kaijie",
+       "family": "Xu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0663-7347",
+       "authenticated-orcid": false,
+       "given": "Clark",
+       "family": "Verbrugge",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        9
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 21st International Conference on the Foundations of Digital Games"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1063/1.5117804",
+     "title": [
+      "Trinity of strangeon matter"
+     ],
+     "author": [
+      {
+       "given": "Renxin",
+       "family": "Xu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "AIP Conference Proceedings",
+      "XIAMEN-CUSTIPEN WORKSHOP ON THE EQUATION OF STATE OF DENSE NEUTRON-RICH MATTER IN THE ERA OF GRAVITATIONAL WAVE ASTRONOMY"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1117/12.471890",
+     "title": [
+      "Application of PSD in a plumb line coordinator"
+     ],
+     "author": [
+      {
+       "given": "Yunfei",
+       "family": "Xu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Min",
+       "family": "Jin",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hongbo",
+       "family": "Cai",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Xiangdong",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "SPIE Proceedings",
+      "Advanced Materials and Devices for Sensing and Imaging"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2002,
+        9,
+        18
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2002,
+        9,
+        18
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "DOI": "10.15212/bioi-2023-0003",
+     "type": "journal-article",
+     "title": [
+      "RUNX3: A Location-oriented Genome Coordinator"
+     ],
+     "author": [
+      {
+       "given": "Tianshu",
+       "family": "Xu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yancan",
+       "family": "Liang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhiquan",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zixian",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "container-title": [
+      "BIO Integration"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://proceedings.iclr.cc/paper_files/paper/2026/hash/727658ad24ba28e02dffd379bdc69448-Abstract-Conference.html": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n<title>Trinity: An Evolved LLM Coordinator</title>\n<meta name=\"citation_title\" content=\"Trinity: An Evolved LLM Coordinator\">\n<meta name=\"citation_author\" content=\"Xu, Jinglue\">\n<meta name=\"citation_author\" content=\"Sun, Qi\">\n<meta name=\"citation_author\" content=\"Schwendeman, Peter\">\n<meta name=\"citation_author\" content=\"Nielsen, Stefan\">\n<meta name=\"citation_author\" content=\"Cetin, Edoardo\">\n<meta name=\"citation_author\" content=\"Tang, Yujin\">\n<meta name=\"citation_journal_title\" content=\"International Conference on Learning Representations\">\n<meta name=\"citation_volume\" content=\"2026\">\n<meta name=\"citation_firstpage\" content=\"70195\">\n<meta name=\"citation_lastpage\" content=\"70224\">\n<meta name=\"citation_pdf_url\" content=\"https://proceedings.iclr.cc/paper_files/paper/2026/file/727658ad24ba28e02dffd379bdc69448-Paper-Conference.pdf\">\n<meta name=\"citation_publication_date\" content=\"2026-04-20\">\n<h1 class=\"paper-title\">Trinity: An Evolved LLM Coordinator</h1>"
+ }
+}

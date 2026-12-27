@@ -1,0 +1,410 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2311.18807": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2311.18807v1</id>\n    <title>Pre-registration for Predictive Modeling</title>\n    <updated>2023-11-30T18:52:10Z</updated>\n    <link href=\"https://arxiv.org/abs/2311.18807v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2311.18807v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Amid rising concerns of reproducibility and generalizability in predictive modeling, we explore the possibility and potential benefits of introducing pre-registration to the field. Despite notable advancements in predictive modeling, spanning core machine learning tasks to various scientific applications, challenges such as overlooked contextual factors, data-dependent decision-making, and unintentional re-use of test data have raised questions about the integrity of results. To address these issues, we propose adapting pre-registration practices from explanatory modeling to predictive modeling. We discuss current best practices in predictive modeling and their limitations, introduce a lightweight pre-registration template, and present a qualitative study with machine learning researchers to gain insight into the effectiveness of pre-registration in preventing biased estimates and promoting more reliable research outcomes. We conclude by exploring the scope of problems that pre-registration can address in predictive modeling and acknowledging its limitations within this context.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"stat.ME\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2023-11-30T18:52:10Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Jake M. Hofman</name>\n    </author>\n    <author>\n      <name>Angelos Chatzimparmpas</name>\n    </author>\n    <author>\n      <name>Amit Sharma</name>\n    </author>\n    <author>\n      <name>Duncan J. Watts</name>\n    </author>\n    <author>\n      <name>Jessica Hullman</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Pre-registration+for+Predictive+Modeling&query.author=Jake+M.+Hofman&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 619,
+   "items": [
+    {
+     "DOI": "10.1109/aiiot65859.2025.11105324",
+     "title": [
+      "Predictive Analytics in Public Health: Time Series Modeling of County Health Outcomes"
+     ],
+     "author": [
+      {
+       "given": "Jake",
+       "family": "Ekoniak",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Marjan",
+       "family": "Asadinia",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 IEEE World AI IoT Congress (AIIoT)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        5,
+        28
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        5,
+        28
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        5,
+        29
+       ]
+      ]
+     },
+     "DOI": "10.1061/9780784486146.066",
+     "type": "proceedings-article",
+     "title": [
+      "Pre-Drilling for Deep Foundations: Estimating, Modeling, and Obtaining Skin Friction for Tension Piles"
+     ],
+     "author": [
+      {
+       "given": "Jake",
+       "family": "Sydnor",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Brian",
+       "family": "Shaw",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        5,
+        29
+       ]
+      ]
+     },
+     "container-title": [
+      "Ports 2025"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        5,
+        29
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-11322733/v1",
+     "title": [
+      "PRISM - Predictive Reasoning and Interactive Sequential Modeling for Disease Management"
+     ],
+     "author": [
+      {
+       "given": "Mohammad Assadi",
+       "family": "Shalmani",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Masoud",
+       "family": "Khani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Preetika",
+       "family": "Sinh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qiang",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jake",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        13
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.26434/chemrxiv-2024-zr2vr",
+     "title": [
+      "Molecular Fingerprints Optimization for Enhanced Predictive Modeling"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-7153-2333",
+       "authenticated-orcid": false,
+       "given": "Viktoriia",
+       "family": "Turkina",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0000-0622-5495",
+       "authenticated-orcid": false,
+       "given": "Melanie R.W.",
+       "family": "Messih",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Etienne",
+       "family": "Kant",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jelle",
+       "family": "Gringhuis",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6116-5867",
+       "authenticated-orcid": false,
+       "given": "Annemieke",
+       "family": "Petrignani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Garry",
+       "family": "Corthals",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jake W.",
+       "family": "O'Brien",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Saer",
+       "family": "Samanipour",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        26
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        22
+       ]
+      ]
+     },
+     "DOI": "10.18609/ioi.2024.011",
+     "type": "journal-article",
+     "title": [
+      "Unraveling combination therapies in lung cancer: oncogenic drivers, ICI resistance, and predictive biomarkers"
+     ],
+     "author": [
+      {
+       "given": "Paul",
+       "family": "Hofman",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        22
+       ]
+      ]
+     },
+     "container-title": [
+      "Immuno Oncology Insights"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        22
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.32614/cran.package.rtephra",
+     "title": [
+      "rTephra: Tephra Transport Modeling"
+     ],
+     "author": [
+      {
+       "name": "Jake Anderson",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "dataset",
+     "container-title": [
+      "CRAN: Contributed Packages"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        10,
+        19
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        10,
+        19
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

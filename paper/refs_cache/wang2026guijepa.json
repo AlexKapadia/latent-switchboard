@@ -1,0 +1,1023 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2610.36877": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2610.36877v1</id>\n    <title>GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents</title>\n    <updated>2026-10-27T09:17:51Z</updated>\n    <link href=\"https://arxiv.org/abs/2610.36877v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2610.36877v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Mobile GUI agents are typically fine-tuned 7B-scale vision-language models (VLMs) that generate each action as text. However, these VLMs decode every action token by token, and even agents that score candidate actions keep a large language model or VLM in the loop, making them slow and memory-hungry. To address these issues, we propose GUI-JEPA, to our knowledge the first decoder-free GUI agent policy built on a Joint-Embedding Predictive Architecture (JEPA), which selects actions in the latent space of a JEPA encoder pretrained on unlabelled GUI screenshots. Its action- and region-conditioned latent predictor turns the screen latent into one latent per candidate action, letting lightweight heads score all candidates against the instruction in a single batched pass, without decoding a token. We further show that the scorer relies on this latent pathway and that the predictor is trained for the decision itself: a randomly initialised predictor does just as well as one pretrained on screen dynamics. On AndroidControl, GUI-JEPA is 2.8-4.0x faster on the same GPU than a Qwen2.5-VL-7B agent we fine-tune with the same inputs, while reaching 86-92% of its in-distribution accuracy with 6% of its parameters. Code is available at https://github.com/bcwang-sjtu/GUI-JEPA</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CV\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-27T09:17:51Z</published>\n    <ns1:comment>26 pages, 11 figures, 16 tables</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Bingchao Wang</name>\n    </author>\n    <author>\n      <name>Yongcheng Jing</name>\n    </author>\n    <author>\n      <name>Shunyu Liu</name>\n    </author>\n    <author>\n      <name>Chengyu Wang</name>\n    </author>\n    <author>\n      <name>Jun Huang</name>\n    </author>\n    <author>\n      <name>Jie Yang</name>\n    </author>\n    <author>\n      <name>Wei Liu</name>\n    </author>\n    <author>\n      <name>Dacheng Tao</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=GUI-JEPA%3A+Candidate-Conditioned+JEPA+Latents+as+a+Fast+Action+Policy+for+Mobile+GUI+Agents&query.author=Bingchao+Wang&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 84805,
+   "items": [
+    {
+     "DOI": "10.1109/cvpr54509.2026.01896",
+     "title": [
+      "GUI-CEval: A Hierarchical and Comprehensive Chinese Benchmark for Mobile GUI Agents"
+     ],
+     "author": [
+      {
+       "given": "Yang",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuchen",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Haoyu",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhiqiang",
+       "family": "Xia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hongzhen",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kaiyang",
+       "family": "Han",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Changpeng",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jinyang",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiaming",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Runyu",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ying",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2025.emnlp-main.1341",
+     "title": [
+      "FedMABench: Benchmarking Mobile GUI Agents on Decentralized Heterogeneous User Data"
+     ],
+     "author": [
+      {
+       "given": "WenHao",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zijie",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Rui",
+       "family": "Ye",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jianqing",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Guangyi",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Liang",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Siheng",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yanfeng",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/cvpr54509.2026.01217",
+     "title": [
+      "HiconAgent: History Context-aware Policy Optimization for GUI Agents"
+     ],
+     "author": [
+      {
+       "given": "Xurui",
+       "family": "Zhou",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gongwei",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuquan",
+       "family": "Xie",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zaijing",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kaiwen",
+       "family": "Zhou",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shuai",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shuo",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhuotao",
+       "family": "Tian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rui",
+       "family": "Shao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2025.findings-acl.1158",
+     "title": [
+      "GUI Agents: A Survey"
+     ],
+     "author": [
+      {
+       "given": "Dang",
+       "family": "Nguyen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jian",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yu",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gang",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Namyong",
+       "family": "Park",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhengmian",
+       "family": "Hu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hanjia",
+       "family": "Lyu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Junda",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ryan",
+       "family": "Aponte",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yu",
+       "family": "Xia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xintong",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jing",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hongjie",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Viet Dac",
+       "family": "Lai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhouhang",
+       "family": "Xie",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sungchul",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ruiyi",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tong",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mehrab",
+       "family": "Tanjim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nesreen K.",
+       "family": "Ahmed",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Puneet",
+       "family": "Mathur",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Seunghyun",
+       "family": "Yoon",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lina",
+       "family": "Yao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Branislav",
+       "family": "Kveton",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jihyung",
+       "family": "Kil",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Thien Huu",
+       "family": "Nguyen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Trung",
+       "family": "Bui",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tianyi",
+       "family": "Zhou",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ryan A.",
+       "family": "Rossi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Franck",
+       "family": "Dernoncourt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: ACL 2025"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/lra.2026.3764836",
+     "title": [
+      "Drive-JEPA: Video JEPA Meets Multimodal Trajectory Distillation for End-to-End Driving"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0000-8057-1767",
+       "authenticated-orcid": false,
+       "given": "Linhan",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0005-8019-3539",
+       "authenticated-orcid": false,
+       "given": "Zichong",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0001-0326-9481",
+       "authenticated-orcid": false,
+       "given": "Guoxiang",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaotong",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0005-9640-0563",
+       "authenticated-orcid": false,
+       "given": "Xiaoyin",
+       "family": "Zheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3386-8805",
+       "authenticated-orcid": false,
+       "given": "Xiao-Xiao",
+       "family": "Long",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0194-1358",
+       "authenticated-orcid": false,
+       "given": "Chen",
+       "family": "Bai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3675-0199",
+       "authenticated-orcid": false,
+       "given": "Chang-Tien",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Robotics and Automation Letters"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2027,
+        2
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2027,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2025.findings-acl.110",
+     "title": [
+      "AMEX: Android Multi-annotation Expo Dataset for Mobile GUI Agents"
+     ],
+     "author": [
+      {
+       "given": "Yuxiang",
+       "family": "Chai",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Siyuan",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yazhe",
+       "family": "Niu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Han",
+       "family": "Xiao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Liang",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Guozhi",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dingyu",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shuai",
+       "family": "Ren",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hongsheng",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: ACL 2025"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

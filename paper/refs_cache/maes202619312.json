@@ -1,0 +1,503 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2603.19312": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2603.19312v3</id>\n    <title>LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels</title>\n    <updated>2026-06-03T18:50:40Z</updated>\n    <link href=\"https://arxiv.org/abs/2603.19312v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2603.19312v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Joint Embedding Predictive Architectures (JEPAs) offer a compelling framework for learning world models in compact latent spaces, yet existing methods remain fragile, relying on complex multi-term losses, exponential moving averages, pre-trained encoders, or auxiliary supervision to avoid representation collapse. In this work, we introduce LeWorldModel (LeWM), the first JEPA that trains stably end-to-end from raw pixels using only two loss terms: a next-embedding prediction loss and a regularizer enforcing Gaussian-distributed latent embeddings. This reduces tunable loss hyperparameters from six to one compared to the only existing end-to-end alternative. With ~15M parameters trainable on a single GPU in a few hours, LeWM plans up to 48x faster than foundation-model-based world models while remaining competitive across diverse 2D and 3D control tasks. Beyond control, we show that LeWM's latent space encodes meaningful physical structure through probing of physical quantities. Surprise evaluation confirms that the model reliably detects physically implausible events.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-03-13T19:48:14Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Lucas Maes</name>\n    </author>\n    <author>\n      <name>Quentin Le Lidec</name>\n    </author>\n    <author>\n      <name>Damien Scieur</name>\n    </author>\n    <author>\n      <name>Yann LeCun</name>\n    </author>\n    <author>\n      <name>Randall Balestriero</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=LeWorldModel%3A+Stable+End-to-End+Joint-Embedding+Predictive+Architecture+from+Pixels&query.author=Lucas+Maes&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 20570,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        1,
+        24
+       ]
+      ]
+     },
+     "DOI": "10.5594/jmi.2025/mkdm4311",
+     "type": "journal-article",
+     "title": [
+      "An Efficient and Sustainable End-to-End Video Streaming Architecture"
+     ],
+     "author": [
+      {
+       "given": "Lucas",
+       "family": "Gregory",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Patrice",
+       "family": "Angot",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Vincent",
+       "family": "Lepec",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        1,
+        24
+       ]
+      ]
+     },
+     "container-title": [
+      "SMPTE Motion Imaging Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        1,
+        24
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.17771/pucrio.acad.60909",
+     "title": [
+      "AN END-TO-END MODEL FOR JOINT ENTITY AND RELATION EXTRACTION IN PORTUGUESE"
+     ],
+     "author": [
+      {
+       "given": "LUCAS",
+       "family": "AGUIAR PAVANELLI",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "dissertation",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2009,
+        3,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1201/b15273-25",
+     "type": "book-chapter",
+     "title": [
+      "Glycation End Products"
+     ],
+     "author": [
+      {
+       "given": "Lieve",
+       "family": "Declercq",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hugo",
+       "family": "Corstjens",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniel",
+       "family": "Maes",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2013,
+        7,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "Handbook of Cosmetic Science and Technology, Third Edition"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2009,
+        3,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2307/jj.13168031.100",
+     "title": [
+      "PYRAYERS END HERE"
+     ],
+     "author": [
+      {
+       "given": "Lucas",
+       "family": "Lungu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Best \"New\" African Poets 2023 Anthology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        1,
+        23
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        1,
+        23
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/eucnc/6gsummit60053.2024.10597113",
+     "title": [
+      "Enabling Hexa-X 6G Vision: An End-to-End Architecture"
+     ],
+     "author": [
+      {
+       "given": "Bahare M.",
+       "family": "Khorsandi",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mohammad",
+       "family": "Asif Habibi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Giuseppe",
+       "family": "Avino",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sokratis",
+       "family": "Barmpounakis",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Giacomo",
+       "family": "Bernini",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mårten",
+       "family": "Ericson",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bin",
+       "family": "Han",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ignacio Labrador",
+       "family": "Pavón",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "José",
+       "family": "María Jorquera Valero",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Diego R.",
+       "family": "Lopez",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bjoern",
+       "family": "Richerzhagen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rony Bou",
+       "family": "Rouphael",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Merve",
+       "family": "Saimler",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lucas",
+       "family": "Scheuvens",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Corina Kim",
+       "family": "Schindhelm",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Peter",
+       "family": "Schneider",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tommy",
+       "family": "Svensson",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Stefan",
+       "family": "Wunderer",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2024 Joint European Conference on Networks and Communications &amp;amp; 6G Summit (EuCNC/6G Summit)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        6,
+        3
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        6,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1093/nq/s11-v.131.515c",
+     "title": [
+      "Stones' end, Borough"
+     ],
+     "author": [
+      {
+       "given": "J. Landfear",
+       "family": "Lucas",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Notes and Queries"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1912,
+        6,
+        29
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        1912,
+        6,
+        29
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2512.16715": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2512.16715v3</id>\n    <title>Towards Reproducibility in Predictive Process Mining: SPICE -- A Deep Learning Library</title>\n    <updated>2026-08-25T14:04:38Z</updated>\n    <link href=\"https://arxiv.org/abs/2512.16715v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2512.16715v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>In recent years, Predictive Process Mining (PPM) techniques based on artificial neural networks have evolved as a method for monitoring the future behavior of unfolding business processes and predicting Key Performance Indicators (KPIs). However, many PPM approaches often lack reproducibility, transparency in decision making, usability for incorporating novel datasets and benchmarking, making comparisons among different implementations very difficult. In this paper, we propose SPICE, a Python framework that reimplements three popular, existing baseline deep-learning-based methods for PPM in PyTorch, while designing a common base framework with rigorous configurability to enable reproducible and robust comparison of past and future modelling approaches. We compare SPICE to original reported metrics and with fair metrics on 11 datasets.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-12-18T16:18:06Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Oliver Stritzel</name>\n    </author>\n    <author>\n      <name>Nick Hühnerbein</name>\n    </author>\n    <author>\n      <name>Simon Rauch</name>\n    </author>\n    <author>\n      <name>Itzel Zarate</name>\n    </author>\n    <author>\n      <name>Lukas Fleischmann</name>\n    </author>\n    <author>\n      <name>Moike Buck</name>\n    </author>\n    <author>\n      <name>Attila Lischka</name>\n    </author>\n    <author>\n      <name>Christian Frey</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Towards+Reproducibility+in+Predictive+Process+Mining%3A+SPICE+--+A+Deep+Learning+Library&query.author=Oliver+Stritzel&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 8403,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-64832-8_6",
+     "type": "book-chapter",
+     "title": [
+      "Process-aware Learning"
+     ],
+     "author": [
+      {
+       "given": "Christian M.M.",
+       "family": "Frey",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Simon",
+       "family": "Rauch",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Oliver",
+       "family": "Stritzel",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Moike",
+       "family": "Buck",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        7,
+        30
+       ]
+      ]
+     },
+     "container-title": [
+      "Unlocking Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2007,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1177/1354066107080128",
+     "type": "journal-article",
+     "title": [
+      "Towards a Theory of Securitization: Copenhagen and Beyond"
+     ],
+     "author": [
+      {
+       "given": "Holger",
+       "family": "Stritzel",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2007,
+        9,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "European Journal of International Relations"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2007,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4018/ijphim.2018070101",
+     "title": [
+      "Towards Semantic Interoperability in Health Data Management Facilitating Process Mining"
+     ],
+     "subtitle": [
+      ""
+     ],
+     "author": [
+      {
+       "given": "Barbara",
+       "family": "Traxler",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Emmanuel",
+       "family": "Helm",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Oliver",
+       "family": "Krauss",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Andreas",
+       "family": "Schuler",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Josef",
+       "family": "Kueng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal of Privacy and Health Information Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4018/978-1-7998-1204-3.ch023",
+     "title": [
+      "Towards Semantic Interoperability in Health Data Management Facilitating Process Mining"
+     ],
+     "subtitle": [
+      ""
+     ],
+     "author": [
+      {
+       "given": "Barbara",
+       "family": "Traxler",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Emmanuel",
+       "family": "Helm",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Oliver",
+       "family": "Krauss",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Andreas",
+       "family": "Schuler",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Josef",
+       "family": "Kueng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Data Analytics in Medicine"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        1949,
+        12,
+        31
+       ]
+      ]
+     },
+     "DOI": "10.7312/garc94052",
+     "type": "edited-book",
+     "title": [
+      "The Public Library in the Political Process"
+     ],
+     "author": [
+      {
+       "given": "Oliver",
+       "family": "Garceau",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        4,
+        10
+       ]
+      ]
+     },
+     "issued": {
+      "date-parts": [
+       [
+        1949,
+        12,
+        31
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/s00422-022-00940-x",
+     "title": [
+      "Optimum trajectory learning in musculoskeletal systems with model predictive control and deep reinforcement learning"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-4454-4611",
+       "authenticated-orcid": false,
+       "given": "Berat",
+       "family": "Denizdurduran",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Henry",
+       "family": "Markram",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marc-Oliver",
+       "family": "Gewaltig",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Biological Cybernetics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        8,
+        11
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        8,
+        11
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2609.33812": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2609.33812v1</id>\n    <title>Identical Runs, Different Results: Benchmarking AI Coding Agents on Open-Weight Models</title>\n    <updated>2026-09-27T18:05:02Z</updated>\n    <link href=\"https://arxiv.org/abs/2609.33812v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2609.33812v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Repeated runs of the same coding agent are known to give different benchmark scores. We ask what that variation means for a team running an agent on its own task, by intensive replication on one machine-learning task: an agent improves the training code of an XGBoost classifier for airline delays, and a holdout it never sees scores the result. Across 584 runs, we compare six agents on six open-weight model endpoints, run six agent-model pairings 52 times each under fixed settings, and repeat three of them on a larger model from the same family. Identical runs of one pairing varied more than the pairings differed from one another, so comparisons of a few runs ranked them unreliably; resolving the agent differences we observed would take tens to more than a hundred runs of each. Runs on the larger model scored clearly higher, but by less than one run-to-run standard deviation, and the gap was more than twice as large with one agent as with the others. Fewer than one run in twenty broke the task's data rules, but those runs held the highest scores. Rejecting those runs first and keeping the best compliant result among a few attempts reliably improved the delivered model, even though a few runs could not rank the agents. On flights from a later year, the delivered models kept only a third of their gain over the starting code. At list prices, cost differed more than twentyfold between two agents on the same model, mostly through the prompt cache. Agents and models should be evaluated as pairings, over repeated attempts, with compliance reported beside quality. Data, code and every delivered program: https://github.com/earino/identical-runs-different-results</summary>\n    <category term=\"cs.SE\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-09-27T18:05:02Z</published>\n    <ns1:comment>22 pages, 6 figures, 18 tables. Data and code: https://github.com/earino/identical-runs-different-results</ns1:comment>\n    <ns1:primary_category term=\"cs.SE\" />\n    <author>\n      <name>Eduardo Ariño de la Rubia</name>\n      <ns1:affiliation>Central European University</ns1:affiliation>\n    </author>\n    <author>\n      <name>Szilard Pafka</name>\n      <ns1:affiliation>Epoch</ns1:affiliation>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Identical+Runs%2C+Different+Results%3A+Benchmarking+AI+Coding+Agents+on+Open-Weight+Models&query.author=Eduardo+Ari%C3%B1o+de+la+Rubia&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 132732,
+   "items": [
+    {
+     "DOI": "10.4236/jdaip.2024.121006",
+     "title": [
+      "Calculation of Two-Tailed Exact Probability in the Wald-Wolfowitz One-Sample Runs Test"
+     ],
+     "author": [
+      {
+       "given": "José Moral De La",
+       "family": "Rubia",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of Data Analysis and Information Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1063/1.5001405",
+     "title": [
+      "Operation and maintenance results from ISFOC CPV plants"
+     ],
+     "author": [
+      {
+       "given": "Eduardo",
+       "family": "Gil",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "María",
+       "family": "Martinez",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Oscar",
+       "family": "de la Rubia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "AIP Conference Proceedings"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.5581/1516-8484.20140020",
+     "title": [
+      "Comment on “Outcomes of autologous transplantation for multiple myeloma according to different induction regimens”**See paper by Crusoe EQ et al, on Rev Bras Hematol Hemoter. 2014;36(1):19-24."
+     ],
+     "author": [
+      {
+       "given": "Javier",
+       "family": "de la Rubia",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Revista Brasileira de Hematologia e Hemoterapia"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        3
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/3dv.2019.00048",
+     "title": [
+      "Reconstruction of As-is Semantic 3D Models of Unorganised Storehouses"
+     ],
+     "author": [
+      {
+       "given": "Antonio",
+       "family": "Adan",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "David",
+       "family": "De La Rubia",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2019 International Conference on 3D Vision (3DV)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1609/aaai.v39i2.32125",
+     "title": [
+      "Open Models, Closed Minds? On Agents Capabilities in Mimicking Human Personalities through Open Large Language Models"
+     ],
+     "author": [
+      {
+       "given": "Lucio",
+       "family": "La Cava",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Andrea",
+       "family": "Tagarelli",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Proceedings of the AAAI Conference on Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        11
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.5753/wesaac.2026.32156",
+     "title": [
+      "Benchmarking Agentic Capabilities of LLMs in Data Science: Prompt Analysis and Performance of Open-Weight Models"
+     ],
+     "author": [
+      {
+       "given": "Hudson Diego Ferreira de",
+       "family": "Oliveira",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Cesar Augusto",
+       "family": "Tacla",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Anais do XX Workshop-Escola de Sistemas de Agentes, seus Ambientes e Aplicações (WESAAC 2026)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        19
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        19
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

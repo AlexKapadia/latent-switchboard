@@ -1,0 +1,398 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2610.05572": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2610.05572v1</id>\n    <title>Disentangling Task Difficulty from Run-Level Failure in Agent Failure Prediction</title>\n    <updated>2026-10-04T22:17:04Z</updated>\n    <link href=\"https://arxiv.org/abs/2610.05572v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2610.05572v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Predicting whether an LLM agent will fail has emerged as a promising direction for supporting intervention during execution. Recent approaches report strong predictive performance, often with AUROC values between 0.85 and 0.94. However, predictors are typically trained by pooling runs from many tasks. We hypothesize that part of this performance comes from recognizing that some tasks are harder than others, rather than detecting whether a particular run is heading toward failure. This distinction matters because task-level difficulty supports decisions about where to allocate computation, while run-level prediction is needed to decide whether to intervene in an ongoing trajectory. We study benchmarks with repeated attempts of the same task by the same agent and separate cross-unit comparisons from comparisons between successful and failed runs of the same model-task unit. Across the evaluated corpora, more than 99.93% of the positive-negative pairs underlying pooled AUROC are cross-unit. Accordingly, predictors that never observe the current run can achieve high pooled performance, including a difficulty oracle with AUROC up to 0.945, while remaining at chance within task. Early run-level discrimination is consistently weak across trajectory predictors, released monitors, and hidden-state probes, although it improves later in execution and is stronger for weaker agents. Under fixed token budgets, task-level allocation outperforms abort-only strategies, while early stopping becomes beneficial only when within-task AUROC reaches about 0.84-0.93, far above the 0.50-0.55 range observed for early monitors. These results show that failure prediction should be evaluated not only by outcome accuracy, but by whether the captured signal supports the intended deployment decision.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.SE\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-04T22:17:04Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Mohsen EsfandyariDoulabi</name>\n    </author>\n    <author>\n      <name>Lawrence Arkoh</name>\n    </author>\n    <author>\n      <name>Biruk Tadesse</name>\n    </author>\n    <author>\n      <name>Vaishvi Patel</name>\n    </author>\n    <author>\n      <name>Mehul Sharma</name>\n    </author>\n    <author>\n      <name>Marcelo d'Amorim</name>\n    </author>\n    <author>\n      <name>Wesley Assunção</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Disentangling+Task+Difficulty+from+Run-Level+Failure+in+Agent+Failure+Prediction&query.author=Mohsen+EsfandyariDoulabi&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 7902,
+   "items": [
+    {
+     "DOI": "10.1109/biotechno.2008.11",
+     "title": [
+      "Failure Prediction Mechanisms in Cluster Systems"
+     ],
+     "author": [
+      {
+       "given": "Mohsen",
+       "family": "Sharifi",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Seyed Ali",
+       "family": "Hamedi",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2008 International Conference on Biocomputation, Bioinformatics, and Biomedical Technologies"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2008,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1007/s11269-026-04570-x",
+     "type": "journal-article",
+     "title": [
+      "Pipe Failure Prediction in Water Distribution Networks Using Interpretable Machine Learning under Imbalanced and Recurrent Failure Conditions"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-1052-8090",
+       "authenticated-orcid": false,
+       "given": "Homayoun",
+       "family": "Motiee",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mohsen",
+       "family": "Sattari",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        24
+       ]
+      ]
+     },
+     "container-title": [
+      "Water Resources Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/iccke68588.2025.11273893",
+     "title": [
+      "Adaptive Ensemble Learning for Software Defect Prediction: A Dynamic Weighted Hybrid Model Using SVM, DT, and ANFIS-PSO"
+     ],
+     "author": [
+      {
+       "given": "Mohsen",
+       "family": "EsfandyariDoulabi",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Amin Esfandiyari",
+       "family": "Doulabi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Javad",
+       "family": "Khaligh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 15th International Conference on Computer and Knowledge Engineering (ICCKE)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        28
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        28
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.55419/wsl:41910",
+     "title": [
+      "TASK 4.2 – Rock slope instabilities: initiation and failure mechanisms"
+     ],
+     "author": [
+      {
+       "given": "Robert",
+       "family": "Kenner",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Livia",
+       "family": "Pierhöfer",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christian",
+       "family": "Kienholz",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Philipp",
+       "family": "Friess",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mohsen",
+       "family": "Bazargan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "WSL Berichte",
+      "WSL research programme Climate Change Impacts on Alpine Mass Movements - CCAMM project report"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1533/9781845695729",
+     "title": [
+      "Fatigue failure of textile fibres"
+     ],
+     "author": [
+      {
+       "given": "Mohsen",
+       "family": "Miraftab",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "edited-book",
+     "issued": {
+      "date-parts": [
+       [
+        2009
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2009
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1177/1059712320963974",
+     "type": "journal-article",
+     "title": [
+      "Effects of age and task difficulty on postural sway, variability and complexity"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-7524-1058",
+       "authenticated-orcid": false,
+       "given": "Mohsen",
+       "family": "Shafizadeh",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2142-3347",
+       "authenticated-orcid": false,
+       "given": "Shahab",
+       "family": "Parvinpour",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marzie",
+       "family": "Balali",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mohsen",
+       "family": "Shabani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        10,
+        13
+       ]
+      ]
+     },
+     "container-title": [
+      "Adaptive Behavior"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        10,
+        13
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

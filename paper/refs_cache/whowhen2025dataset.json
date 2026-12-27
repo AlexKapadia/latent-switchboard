@@ -1,0 +1,46 @@
+{
+ "https://huggingface.co/api/datasets/Kevin355/Who_and_When": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "_id": "681296d5ef2be71abedd5cc9",
+   "id": "Kevin355/Who_and_When",
+   "author": "Kevin355",
+   "sha": "59b9fcba1aaed7bbf206b5f4d3c68b8face2f49c",
+   "lastModified": "2025-12-21T18:22:22.000Z",
+   "private": false,
+   "gated": false,
+   "disabled": false,
+   "tags": [
+    "size_categories:n<1K",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2505.00212",
+    "region:us"
+   ],
+   "description": "\n\t\n\t\t\n\t\n\t\n\t\tWho&When: #1 Benchmark for MAS automated failure attribution.\n\t\n\n\n184 annotated failure tasks collected from\nAlgorithm-generated agentic systems built using CaptainAgent,\nHand-crafted systems such as Magnetic-One.\n\n\nFine-grained annotations for each failure, including:\nThe failure-responsible agent (who failed),\nThe decisive error step (when the critical error occurred),\nA natural language explanation of the failure.\n\n\n\nThe dataset covers a wide range of realistic multi-agent… See the full description on the dataset page: https://huggingface.co/datasets/Kevin355/Who_and_When.",
+   "downloads": 4983,
+   "likes": 19,
+   "cardData": {
+    "configs": [
+     {
+      "config_name": "Algorithm-Generated",
+      "data_files": "Algorithm-Generated.parquet"
+     },
+     {
+      "config_name": "Hand-Crafted",
+      "data_files": "Hand-Crafted.parquet"
+     }
+    ]
+   },
+   "createdAt": "2025-04-30T21:32:05.000Z",
+   "usedStorage": 5074190,
+   "hashAlgorithm": "sha1",
+   "storageVersion": 1
+  }
+ }
+}

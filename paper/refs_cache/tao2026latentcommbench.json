@@ -1,0 +1,465 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.03355": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.03355v2</id>\n    <title>LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems</title>\n    <updated>2026-12-12T13:35:27Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.03355v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.03355v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily because the evaluations lack consistent reference baselines, unified cost accounting, and causal attribution of message content. In this study, we introduce \\textbf{LatentCommBench}, an evaluation benchmark with targeted mechanism analyses that compares seven representative training-free and learned latent communication methods. Experiments are conducted in two distinct settings: \\textbf{shared-input collaboration} and \\textbf{private-evidence transfer}. Specifically, we report task performance together with end-to-end latency and communication payload, thereby placing accuracy and efficiency under a unified accounting. Under these controlled comparisons, no latent method surpasses the single-model or text-based baselines in average score in either setting, and the top-performing learned interface trails text communication between the same agents by 11.81 points while transmitting approximately 12,700 times its payload. Furthermore, targeted mechanism analyses identify four factors that partially explain these shortfalls, i.e., receivers that largely ignore sample-specific message content, contextual contamination from transferred caches, numerical fragility of continuous recursion, and a low signal-to-noise ratio of the transmitted evidence. These findings call for text-anchored and causally verified evaluation of latent communication in scenarios where multi-agent collaboration is itself beneficial, and provide guidance for designing future latent channels.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-12-02T08:03:36Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Yicheng Tao</name>\n    </author>\n    <author>\n      <name>Yitian Wang</name>\n    </author>\n    <author>\n      <name>Haotian Liu</name>\n    </author>\n    <author>\n      <name>Hongteng Xu</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=LatentCommBench%3A+Benchmarking+and+Diagnosing+Latent+Communication+in+Multi-Agent+LLM+Systems&query.author=Yicheng+Tao&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 31839,
+   "items": [
+    {
+     "DOI": "10.3934/dcdsb.2026106",
+     "title": [
+      "Discrete multi-agent systems with time-varying delays and communication failures"
+     ],
+     "author": [
+      {
+       "given": "Wen",
+       "family": "Jiang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiao",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yicheng",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Discrete and Continuous Dynamical Systems - B"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-981-92-2852-2_48",
+     "type": "book-chapter",
+     "title": [
+      "VTool: Benchmarking Tool Use Ability in Multi-modal Context"
+     ],
+     "author": [
+      {
+       "given": "Yicheng",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhi",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tao",
+       "family": "Feng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yue",
+       "family": "Deng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yin",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        12
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Knowledge Science, Engineering and Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/icca.2014.6871090",
+     "title": [
+      "Cooperative stabilization of linear multi-agent systems with limited communication data rate"
+     ],
+     "author": [
+      {
+       "given": "Yang",
+       "family": "Meng",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Tao",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "11th IEEE International Conference on Control &amp; Automation (ICCA)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tkde.2026.3658366",
+     "title": [
+      "Communication Learning in Multi-Agent Systems From Graph Modeling Perspective"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-6860-2222",
+       "authenticated-orcid": false,
+       "given": "Shengchao",
+       "family": "Hu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0009-1459-3250",
+       "authenticated-orcid": false,
+       "given": "Ziqing",
+       "family": "Fan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5659-3464",
+       "authenticated-orcid": false,
+       "given": "Li",
+       "family": "Shen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5390-9053",
+       "authenticated-orcid": false,
+       "given": "Ya",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7225-5449",
+       "authenticated-orcid": false,
+       "given": "Dacheng",
+       "family": "Tao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Knowledge and Data Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/cloudcom67567.2025.11331464",
+     "title": [
+      "System-Aware LLM Arena: Benchmarking Utility, Latency, and Cost"
+     ],
+     "author": [
+      {
+       "given": "Renwen",
+       "family": "Ma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Songrui",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yicheng",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tongkai",
+       "family": "Ji",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Wei",
+       "family": "Dai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 lEEE International Conference on Cloud Computing Technology and Science (CloudCom)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        11,
+        14
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        11,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.spa.2026.105053",
+     "title": [
+      "Inverse graph limit problem of the graphon multi-agent systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-6033-4457",
+       "authenticated-orcid": false,
+       "given": "Rundong",
+       "family": "Zhao",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yicheng",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiao",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Stochastic Processes and their Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        11
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

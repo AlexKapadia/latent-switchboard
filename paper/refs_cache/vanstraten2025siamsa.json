@@ -1,0 +1,875 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2507.18293": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2507.18293v2</id>\n    <title>Leveraging Data Augmentation and Siamese Learning for Predictive Process Monitoring</title>\n    <updated>2025-09-12T11:43:41Z</updated>\n    <link href=\"https://arxiv.org/abs/2507.18293v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2507.18293v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Predictive Process Monitoring (PPM) enables forecasting future events or outcomes of ongoing business process instances based on event logs. However, deep learning PPM approaches are often limited by the low variability and small size of real-world event logs. To address this, we introduce SiamSA-PPM, a novel self-supervised learning framework that combines Siamese learning with Statistical Augmentation for Predictive Process Monitoring. It employs three novel statistically grounded transformation methods that leverage control-flow semantics and frequent behavioral patterns to generate realistic, semantically valid new trace variants. These augmented views are used within a Siamese learning setup to learn generalizable representations of process prefixes without the need for labeled supervision. Extensive experiments on real-life event logs demonstrate that SiamSA-PPM achieves competitive or superior performance compared to the SOTA in both next activity and final outcome prediction tasks. Our results further show that statistical augmentation significantly outperforms random transformations and improves variability in the data, highlighting SiamSA-PPM as a promising direction for training data enrichment in process prediction.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-07-24T10:57:20Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Sjoerd van Straten</name>\n    </author>\n    <author>\n      <name>Alessandro Padella</name>\n    </author>\n    <author>\n      <name>Marwan Hassani</name>\n    </author>\n    <ns1:doi>10.1007/978-3-032-15538-2_5</ns1:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1007/978-3-032-15538-2_5\" title=\"doi\" />\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Leveraging+Data+Augmentation+and+Siamese+Learning+for+Predictive+Process+Monitoring&query.author=Sjoerd+van+Straten&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 73978,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-15538-2_5",
+     "type": "book-chapter",
+     "title": [
+      "Leveraging Data Augmentation and Siamese Learning for Predictive Process Monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0002-5772-9073",
+       "authenticated-orcid": false,
+       "given": "Sjoerd",
+       "family": "van Straten",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-6399-9364",
+       "authenticated-orcid": false,
+       "given": "Alessandro",
+       "family": "Padella",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4027-4351",
+       "authenticated-orcid": false,
+       "given": "Marwan",
+       "family": "Hassani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        8
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Cooperative Information Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1142/s0218843026400022",
+     "type": "journal-article",
+     "title": [
+      "Process-Aware Event Log Augmentation for Process Prediction Under Labeled Data Scarcity"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0002-5772-9073",
+       "authenticated-orcid": false,
+       "given": "Sjoerd",
+       "family": "van Straten",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-6399-9364",
+       "authenticated-orcid": false,
+       "given": "Alessandro",
+       "family": "Padella",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4027-4351",
+       "authenticated-orcid": false,
+       "given": "Marwan",
+       "family": "Hassani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Cooperative Information Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/s44311-026-00039-7",
+     "title": [
+      "Task-free diversity-aware continual learning for online next activity prediction"
+     ],
+     "author": [
+      {
+       "given": "Sjoerd",
+       "family": "van Straten",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ruozhu",
+       "family": "Yao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marwan",
+       "family": "Hassani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Process Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        3
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1142/s0218843026500036",
+     "type": "journal-article",
+     "title": [
+      "Chameleons Do Not Forget: Prompt–Based Online Continual Learning for Next Activity Prediction"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-4027-4351",
+       "authenticated-orcid": false,
+       "given": "Marwan",
+       "family": "Hassani",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tamara",
+       "family": "Verbeek",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0002-5772-9073",
+       "authenticated-orcid": false,
+       "given": "Sjoerd",
+       "family": "van Straten",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        31
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Cooperative Information Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-6347404/v1",
+     "title": [
+      "Task-Free Diversity-Aware Continual Learning for Online Next Activity Prediction"
+     ],
+     "author": [
+      {
+       "given": "Sjoerd van",
+       "family": "Straten",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Ruozhu",
+       "family": "Yao",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Marwan",
+       "family": "Hassani",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        22
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3389/fbioe.2022.806761",
+     "title": [
+      "Data Augmentation and Transfer Learning for Data Quality Assessment in Respiratory Monitoring"
+     ],
+     "author": [
+      {
+       "given": "Andrea",
+       "family": "Rozo",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jonathan",
+       "family": "Moeyersons",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "John",
+       "family": "Morales",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Roberto",
+       "family": "Garcia van der Westen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lien",
+       "family": "Lijnen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christophe",
+       "family": "Smeets",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sjors",
+       "family": "Jantzen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Valerie",
+       "family": "Monpellier",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "David",
+       "family": "Ruttens",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chris",
+       "family": "Van Hoof",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sabine",
+       "family": "Van Huffel",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Willemijn",
+       "family": "Groenendaal",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Carolina",
+       "family": "Varon",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Frontiers in Bioengineering and Biotechnology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        2,
+        14
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        2,
+        14
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.1007/978-3-032-15538-2_5": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      16
+     ]
+    ],
+    "date-time": "2026-11-16T12:57:26Z",
+    "timestamp": 1794833846573,
+    "version": "4.9.1"
+   },
+   "publisher-location": "Cham",
+   "reference-count": 22,
+   "publisher": "Springer Nature Switzerland",
+   "isbn-type": [
+    {
+     "value": "9783032155375",
+     "type": "print"
+    },
+    {
+     "value": "9783032155382",
+     "type": "electronic"
+    }
+   ],
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        1
+       ]
+      ],
+      "date-time": "2026-01-01T00:00:00Z",
+      "timestamp": 1767225600000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        1
+       ]
+      ],
+      "date-time": "2026-01-01T00:00:00Z",
+      "timestamp": 1767225600000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "link.springer.com"
+    ],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "DOI": "10.1007/978-3-032-15538-2_5",
+   "type": "book-chapter",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      7
+     ]
+    ],
+    "date-time": "2026-02-07T06:29:14Z",
+    "timestamp": 1770445754000
+   },
+   "page": "70-87",
+   "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 1,
+   "title": [
+    "Leveraging Data Augmentation and Siamese Learning for Predictive Process Monitoring"
+   ],
+   "prefix": "10.1007",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0002-5772-9073",
+     "authenticated-orcid": false,
+     "given": "Sjoerd",
+     "family": "van Straten",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0008-6399-9364",
+     "authenticated-orcid": false,
+     "given": "Alessandro",
+     "family": "Padella",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4027-4351",
+     "authenticated-orcid": false,
+     "given": "Marwan",
+     "family": "Hassani",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "297",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Cooperative Information Systems"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://link.springer.com/content/pdf/10.1007/978-3-032-15538-2_5",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      7
+     ]
+    ],
+    "date-time": "2026-02-07T06:29:18Z",
+    "timestamp": 1770445758000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://link.springer.com/10.1007/978-3-032-15538-2_5"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "ISBN": [
+    "9783032155375",
+    "9783032155382"
+   ],
+   "references-count": 22,
+   "URL": "https://doi.org/10.1007/978-3-032-15538-2_5",
+   "relation": {
+    "is-part-of": [
+     {
+      "id-type": "doi",
+      "id": "https://doi.org/10.1007/978-3-032-15538-2",
+      "asserted-by": "object"
+     }
+    ]
+   },
+   "ISSN": [
+    "0302-9743",
+    "1611-3349"
+   ],
+   "issn-type": [
+    {
+     "value": "0302-9743",
+     "type": "print"
+    },
+    {
+     "value": "1611-3349",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "8 February 2026",
+     "order": 1,
+     "name": "first_online",
+     "label": "First Online",
+     "group": {
+      "name": "ChapterHistory",
+      "label": "Chapter History"
+     }
+    },
+    {
+     "value": "CoopIS",
+     "order": 1,
+     "name": "conference_acronym",
+     "label": "Conference Acronym",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "International Conference on Cooperative Information Systems",
+     "order": 2,
+     "name": "conference_name",
+     "label": "Conference Name",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Marbella",
+     "order": 3,
+     "name": "conference_city",
+     "label": "Conference City",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Spain",
+     "order": 4,
+     "name": "conference_country",
+     "label": "Conference Country",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "2025",
+     "order": 5,
+     "name": "conference_year",
+     "label": "Conference Year",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "20 October 2025",
+     "order": 7,
+     "name": "conference_start_date",
+     "label": "Conference Start Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "22 October 2025",
+     "order": 8,
+     "name": "conference_end_date",
+     "label": "Conference End Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "31",
+     "order": 9,
+     "name": "conference_number",
+     "label": "Conference Number",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "coopis2025",
+     "order": 10,
+     "name": "conference_id",
+     "label": "Conference ID",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "https://coopis.scitevents.org/",
+     "order": 11,
+     "name": "conference_url",
+     "label": "Conference URL",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,685 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2601.20920": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2601.20920v1</id>\n    <title>Do LLMs Favor LLMs? Quantifying Interaction Effects in Peer Review</title>\n    <updated>2026-01-28T18:50:54Z</updated>\n    <link href=\"https://arxiv.org/abs/2601.20920v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2601.20920v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>There are increasing indications that LLMs are not only used for producing scientific papers, but also as part of the peer review process. In this work, we provide the first comprehensive analysis of LLM use across the peer review pipeline, with particular attention to interaction effects: not just whether LLM-assisted papers or LLM-assisted reviews are different in isolation, but whether LLM-assisted reviews evaluate LLM-assisted papers differently. In particular, we analyze over 125,000 paper-review pairs from ICLR, NeurIPS, and ICML. We initially observe what appears to be a systematic interaction effect: LLM-assisted reviews seem especially kind to LLM-assisted papers compared to papers with minimal LLM use. However, controlling for paper quality reveals a different story: LLM-assisted reviews are simply more lenient toward lower quality papers in general, and the over-representation of LLM-assisted papers among weaker submissions creates a spurious interaction effect rather than genuine preferential treatment of LLM-generated content. By augmenting our observational findings with reviews that are fully LLM-generated, we find that fully LLM-generated reviews exhibit severe rating compression that fails to discriminate paper quality, while human reviewers using LLMs substantially reduce this leniency. Finally, examining metareviews, we find that LLM-assisted metareviews are more likely to render accept decisions than human metareviews given equivalent reviewer scores, though fully LLM-generated metareviews tend to be harsher. This suggests that meta-reviewers do not merely outsource the decision-making to the LLM. These findings provide important input for developing policies that govern the use of LLMs during peer review, and they more generally indicate how LLMs interact with existing decision-making processes.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CY\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-01-28T18:50:54Z</published>\n    <ns1:comment>28 pages</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Vibhhu Sharma</name>\n    </author>\n    <author>\n      <name>Thorsten Joachims</name>\n    </author>\n    <author>\n      <name>Sarah Dean</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Do+LLMs+Favor+LLMs%3F+Quantifying+Interaction+Effects+in+Peer+Review&query.author=Vibhhu+Sharma&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 30737,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        25
+       ]
+      ]
+     },
+     "DOI": "10.1145/3805689.3806505",
+     "type": "proceedings-article",
+     "title": [
+      "Do LLMs Favor LLMs? Quantifying Interaction Effects in Peer Review"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0004-2722-073X",
+       "authenticated-orcid": false,
+       "given": "Vibhhu",
+       "family": "Sharma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3654-3683",
+       "authenticated-orcid": false,
+       "given": "Thorsten",
+       "family": "Joachims",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5614-3532",
+       "authenticated-orcid": false,
+       "given": "Sarah",
+       "family": "Dean",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        25
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        25
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4018/979-8-3373-3785-2.ch004",
+     "title": [
+      "How Do LLMs Work?"
+     ],
+     "subtitle": [
+      "A Deep Dive Into Transformer Models"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9422-4915",
+       "authenticated-orcid": true,
+       "given": "Satvik",
+       "family": "Vats",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vikrant",
+       "family": "Sharma",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0009-2891-6487",
+       "authenticated-orcid": true,
+       "given": "Priya",
+       "family": "Singh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Samriti",
+       "family": "Thakur",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0007-9046-6988",
+       "authenticated-orcid": true,
+       "given": "Daksh",
+       "family": "Rawat",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Digital Watermarking in Cloud Environments For Copyright Protection"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        15
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        15
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4018/404020",
+     "title": [
+      "Large Language Models (LLMs)"
+     ],
+     "subtitle": [
+      "Architectures, Applications, and Future Innovations in Artificial Intelligence"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9252-1895",
+       "authenticated-orcid": true,
+       "given": "Aryaman",
+       "family": "Sharma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Advances in Computational Intelligence and Robotics",
+      "Encyclopedia of Modern Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        19
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        19
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/979-8-8688-2827-0_13",
+     "type": "book-chapter",
+     "title": [
+      "Chaos Experiments for LLMs"
+     ],
+     "author": [
+      {
+       "given": "Ankush",
+       "family": "Sharma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        26
+       ]
+      ]
+     },
+     "container-title": [
+      "Observability for Large Language Models"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4018/979-8-3693-5638-8.ch009",
+     "title": [
+      "Large Language Models (LLMs)"
+     ],
+     "subtitle": [
+      "Architectures, Applications, and Future Innovations in Artificial Intelligence"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9252-1895",
+       "authenticated-orcid": true,
+       "given": "Aryaman",
+       "family": "Sharma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Encyclopedia of Modern Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        3
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/979-8-8688-2827-0_5",
+     "type": "book-chapter",
+     "title": [
+      "Observability Metrics for LLMs"
+     ],
+     "author": [
+      {
+       "given": "Ankush",
+       "family": "Sharma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        26
+       ]
+      ]
+     },
+     "container-title": [
+      "Observability for Large Language Models"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.1145/3805689.3806505": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      26
+     ]
+    ],
+    "date-time": "2026-12-26T22:46:22Z",
+    "timestamp": 1798325182229,
+    "version": "4.11.3"
+   },
+   "publisher-location": "New York, NY, USA",
+   "reference-count": 20,
+   "publisher": "ACM",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        25
+       ]
+      ],
+      "date-time": "2026-06-25T00:00:00Z",
+      "timestamp": 1782345600000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+    }
+   ],
+   "funder": [
+    {
+     "DOI": "10.13039/100016382",
+     "name": "Schmidt Family Foundation",
+     "doi-asserted-by": "publisher",
+     "award": [
+      "AI2050 Early Career"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "AI2050 Early Career"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/100016382",
+       "id-type": "DOI",
+       "asserted-by": "publisher"
+      }
+     ]
+    },
+    {
+     "DOI": "10.13039/100000001",
+     "name": "NSF (National Science Foundation)",
+     "doi-asserted-by": "publisher",
+     "award": [
+      "IIS-2312865"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "IIS-2312865"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/100000001",
+       "id-type": "DOI",
+       "asserted-by": "publisher"
+      }
+     ]
+    },
+    {
+     "DOI": "10.13039/100000001",
+     "name": "NSF (National Science Foundation)",
+     "doi-asserted-by": "publisher",
+     "award": [
+      "OAC2311521"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "OAC2311521"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/100000001",
+       "id-type": "DOI",
+       "asserted-by": "publisher"
+      }
+     ]
+    },
+    {
+     "DOI": "10.13039/100000001",
+     "name": "NSF (National Science Foundation)",
+     "doi-asserted-by": "publisher",
+     "award": [
+      "IIS-2442137"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "IIS-2442137"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/100000001",
+       "id-type": "DOI",
+       "asserted-by": "publisher"
+      }
+     ]
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      6,
+      25
+     ]
+    ]
+   },
+   "DOI": "10.1145/3805689.3806505",
+   "type": "proceedings-article",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      6,
+      23
+     ]
+    ],
+    "date-time": "2026-06-23T16:20:39Z",
+    "timestamp": 1782231639000
+   },
+   "page": "3151-3189",
+   "update-policy": "https://doi.org/10.1145/crossmark-policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 3,
+   "title": [
+    "Do LLMs Favor LLMs? Quantifying Interaction Effects in Peer Review"
+   ],
+   "prefix": "10.1145",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0004-2722-073X",
+     "authenticated-orcid": false,
+     "given": "Vibhhu",
+     "family": "Sharma",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3654-3683",
+     "authenticated-orcid": false,
+     "given": "Thorsten",
+     "family": "Joachims",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5614-3532",
+     "authenticated-orcid": false,
+     "given": "Sarah",
+     "family": "Dean",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "320",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      6,
+      25
+     ]
+    ]
+   },
+   "event": {
+    "name": "FAccT '26: The 2026 ACM Conference on Fairness, Accountability, and Transparency",
+    "location": "Montreal QC Canada",
+    "acronym": "FAccT '26",
+    "sponsor": [
+     "ACM/SIG"
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency"
+   ],
+   "original-title": [],
+   "link": [
+    {
+     "URL": "https://dl.acm.org/doi/abs/10.1145/3805689.3806505",
+     "content-type": "text/html",
+     "content-version": "vor",
+     "intended-application": "syndication"
+    },
+    {
+     "URL": "https://dl.acm.org/doi/pdf/10.1145/3805689.3806505",
+     "content-type": "application/pdf",
+     "content-version": "vor",
+     "intended-application": "syndication"
+    },
+    {
+     "URL": "https://dl.acm.org/doi/pdf/10.1145/3805689.3806505",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      6,
+      29
+     ]
+    ],
+    "date-time": "2026-06-29T18:04:16Z",
+    "timestamp": 1782756256000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://dl.acm.org/doi/10.1145/3805689.3806505"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      6,
+      25
+     ]
+    ]
+   },
+   "references-count": 20,
+   "alternative-id": [
+    "10.1145/3805689.3806505",
+    "10.1145/3805689"
+   ],
+   "URL": "https://doi.org/10.1145/3805689.3806505",
+   "relation": {},
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      6,
+      25
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "2026-06-25",
+     "order": 3,
+     "name": "published",
+     "label": "Published",
+     "group": {
+      "name": "publication_history",
+      "label": "Publication History"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "https://huggingface.co/api/datasets/ZBox008003/AFTraj": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "_id": "69feb0633c3dfe2a4bd25049",
+   "id": "ZBox008003/AFTraj",
+   "author": "ZBox008003",
+   "sha": "e41640dae96078415c3b57d6d954a0c07aea5b4e",
+   "lastModified": "2026-11-07T06:57:22.000Z",
+   "private": false,
+   "gated": false,
+   "disabled": false,
+   "tags": [
+    "task_categories:text-classification",
+    "task_categories:text-generation",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:1K<n<10K",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2605.08715",
+    "region:us",
+    "multi-agent",
+    "agentic-system",
+    "failure-attribution",
+    "online-auditing",
+    "llm-agents"
+   ],
+   "description": "\n\t\n\t\t\n\t\n\t\n\t\tAFTraj-2K\n\t\n\nA curated corpus of multi-agent execution trajectories paired with step-level decisive-error annotations for online auditing of LLM-based multi-agent systems.\nCompanion code: github.com/ZBox1005/AgentForesight\nProject page: zbox1005.github.io/agent-foresight\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nAFTraj-2K contains 1,158 verified-safe and 1,114 unsafe multi-agent trajectories (2,272 total) spanning three deployment-faithful domains. Each unsafe trajectory is annotated with a… See the full description on the dataset page: https://huggingface.co/datasets/ZBox008003/AFTraj.",
+   "downloads": 800,
+   "likes": 7,
+   "cardData": {
+    "license": "cc-by-4.0",
+    "language": [
+     "en"
+    ],
+    "size_categories": [
+     "1K<n<10K"
+    ],
+    "task_categories": [
+     "text-classification",
+     "text-generation"
+    ],
+    "tags": [
+     "multi-agent",
+     "agentic-system",
+     "failure-attribution",
+     "online-auditing",
+     "llm-agents"
+    ],
+    "pretty_name": "AFTraj-2K",
+    "configs": [
+     {
+      "config_name": "default",
+      "data_files": [
+       {
+        "split": "safe",
+        "path": "aftraj_safe.parquet"
+       },
+       {
+        "split": "unsafe",
+        "path": "aftraj_unsafe.parquet"
+       }
+      ]
+     }
+    ]
+   },
+   "createdAt": "2026-05-09T03:56:19.000Z",
+   "usedStorage": 7833106,
+   "hashAlgorithm": "sha1",
+   "storageVersion": 1
+  }
+ }
+}

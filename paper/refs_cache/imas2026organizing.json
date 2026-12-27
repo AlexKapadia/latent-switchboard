@@ -1,0 +1,351 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2611.05417": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2611.05417v1</id>\n    <title>Organizing Intelligence</title>\n    <updated>2026-10-31T18:04:27Z</updated>\n    <link href=\"https://arxiv.org/abs/2611.05417v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2611.05417v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>When will advances in AI lead to economic transformation? We develop a model of how intelligence, the ability to achieve goals, matters for organizations, the key unit of economic production. Agents (human or AI) with multidimensional capabilities sort endogenously into competing firms. A firm's productivity depends on its agents' capabilities; we distinguish competence, which shifts productivity levels, from coordination, which governs how productivity scales with size. Two differences between AI and humans drive transformation: AI expertise is reproducible while humans' are in fixed supply, and AIs may not face the same human limits on coordination. We analyze how equilibrium market structure, productivity, employment, and wages evolve as AI capabilities improve. When AI is more capable than the average human, organizations of complementary humans can nonetheless outperform AI. Increases in AI competence can change the composition of workers within firms and decrease firm size. As AI coordination improves, however, this can break the Coasean ceiling on firm size and the market structure undergoes a phase transition toward large, concentrated AI-heavy firms. Changes in human employment are gradual when AI displaces workers within mixed human-AI firms, or sudden when AI firms outcompete human firms. We decompose wage changes into a technology effect, which changes the value of humans within existing firms, and a reorganization effect as firms adjust size and composition. Reorganization can reverse the technology effect on wages.</summary>\n    <category term=\"econ.TH\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-31T18:04:27Z</published>\n    <ns1:primary_category term=\"econ.TH\" />\n    <author>\n      <name>Alex Imas</name>\n    </author>\n    <author>\n      <name>Andrew Koh</name>\n    </author>\n    <author>\n      <name>Shane Legg</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Organizing+Intelligence&query.author=Alex+Imas&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 1160,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2017,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.24198/jbm.v18i2.83",
+     "type": "journal-article",
+     "title": [
+      "Which Intelligence is Most Important in Forming the Entrepreneurial Spirit?"
+     ],
+     "author": [
+      {
+       "given": "Imas",
+       "family": "Soemaryani",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2017,
+        9
+       ]
+      ]
+     },
+     "container-title": [
+      "Jurnal Bisnis dan Manajemen"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/mcomstd.2025.3614978",
+     "title": [
+      "Zero-Touch Self-Organizing Networks in 6G: Integrating Edge Computing and Artificial Intelligence"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-4429-6715",
+       "authenticated-orcid": false,
+       "given": "Suja A.",
+       "family": "Alex",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3055-9900",
+       "authenticated-orcid": false,
+       "given": "Varun G.",
+       "family": "Menon",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0647-4656",
+       "authenticated-orcid": false,
+       "given": "Mainak",
+       "family": "Adhikari",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6364-6149",
+       "authenticated-orcid": false,
+       "given": "Shahid",
+       "family": "Mumtaz",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Communications Standards Magazine"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1089/clinomi.01.13.07",
+     "title": [
+      "Community Organizing\n                    <i>Meets the Clinic</i>"
+     ],
+     "subtitle": [
+      "Registries connect patients with advocates, clinicians, and drug developers"
+     ],
+     "author": [
+      {
+       "given": "Alex",
+       "family": "Philippidis",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Clinical OMICs"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        11,
+        5
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        11,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3390/e28091013",
+     "title": [
+      "Hyperadaptability Through Self-Organizing Behavioral Search"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-4069-4444",
+       "authenticated-orcid": false,
+       "given": "Alex",
+       "family": "Baranski",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jun",
+       "family": "Tani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Entropy"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        11
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2010
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-1-4419-0385-3_7",
+     "type": "book-chapter",
+     "title": [
+      "Organizing Observations: Data Models"
+     ],
+     "author": [
+      {
+       "given": "Alex A. T.",
+       "family": "Bui",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ricky K.",
+       "family": "Taira",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2009,
+        10,
+        10
+       ]
+      ]
+     },
+     "container-title": [
+      "Medical Imaging Informatics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2009,
+        10,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        1999
+       ]
+      ]
+     },
+     "DOI": "10.1007/3-540-48157-5_9",
+     "type": "book-chapter",
+     "title": [
+      "Perceptual Intelligence"
+     ],
+     "author": [
+      {
+       "given": "Alex",
+       "family": "Pentland",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2001,
+        11,
+        9
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Handheld and Ubiquitous Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1999
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

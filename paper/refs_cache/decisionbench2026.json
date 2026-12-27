@@ -1,0 +1,559 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2605.19099": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2605.19099v1</id>\n    <title>DecisionBench: A Benchmark for Emergent Delegation in Long-Horizon Agentic Workflows</title>\n    <updated>2026-05-18T20:37:14Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.19099v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2605.19099v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>We introduce DecisionBench, a benchmark substrate for emergent delegation in long-horizon agentic workflows. The substrate fixes a task suite (GAIA, tau-bench, BFCL multi-turn), a peer-model pool (11 models, 7 vendor families), a delegation interface (call_model plus an optional read_profile channel), a deterministic skill-annotation layer, and a multi-axis metric suite covering quality, cost, latency, delegation rate, routing fidelity-at-k, vendor self-preference, and a counterfactual-delegation ceiling. The substrate is agnostic to how peer information is generated or delivered, so learned routers, richer peer memories, adaptive profile construction, and multi-step delegation can all be evaluated against it. We characterize the substrate with a five-condition reference sweep on the full pool (n=23,375 task instances). Three benchmark-level findings emerge: (i) mean end-task quality is statistically indistinguishable across the four awareness conditions (|beta| &lt;= 0.010, p &gt;= 0.21), so quality-only evaluation would miss the orchestration signal; (ii) routing fidelity-at-1 ranges from 7.5% to 29.5% across conditions at near-equal mean quality, with delivery channel (on-demand tool vs. preloaded description) dominating description content; (iii) a counterfactual ceiling places perfect delegation 15-31 percentage points above measured performance on every suite, locating large unrealized headroom for future orchestration methods. We release the substrate, annotation layer, reference intervention suite, analysis pipeline, and 220 per-condition run archives.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-05-18T20:37:14Z</published>\n    <ns1:comment>28 pages, 9 figures, 11 tables. Code and data: https://huggingface.co/decisionbench</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Yuxuan Gao</name>\n    </author>\n    <author>\n      <name>Megan Wang</name>\n    </author>\n    <author>\n      <name>Yi Ling Yu</name>\n    </author>\n    <author>\n      <name>Zijian Carl Ma</name>\n    </author>\n    <author>\n      <name>Ao Qu</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=DecisionBench%3A+A+Benchmark+for+Emergent+Delegation+in+Long-Horizon+Agentic+Workflows&query.author=Yuxuan+Gao&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 10696,
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.6799498",
+     "title": [
+      "DecisionBench: A Benchmark for Emergent Delegation in Long-Horizon Agentic Workflows"
+     ],
+     "author": [
+      {
+       "given": "Yuxuan",
+       "family": "Gao",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Megan",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yi Ling",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zijian",
+       "family": "Carl Ma",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ao",
+       "family": "Qu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/2026.emnlp-main.2039",
+     "title": [
+      "Emergent Backdoors in Agentic Recursive Training"
+     ],
+     "author": [
+      {
+       "given": "Xuan",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuliang",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kejiang",
+       "family": "Ye",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Cheng-zhong",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xitong",
+       "family": "Gao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.52202/085713-4031",
+     "title": [
+      "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation"
+     ],
+     "author": [
+      {
+       "given": "Songhao",
+       "family": "Han",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Boxiang",
+       "family": "Qiu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yue",
+       "family": "Liao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Siyuan",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chen",
+       "family": "Gao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shuicheng",
+       "family": "Yan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Si",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Advances in Neural Information Processing Systems 38"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.7200098",
+     "title": [
+      "Event-centred Auditing of Multi-horizon Conformal Intervals: A Reproducible Simulation Benchmark with Electricity-load Stress Tests"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0002-6280-3717",
+       "authenticated-orcid": true,
+       "given": "Yuxuan",
+       "family": "Huang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2026.findings-acl.359",
+     "title": [
+      "Attribution-Based Analysis and Optimization of Modular Agentic Workflows"
+     ],
+     "author": [
+      {
+       "given": "Yingxuan",
+       "family": "Yang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bo",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Siyuan",
+       "family": "Qi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chao",
+       "family": "Feng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Haoyi",
+       "family": "Hu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuxuan",
+       "family": "Zhu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jinbo",
+       "family": "Hu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Haoran",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ziyi",
+       "family": "He",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiao",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "ZongYu",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Muning",
+       "family": "Wen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lin",
+       "family": "Qiu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xuezhi",
+       "family": "Cao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xunliang",
+       "family": "Cai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yong",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Weinan",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: ACL 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-10101463/v1",
+     "title": [
+      "Execution Horizon Laws: A 31-Model Census of\nSelf-Conditioning, a Half-Retention Regularity, and the Limits of First-Step\nAccuracy in Long-Horizon LLM Execution"
+     ],
+     "author": [
+      {
+       "given": "Tianqi",
+       "family": "Bu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuxuan",
+       "family": "Peng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        23
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

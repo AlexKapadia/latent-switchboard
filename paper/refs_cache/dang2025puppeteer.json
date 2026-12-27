@@ -1,0 +1,984 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2505.19591": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2505.19591v2</id>\n    <title>Multi-Agent Collaboration via Evolving Orchestration</title>\n    <updated>2025-10-21T07:30:02Z</updated>\n    <link href=\"https://arxiv.org/abs/2505.19591v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2505.19591v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Large language models (LLMs) have achieved remarkable results across diverse downstream tasks, but their monolithic nature restricts scalability and efficiency in complex problem-solving. While recent research explores multi-agent collaboration among LLMs, most approaches rely on static organizational structures that struggle to adapt as task complexity and agent numbers grow, resulting in coordination overhead and inefficiencies. To this end, we propose a puppeteer-style paradigm for LLM-based multi-agent collaboration, where a centralized orchestrator (\"puppeteer\") dynamically directs agents (\"puppets\") in response to evolving task states. This orchestrator is trained via reinforcement learning to adaptively sequence and prioritize agents, enabling flexible and evolvable collective reasoning. Experiments on closed- and open-domain scenarios show that this method achieves superior performance with reduced computational costs. Analyses further reveal that the key improvements consistently stem from the emergence of more compact, cyclic reasoning structures under the orchestrator's evolution. Our code is available at https://github.com/OpenBMB/ChatDev/tree/puppeteer.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-05-26T07:02:17Z</published>\n    <ns1:comment>accepted at NeurIPS 2025</ns1:comment>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Yufan Dang</name>\n    </author>\n    <author>\n      <name>Chen Qian</name>\n    </author>\n    <author>\n      <name>Xueheng Luo</name>\n    </author>\n    <author>\n      <name>Jingru Fan</name>\n    </author>\n    <author>\n      <name>Zihao Xie</name>\n    </author>\n    <author>\n      <name>Ruijie Shi</name>\n    </author>\n    <author>\n      <name>Weize Chen</name>\n    </author>\n    <author>\n      <name>Cheng Yang</name>\n    </author>\n    <author>\n      <name>Xiaoyin Che</name>\n    </author>\n    <author>\n      <name>Ye Tian</name>\n    </author>\n    <author>\n      <name>Xuantang Xiong</name>\n    </author>\n    <author>\n      <name>Lei Han</name>\n    </author>\n    <author>\n      <name>Zhiyuan Liu</name>\n    </author>\n    <author>\n      <name>Maosong Sun</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Multi-Agent+Collaboration+via+Evolving+Orchestration&query.author=Yufan+Dang&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 5495,
+   "items": [
+    {
+     "DOI": "10.52202/085713-5502",
+     "title": [
+      "Multi-Agent Collaboration via Evolving Orchestration"
+     ],
+     "author": [
+      {
+       "given": "Yufan",
+       "family": "Dang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chen",
+       "family": "Qian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xueheng",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jingru",
+       "family": "Fan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zihao",
+       "family": "Xie",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ruijie",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Weize",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Cheng",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaoyin",
+       "family": "Che",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ye",
+       "family": "Tian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xuantang",
+       "family": "Xiong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lei",
+       "family": "Han",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhiyuan",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Maosong",
+       "family": "Sun",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Advances in Neural Information Processing Systems 38"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2025.findings-acl.541",
+     "title": [
+      "Multi-Agent Collaboration via Cross-Team Orchestration"
+     ],
+     "author": [
+      {
+       "given": "Zhuoyun",
+       "family": "Du",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chen",
+       "family": "Qian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Wei",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zihao",
+       "family": "Xie",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "YiFei",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rennai",
+       "family": "Qiu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yufan",
+       "family": "Dang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Weize",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Cheng",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ye",
+       "family": "Tian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xuantang",
+       "family": "Xiong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lei",
+       "family": "Han",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: ACL 2025"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        5
+       ]
+      ]
+     },
+     "DOI": "10.1145/3805862.3805950",
+     "type": "proceedings-article",
+     "title": [
+      "Decentralized Multi-Agent Task Offloading via Meta-Learning Transfer Networks"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-3480-1442",
+       "authenticated-orcid": false,
+       "given": "Hoa",
+       "family": "Tran-Dang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2977-5964",
+       "authenticated-orcid": false,
+       "given": "Dong-Seong",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        18
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 2026 11th International Conference on Intelligent Information Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.jenvman.2023.119457",
+     "title": [
+      "Multi-agent collaborative model of e-waste recycling"
+     ],
+     "author": [
+      {
+       "given": "Ming",
+       "family": "Gao",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7989-3283",
+       "authenticated-orcid": false,
+       "given": "Yufan",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of Environmental Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-981-95-7299-1_23",
+     "type": "book-chapter",
+     "title": [
+      "MedShard: Privacy-Preserving EMR QC with Rule Sharding and Multi-agent Collaboration"
+     ],
+     "author": [
+      {
+       "given": "Sizhe",
+       "family": "Dang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xin",
+       "family": "Lai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yifei",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Penggang",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Huqing",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        28
+       ]
+      ]
+     },
+     "container-title": [
+      "Communications in Computer and Information Science",
+      "Health Information Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.21437/interspeech.2026-1313",
+     "title": [
+      "EChO-Agent: Evidence Chain Orchestration Agent for Audio Reasoning"
+     ],
+     "author": [
+      {
+       "given": "Siyuan",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jian",
+       "family": "Zong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Junyu",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Peiyuan",
+       "family": "Jiang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiahao",
+       "family": "Yan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jingyu",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tianrui",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaobao",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Longbiao",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jianwu",
+       "family": "Dang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Interspeech 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        27
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        27
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.52202/085713-5502": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      22
+     ]
+    ],
+    "date-time": "2026-12-22T14:59:13Z",
+    "timestamp": 1797951553602,
+    "version": "4.11.3"
+   },
+   "publisher-location": "San Diego, California, USA",
+   "reference-count": 0,
+   "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "DOI": "10.52202/085713-5502",
+   "type": "proceedings-article",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      6
+     ]
+    ],
+    "date-time": "2026-08-06T14:44:29Z",
+    "timestamp": 1786027469000
+   },
+   "page": "182975-183009",
+   "source": "Crossref",
+   "is-referenced-by-count": 10,
+   "title": [
+    "Multi-Agent Collaboration via Evolving Orchestration"
+   ],
+   "prefix": "10.52202",
+   "author": [
+    {
+     "given": "Yufan",
+     "family": "Dang",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Chen",
+     "family": "Qian",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xueheng",
+     "family": "Luo",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jingru",
+     "family": "Fan",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Zihao",
+     "family": "Xie",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ruijie",
+     "family": "Shi",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Weize",
+     "family": "Chen",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Cheng",
+     "family": "Yang",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xiaoyin",
+     "family": "Che",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ye",
+     "family": "Tian",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xuantang",
+     "family": "Xiong",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Lei",
+     "family": "Han",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Zhiyuan",
+     "family": "Liu",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Maosong",
+     "family": "Sun",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "29733",
+   "event": {
+    "name": "Advances in Neural Information Processing Systems 38",
+    "theme": "39th Conference on Neural Information Processing Systems (NeurIPS 2025)",
+    "location": "San Diego, California, USA and Mexico City, Mexico",
+    "acronym": "NeurIPS 2025",
+    "number": "38",
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       30
+      ]
+     ]
+    },
+    "end": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       7
+      ]
+     ]
+    }
+   },
+   "container-title": [
+    "Advances in Neural Information Processing Systems 38"
+   ],
+   "original-title": [],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      22
+     ]
+    ],
+    "date-time": "2026-12-22T14:00:19Z",
+    "timestamp": 1797948019000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "http://www.proceedings.com/085713-5502.html"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "references-count": 0,
+   "URL": "https://doi.org/10.52202/085713-5502",
+   "relation": {},
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   }
+  }
+ }
+}

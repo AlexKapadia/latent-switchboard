@@ -1,0 +1,585 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2602.00966": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2602.00966v3</id>\n    <title>Symphony-Coord: Learning Who Should Play Next in Multi-Agent LLM Systems</title>\n    <updated>2026-12-20T04:36:15Z</updated>\n    <link href=\"https://arxiv.org/abs/2602.00966v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2602.00966v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Selecting suitable executors is a key challenge in multi-agent large language model systems, where agent effectiveness depends on task requirements and runtime conditions, and feedback may become available only after output aggregation. We introduce Symphony-Coord, a framework that learns subtask-level executor routing from post-vote feedback. Capability-Guided Screening (CGS) forms a small shortlist using capability match, prior success, and reliability, while Contextual Bandit Routing (CBR) applies LinUCB to select an executor using task and service context. Outputs are aggregated by majority voting within subtasks and weighted voting across plans, with feedback linked to the originating routing decisions. Under stationary linear-reward assumptions and optimal-candidate retention, we establish a high-probability $\\widetilde{O}(d\\sqrt{T})$ selector-regret bound for immediate feedback over $T$ routing decisions with $d$-dimensional contexts. We extend the analysis to bounded, action-attributed grouped feedback under a joint sub-Gaussian condition, separating screening loss from selection regret and quantifying the effects of delay and within-group dependence. On GSM8K, BIG-Bench Hard, and MedicalQA, Symphony-Coord achieves the highest three-benchmark mean accuracy for each of three evaluated backbones, exceeding the strongest baseline mean within each backbone by 1.0-4.7 percentage points. With a three-candidate shortlist, measured routing overhead remains below 100 ms for a pool of 100 executors. Ablations and stress tests further characterize component contributions and adaptation to changes in tasks and executor conditions.</summary>\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-02-01T01:59:16Z</published>\n    <ns1:comment>41 pages,15 figures</ns1:comment>\n    <ns1:primary_category term=\"cs.MA\" />\n    <author>\n      <name>Zhaoyang Guan</name>\n    </author>\n    <author>\n      <name>Huixi Cao</name>\n    </author>\n    <author>\n      <name>Jingchun Huan</name>\n    </author>\n    <author>\n      <name>Ming Zhong</name>\n    </author>\n    <author>\n      <name>Jiarui Zhang</name>\n    </author>\n    <author>\n      <name>Jierui Li</name>\n    </author>\n    <author>\n      <name>Yin Wang</name>\n    </author>\n    <author>\n      <name>Eric Yang</name>\n    </author>\n    <author>\n      <name>Kaize Ding</name>\n    </author>\n    <author>\n      <name>Tianyu Shi</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Symphony-Coord%3A+Learning+Who+Should+Play+Next+in+Multi-Agent+LLM+Systems&query.author=Zhaoyang+Guan&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 16107,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-030-82136-4_6",
+     "type": "book-chapter",
+     "title": [
+      "Multi-hop Learning Promote Cooperation in Multi-agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Xingyu",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Runyu",
+       "family": "Guan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tao",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Le",
+       "family": "Han",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yu",
+       "family": "Qin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yi",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        8,
+        7
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Knowledge Science, Engineering and Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tmc.2026.3682994",
+     "title": [
+      "LLM-Driven Stationarity-Aware Expert Demonstrations for Multi-Agent Reinforcement Learning in Mobile Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-8044-2176",
+       "authenticated-orcid": false,
+       "given": "Tianyang",
+       "family": "Duan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4082-2060",
+       "authenticated-orcid": false,
+       "given": "Zongyuan",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4463-5652",
+       "authenticated-orcid": false,
+       "given": "Zheng",
+       "family": "Lin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0003-1343-7308",
+       "authenticated-orcid": false,
+       "given": "Songxiao",
+       "family": "Guo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6133-8388",
+       "authenticated-orcid": false,
+       "given": "Xiuxian",
+       "family": "Guan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3603-3886",
+       "authenticated-orcid": false,
+       "given": "Guangyu",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0844-9879",
+       "authenticated-orcid": false,
+       "given": "Zihan",
+       "family": "Fang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0006-7739-8469",
+       "authenticated-orcid": false,
+       "given": "Haotian",
+       "family": "Meng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6298-846X",
+       "authenticated-orcid": false,
+       "given": "Xia",
+       "family": "Du",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2447-1806",
+       "authenticated-orcid": false,
+       "given": "Ji-Zhe",
+       "family": "Zhou",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7746-440X",
+       "authenticated-orcid": false,
+       "given": "Heming",
+       "family": "Cui",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7036-5158",
+       "authenticated-orcid": false,
+       "given": "Jun",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6502-9910",
+       "authenticated-orcid": false,
+       "given": "Yue",
+       "family": "Gao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Mobile Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        10
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.70675/8d6acb93ze140z49acz8fafzf1f824618835",
+     "title": [
+      "Decision-Making in multi-agent systems : delays, adaptivity, and learning in games"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-5287-897X",
+       "authenticated-orcid": false,
+       "given": "Yu-Guan",
+       "family": "Hsieh",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "dissertation",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2025.findings-ijcnlp.107",
+     "title": [
+      "OPTAGENT: Optimizing Multi-Agent LLM Interactions Through Verbal Reinforcement Learning for Enhanced Reasoning"
+     ],
+     "author": [
+      {
+       "given": "Zhenyu",
+       "family": "Bi",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Meng",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yang",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Swastik",
+       "family": "Roy",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Weijie",
+       "family": "Guan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Morteza",
+       "family": "Ziyadi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xuan",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        9,
+        16
+       ]
+      ]
+     },
+     "DOI": "10.1093/imamci/dnz026",
+     "type": "journal-article",
+     "title": [
+      "Data-sampling controllability of multi-agent systems"
+     ],
+     "author": [
+      {
+       "given": "Bin",
+       "family": "Zhao",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yongqiang",
+       "family": "Guan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        10,
+        15
+       ]
+      ]
+     },
+     "container-title": [
+      "IMA Journal of Mathematical Control and Information"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        10,
+        15
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1002/asjc.809",
+     "type": "journal-article",
+     "title": [
+      "Multi‐Consensus of Nonlinearly Networked Multi‐Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Juan",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhi‐Hong",
+       "family": "Guan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Guanrong",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2013,
+        11,
+        27
+       ]
+      ]
+     },
+     "container-title": [
+      "Asian Journal of Control"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2013,
+        11,
+        27
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

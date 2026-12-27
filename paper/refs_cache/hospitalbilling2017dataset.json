@@ -1,0 +1,291 @@
+{
+ "https://api.crossref.org/works/10.4121/uuid%3A76c46b83-c930-4798-a1c9-4be94dfeb741": {
+  "status": "404",
+  "accessed": "2026-12-27",
+  "body": null
+ },
+ "https://api.datacite.org/dois/10.4121/uuid%3A76c46b83-c930-4798-a1c9-4be94dfeb741": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "doi": "10.4121/uuid:76c46b83-c930-4798-a1c9-4be94dfeb741",
+   "prefix": "10.4121",
+   "suffix": "uuid:76c46b83-c930-4798-a1c9-4be94dfeb741",
+   "identifiers": [],
+   "alternateIdentifiers": [],
+   "creators": [
+    {
+     "name": "Mannhardt, Felix",
+     "nameType": "Personal",
+     "givenName": "Felix",
+     "familyName": "Mannhardt",
+     "nameIdentifiers": [
+      {
+       "nameIdentifier": "0000-0003-1733-777X",
+       "nameIdentifierScheme": "https://orcid.org/"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "Hospital Billing - Event Log"
+    }
+   ],
+   "publisher": "Eindhoven University of Technology",
+   "container": {},
+   "publicationYear": 2017,
+   "subjects": [
+    {
+     "subject": "Business and Management",
+     "subjectScheme": "Australian and New Zealand Standard Research Classification (ANZSRC), 2008",
+     "classificationCode": "1503"
+    },
+    {
+     "subject": "FOS: Economics and business",
+     "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+     "subjectScheme": "Fields of Science and Technology (FOS)"
+    },
+    {
+     "subject": "000 Computer science, knowledge &amp; systems"
+    },
+    {
+     "subject": "Billing process"
+    },
+    {
+     "subject": "Event log"
+    },
+    {
+     "subject": "Hospital"
+    },
+    {
+     "subject": "IEEE Task Force on Process Mining"
+    },
+    {
+     "subject": "Process mining"
+    },
+    {
+     "subject": "real life event logs"
+    },
+    {
+     "subject": "Time: 2012-12-13T10:13:18+01:00 / 2016-01-19T08:58:56+01:00"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Eindhoven University Of Technology, Department Of Mathematics And Computer Science",
+     "nameType": "Organizational",
+     "affiliation": [],
+     "contributorType": "Other",
+     "nameIdentifiers": []
+    }
+   ],
+   "dates": [
+    {
+     "date": "2017-08-01",
+     "dateType": "Issued"
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [
+    {
+     "relationType": "References",
+     "relatedIdentifier": "https://doi.org/10.1007/978-3-319-59536-8_34",
+     "relatedIdentifierType": "URL"
+    }
+   ],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [
+    "media types: application/x-gzip, text/plain, text/xml"
+   ],
+   "version": "1",
+   "rightsList": [
+    {
+     "rights": "4TU General Terms of Use",
+     "rightsUri": "https://doi.org/10.4121/resource:terms_of_use"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "The 'Hospital Billing' event log was obtained from the financial modules of the ERP system of a regional hospital. The event log contains events that are related to the billing of medical services that have been provided by the hospital. Each trace of the event log records the activities executed to bill a package of medical services that were bundled together. The event log does not contain information about the actual medical services provided by the hospital. The 100,000 traces in the event log are a random sample of process instances that were recorded over three years. Several attributes such as the 'state' of the process, the 'caseType', the underlying 'diagnosis' etc. are included in the event log. Events and attribute values have been anonymized. The time stamps of events have been randomized for this purpose, but the time between events within a trace has not been altered. More information about the event log can be found in the related publications.",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjQvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40MTIxL1VVSUQ6NzZDNDZCODMtQzkzMC00Nzk4LUExQzktNEJFOTRERkVCNzQxPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5GZWxpeCBNYW5uaGFyZHQ8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkZlbGl4PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPk1hbm5oYXJkdDwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMy0xNzMzLTc3N1g8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5Ib3NwaXRhbCBCaWxsaW5nIC0gRXZlbnQgTG9nPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPkVpbmRob3ZlbiBVbml2ZXJzaXR5IG9mIFRlY2hub2xvZ3k8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMTc8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGFzZXQ8L3Jlc291cmNlVHlwZT4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJBdXN0cmFsaWFuIGFuZCBOZXcgWmVhbGFuZCBTdGFuZGFyZCBSZXNlYXJjaCBDbGFzc2lmaWNhdGlvbiAoQU5aU1JDKSwgMjAwOCIgY2xhc3NpZmljYXRpb25Db2RlPSIxNTAzIj5CdXNpbmVzcyBhbmQgTWFuYWdlbWVudDwvc3ViamVjdD4KICAgIDxzdWJqZWN0PjAwMCBDb21wdXRlciBzY2llbmNlLCBrbm93bGVkZ2UgJmFtcDsgc3lzdGVtczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkJpbGxpbmcgcHJvY2Vzczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkV2ZW50IGxvZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pkhvc3BpdGFsPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+SUVFRSBUYXNrIEZvcmNlIG9uIFByb2Nlc3MgTWluaW5nPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+UHJvY2VzcyBtaW5pbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5yZWFsIGxpZmUgZXZlbnQgbG9nczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PlRpbWU6IDIwMTItMTItMTNUMTA6MTM6MTgrMDE6MDAgLyAyMDE2LTAxLTE5VDA4OjU4OjU2KzAxOjAwPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9Ik90aGVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iT3JnYW5pemF0aW9uYWwiPkVpbmRob3ZlbiBVbml2ZXJzaXR5IG9mIFRlY2hub2xvZ3ksIERlcGFydG1lbnQgb2YgTWF0aGVtYXRpY3MgYW5kIENvbXB1dGVyIFNjaWVuY2U8L2NvbnRyaWJ1dG9yTmFtZT4KICAgIDwvY29udHJpYnV0b3I+CiAgPC9jb250cmlidXRvcnM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAxNy0wOC0wMTwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJVUkwiIHJlbGF0aW9uVHlwZT0iUmVmZXJlbmNlcyI+aHR0cHM6Ly9kb2kub3JnLzEwLjEwMDcvOTc4LTMtMzE5LTU5NTM2LThfMzQ8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxmb3JtYXRzPgogICAgPGZvcm1hdD5tZWRpYSB0eXBlczogYXBwbGljYXRpb24veC1nemlwLCB0ZXh0L3BsYWluLCB0ZXh0L3htbDwvZm9ybWF0PgogIDwvZm9ybWF0cz4KICA8dmVyc2lvbj4xPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vZG9pLm9yZy8xMC40MTIxL3Jlc291cmNlOnRlcm1zX29mX3VzZSI+NFRVIEdlbmVyYWwgVGVybXMgb2YgVXNlPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+VGhlICdIb3NwaXRhbCBCaWxsaW5nJyBldmVudCBsb2cgd2FzIG9idGFpbmVkIGZyb20gdGhlIGZpbmFuY2lhbCBtb2R1bGVzIG9mIHRoZSBFUlAgc3lzdGVtIG9mIGEgcmVnaW9uYWwgaG9zcGl0YWwuIFRoZSBldmVudCBsb2cgY29udGFpbnMgZXZlbnRzIHRoYXQgYXJlIHJlbGF0ZWQgdG8gdGhlIGJpbGxpbmcgb2YgbWVkaWNhbCBzZXJ2aWNlcyB0aGF0IGhhdmUgYmVlbiBwcm92aWRlZCBieSB0aGUgaG9zcGl0YWwuIEVhY2ggdHJhY2Ugb2YgdGhlIGV2ZW50IGxvZyByZWNvcmRzIHRoZSBhY3Rpdml0aWVzIGV4ZWN1dGVkIHRvIGJpbGwgYSBwYWNrYWdlIG9mIG1lZGljYWwgc2VydmljZXMgdGhhdCB3ZXJlIGJ1bmRsZWQgdG9nZXRoZXIuIFRoZSBldmVudCBsb2cgZG9lcyBub3QgY29udGFpbiBpbmZvcm1hdGlvbiBhYm91dCB0aGUgYWN0dWFsIG1lZGljYWwgc2VydmljZXMgcHJvdmlkZWQgYnkgdGhlIGhvc3BpdGFsLgoKVGhlIDEwMCwwMDAgdHJhY2VzIGluIHRoZSBldmVudCBsb2cgYXJlIGEgcmFuZG9tIHNhbXBsZSBvZiBwcm9jZXNzIGluc3RhbmNlcyB0aGF0IHdlcmUgcmVjb3JkZWQgb3ZlciB0aHJlZSB5ZWFycy4gU2V2ZXJhbCBhdHRyaWJ1dGVzIHN1Y2ggYXMgdGhlICdzdGF0ZScgb2YgdGhlIHByb2Nlc3MsIHRoZSAnY2FzZVR5cGUnLCB0aGUgdW5kZXJseWluZyAnZGlhZ25vc2lzJyBldGMuIGFyZSBpbmNsdWRlZCBpbiB0aGUgZXZlbnQgbG9nLiBFdmVudHMgYW5kIGF0dHJpYnV0ZSB2YWx1ZXMgaGF2ZSBiZWVuIGFub255bWl6ZWQuIFRoZSB0aW1lIHN0YW1wcyBvZiBldmVudHMgaGF2ZSBiZWVuIHJhbmRvbWl6ZWQgZm9yIHRoaXMgcHVycG9zZSwgYnV0IHRoZSB0aW1lIGJldHdlZW4gZXZlbnRzIHdpdGhpbiBhIHRyYWNlIGhhcyBub3QgYmVlbiBhbHRlcmVkLgoKTW9yZSBpbmZvcm1hdGlvbiBhYm91dCB0aGUgZXZlbnQgbG9nIGNhbiBiZSBmb3VuZCBpbiB0aGUgcmVsYXRlZCBwdWJsaWNhdGlvbnMuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+   "url": "https://data.4tu.nl/articles/_/12705113/1",
+   "contentUrl": null,
+   "metadataVersion": 12,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "mds",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 47,
+   "viewsOverTime": [
+    {
+     "yearMonth": "2025-03",
+     "total": 8
+    },
+    {
+     "yearMonth": "2025-03",
+     "total": 8
+    },
+    {
+     "yearMonth": "2025-04",
+     "total": 5
+    },
+    {
+     "yearMonth": "2025-04",
+     "total": 5
+    },
+    {
+     "yearMonth": "2025-05",
+     "total": 1
+    },
+    {
+     "yearMonth": "2025-05",
+     "total": 1
+    },
+    {
+     "yearMonth": "2025-06",
+     "total": 1
+    },
+    {
+     "yearMonth": "2025-07",
+     "total": 3
+    },
+    {
+     "yearMonth": "2025-09",
+     "total": 4
+    },
+    {
+     "yearMonth": "2025-10",
+     "total": 1
+    },
+    {
+     "yearMonth": "2025-12",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-01",
+     "total": 2
+    },
+    {
+     "yearMonth": "2026-06",
+     "total": 4
+    },
+    {
+     "yearMonth": "2026-07",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 1
+    }
+   ],
+   "downloadCount": 10,
+   "downloadsOverTime": [
+    {
+     "yearMonth": "2025-03",
+     "total": 2
+    },
+    {
+     "yearMonth": "2025-03",
+     "total": 2
+    },
+    {
+     "yearMonth": "2025-04",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-04",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-05",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-05",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-06",
+     "total": 1
+    },
+    {
+     "yearMonth": "2025-07",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-09",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-10",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-12",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-01",
+     "total": 2
+    },
+    {
+     "yearMonth": "2026-06",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-07",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 0
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 0
+    }
+   ],
+   "referenceCount": 1,
+   "citationCount": 5,
+   "citationsOverTime": [
+    {
+     "year": "2022",
+     "total": 3
+    },
+    {
+     "year": "2026",
+     "total": 2
+    }
+   ],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2017-08-01T10:39:41.000Z",
+   "registered": "2017-08-01T10:39:41.000Z",
+   "published": "2017",
+   "updated": "2025-06-01T03:38:13.000Z"
+  }
+ }
+}

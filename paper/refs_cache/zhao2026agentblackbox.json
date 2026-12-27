@@ -1,0 +1,525 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.13437": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.13437v1</id>\n    <title>AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents</title>\n    <updated>2026-12-08T16:09:03Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.13437v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.13437v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them through verified replay from appropriate restart conditions. These branches train a Counterfactual Agent World Model (CAWM) to predict outcomes and post-repair trajectories. Its primary ranking score is read before trajectory decoding. On 2WikiMultiHopQA, DBBench, and OSBench, CAWM achieves threshold-grouped average precision of .73298/.57350/.55484 and mixed-group Top-1 accuracies of .923/.796/.873. With one repair trial, CAWM recovers 84.3-92.4% of failures with a successful candidate. Across all retained failures, the corresponding rates are 15.49%, 12.16%, and 12.92%. At the same budget on 2WikiMultiHopQA, CAWM recovers 32 more failures than always applying the final-answer check.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-12-08T16:09:03Z</published>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Guoshenghui Zhao</name>\n    </author>\n    <author>\n      <name>Jinting Liu</name>\n    </author>\n    <author>\n      <name>Tan Yu</name>\n    </author>\n    <author>\n      <name>Weijie Zhao</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=AgentBlackBox%3A+Learning+Counterfactual+World+Models+for+Debugging+and+Repairing+Language+Agents&query.author=Guoshenghui+Zhao&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 68143,
+   "items": [
+    {
+     "DOI": "10.52202/075280-3419",
+     "title": [
+      "Large Language Models Are Semi-Parametric Reinforcement Learning Agents"
+     ],
+     "author": [
+      {
+       "given": "Danyang",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lu",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Situo",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hongshen",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zihan",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kai",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Advances in Neural Information Processing Systems 36"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/cvprf71909.2026.00108",
+     "title": [
+      "Learning Vision-Language-Action World Models for Autonomous Driving"
+     ],
+     "author": [
+      {
+       "given": "Guoqing",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Pin",
+       "family": "Tang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiangxuan",
+       "family": "Ren",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Guodongfang",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bailan",
+       "family": "Feng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chao",
+       "family": "Ma",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        11,
+        7
+       ]
+      ]
+     },
+     "DOI": "10.1515/jccall-2022-0032",
+     "type": "journal-article",
+     "title": [
+      "Conversational agents in language learning"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-7284-9527",
+       "authenticated-orcid": false,
+       "given": "Feiwen",
+       "family": "Xiao",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Priscilla",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hanyue",
+       "family": "Sha",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dandan",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mark",
+       "family": "Warschauer",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        3,
+        28
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of China Computer-Assisted Language Learning"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        3,
+        28
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-73242-3_19",
+     "type": "book-chapter",
+     "title": [
+      "Learning Chain of Counterfactual Thought for Bias-Robust Vision-Language Reasoning"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-1205-9475",
+       "authenticated-orcid": false,
+       "given": "Yifeng",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6439-5476",
+       "authenticated-orcid": false,
+       "given": "Ming",
+       "family": "Jiang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3054-8934",
+       "authenticated-orcid": false,
+       "given": "Qi",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        29
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Computer Vision – ECCV 2024"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        29
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1558/cj.v14i1.37-51",
+     "title": [
+      "Language Learning on the World Wide Web"
+     ],
+     "author": [
+      {
+       "given": "Yong",
+       "family": "Zhao",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "CALICO Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1996,
+        1,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        1996,
+        1,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/2026.emnlp-main.2012",
+     "title": [
+      "World Model-Guided Reinforcement Learning via Counterfactual User Engagement Simulation"
+     ],
+     "author": [
+      {
+       "given": "Ang",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xin",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bin",
+       "family": "Liang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yue",
+       "family": "Ma",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fubang",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yangyang",
+       "family": "Kang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kam-Fai",
+       "family": "Wong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

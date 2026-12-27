@@ -1,0 +1,406 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2605.11130": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2605.11130v4</id>\n    <title>HEPA: A Self-Supervised Horizon-Conditioned Event Predictive Architecture for Time Series</title>\n    <updated>2026-06-03T10:39:23Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.11130v4\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2605.11130v4\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Critical events in multivariate time series, from turbine failures to cardiac arrhythmias, demand accurate prediction, yet labeled data is scarce because such events are rare and costly to annotate. We introduce HEPA (Horizon-conditioned Event Predictive Architecture), built on two key principles. First, a causal Transformer encoder is pretrained via a Joint-Embedding Predictive Architecture (JEPA): a horizon-conditioned predictor learns to forecast future representations rather than future values, forcing the encoder to capture predictable temporal dynamics from unlabeled data alone. Second, we freeze the encoder and finetune only the predictor toward the target event, producing a monotonic survival cumulative distribution function (CDF) over horizons. With fixed architecture and optimiser hyperparameters across all benchmarks, HEPA handles water contamination, cyberattack detection, volatility regimes, and eight further event types across 11 domains, exceeding leading time-series architectures including PatchTST, iTransformer, MAE, and Chronos-2 on at least 10 of 14 benchmarks, with an order of magnitude fewer tuned parameters and, on lifecycle datasets, an order of magnitude less labeled data.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-05-11T18:38:03Z</published>\n    <ns1:comment>Spotlight at FMSD, ICML 2026. Code: https://github.com/Forgis-Labs/HEPA</ns1:comment>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Jonas Petersen</name>\n    </author>\n    <author>\n      <name>Gian-Alessandro Lombardi</name>\n    </author>\n    <author>\n      <name>Riccardo Maggioni</name>\n    </author>\n    <author>\n      <name>Camilla Mazzoleni</name>\n    </author>\n    <author>\n      <name>Federico Martelli</name>\n    </author>\n    <author>\n      <name>Philipp Petersen</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=HEPA%3A+A+Self-Supervised+Horizon-Conditioned+Event+Predictive+Architecture+for+Time+Series&query.author=Jonas+Petersen&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 5914,
+   "items": [
+    {
+     "DOI": "10.15607/rss.2026.xxii.064",
+     "title": [
+      "Self-Supervised Bootstrapping of Action-Predictive Embodied Reasoning"
+     ],
+     "author": [
+      {
+       "given": "Milan",
+       "family": "Ganai",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Katie",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jonas",
+       "family": "Frey",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Clark",
+       "family": "Barrett",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marco",
+       "family": "Pavone",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Robotics: Science and Systems XXII"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        13
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        13
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        7
+       ]
+      ]
+     },
+     "DOI": "10.1007/s00023-024-01488-1",
+     "type": "journal-article",
+     "title": [
+      "The Asymptotic Expansion of the Spacetime Metric at the Event Horizon"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-7933-0034",
+       "authenticated-orcid": false,
+       "given": "Klaus",
+       "family": "Kröncke",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Oliver",
+       "family": "Petersen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        9,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "Annales Henri Poincaré"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        9,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.5220/0012428900003654",
+     "title": [
+      "Comparison of Dimension Reduction Methods for Multivariate Time Series Pattern Recognition"
+     ],
+     "subtitle": [
+      ""
+     ],
+     "author": [
+      {
+       "given": "Patrick",
+       "family": "Petersen",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hanno",
+       "family": "Stage",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Philipp",
+       "family": "Reis",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jonas",
+       "family": "Rauch",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Eric",
+       "family": "Sax",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 13th International Conference on Pattern Recognition Applications and Methods"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1214/19-ejs1642",
+     "title": [
+      "Time series modeling on dynamic networks"
+     ],
+     "author": [
+      {
+       "given": "Jonas",
+       "family": "Krampe",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Electronic Journal of Statistics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        1,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        1,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/978-1-4615-4671-9_14",
+     "title": [
+      "Exchange Rate Prediction, Time Series Model"
+     ],
+     "author": [
+      {
+       "given": "Jonas",
+       "family": "Mockus",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Applied Optimization",
+      "A Set of Examples of Global and Discrete Optimization"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2000
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2000
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/icdl-epirob48136.2020.9278078",
+     "title": [
+      "Towards a cognitive architecture for self-supervised transfer learning for objects detection with a Humanoid Robot"
+     ],
+     "author": [
+      {
+       "given": "Jonas",
+       "family": "Gonzalez-Billandon",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Alessandra",
+       "family": "Sciutti",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Giulio",
+       "family": "Sandini",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Francesco",
+       "family": "Rea",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2020 Joint IEEE 10th International Conference on Development and Learning and Epigenetic Robotics (ICDL-EpiRob)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        10,
+        26
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        10,
+        26
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

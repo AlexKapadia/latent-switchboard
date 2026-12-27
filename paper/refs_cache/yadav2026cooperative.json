@@ -1,0 +1,374 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2604.07821": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2604.07821v2</id>\n    <title>More Capable, Less Cooperative? When LLMs Fail At Zero-Cost Collaboration</title>\n    <updated>2026-06-04T19:03:19Z</updated>\n    <link href=\"https://arxiv.org/abs/2604.07821v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2604.07821v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Large language model (LLM) agents increasingly coordinate in multi-agent systems, yet we lack an understanding of where and why cooperation fails. Many real-world coordination problems are not social dilemmas: helping others -- sharing documentation, unblocking a teammate -- costs the helper almost nothing while producing substantial collective benefit. Whether LLM agents cooperate in this regime, where helping is free and they are explicitly instructed to do so, remains unknown. We build a turn-based multi-agent environment that strips away all strategic complexity, making cooperation costless and trivially optimal. Across eight widely used LLMs, capability does not predict cooperation: OpenAI o3 reaches only 17% of optimal collective performance while the weaker o3-mini reaches 50%, despite identical instructions to maximize group revenue. Using a causal decomposition that automates one side of agent communication, we separate cooperation failures from competence failures, and find that several capable models actively withhold information despite gaining nothing from withholding. Targeted interventions address each mode: explicit protocols roughly double the performance of competence-limited models, while small sharing incentives unlock cooperation-limited ones. Our results suggest that scaling intelligence alone will not solve coordination in multi-agent systems, and will require deliberate cooperative design, even when helping costs nothing.</summary>\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-04-09T05:24:27Z</published>\n    <ns1:comment>Accepted to the ICML 2026 main conference</ns1:comment>\n    <ns1:primary_category term=\"cs.MA\" />\n    <author>\n      <name>Advait Yadav</name>\n    </author>\n    <author>\n      <name>Sid Black</name>\n    </author>\n    <author>\n      <name>Oliver Sourbut</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=More+Capable%2C+Less+Cooperative%3F+When+LLMs+Fail+At+Zero-Cost+Collaboration&query.author=Advait+Yadav&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 1439,
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.2746452",
+     "title": [
+      "When More Is Less: How Financial Market Transparency Affects Corporate Investment"
+     ],
+     "author": [
+      {
+       "given": "David",
+       "family": "Sovich",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yadav",
+       "family": "Gopalan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "SSRN Electronic Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2024.wmt-1.24",
+     "title": [
+      "CoST of breaking the LLMs"
+     ],
+     "author": [
+      {
+       "given": "Ananya",
+       "family": "Mukherjee",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Saumitra",
+       "family": "Yadav",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Manish",
+       "family": "Shrivastava",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the Ninth Conference on Machine Translation"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/mcom.001.2200353",
+     "title": [
+      "Less Revolution, More Evolution: Competitive Markets, Copper-Based Broadband Tech, and Lessons for the Future"
+     ],
+     "author": [
+      {
+       "given": "Advait",
+       "family": "Deshpande",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Allan",
+       "family": "Jones",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Communications Magazine"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        4,
+        19
+       ]
+      ]
+     },
+     "DOI": "10.1145/3544549.3582735",
+     "type": "proceedings-article",
+     "title": [
+      "Enough With “Human-AI Collaboration”"
+     ],
+     "author": [
+      {
+       "given": "Advait",
+       "family": "Sarkar",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        4,
+        19
+       ]
+      ]
+     },
+     "container-title": [
+      "Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        4,
+        19
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1001/jamaoncol.2025.3549",
+     "title": [
+      "Rethinking Ribociclib Dosage and Use in the Era of Patient-Centered Oncology—When Less Is More"
+     ],
+     "author": [
+      {
+       "given": "Rina",
+       "family": "Yadav",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Kathy D.",
+       "family": "Miller",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "JAMA Oncology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        11,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        11,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        5
+       ]
+      ]
+     },
+     "DOI": "10.1111/echo.70473",
+     "type": "journal-article",
+     "title": [
+      "The Heart Under Stress: What Happens When Both Ventricles Fail?"
+     ],
+     "author": [
+      {
+       "given": "Maria",
+       "family": "Vlachou",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rashmi",
+       "family": "Yadav",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rajdeep Singh",
+       "family": "Khattar",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Roxy",
+       "family": "Senior",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3667-8887",
+       "authenticated-orcid": false,
+       "given": "Anastasia",
+       "family": "Vamvakidou",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        24
+       ]
+      ]
+     },
+     "container-title": [
+      "Echocardiography"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        24
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://proceedings.mlr.press/v306/yadav26a.html": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<meta charset=\"utf-8\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>More Capable, Less Cooperative? When LLMs Fail at Zero-Cost Collaboration</title>\n<meta name=\"description\" content=\"More Capable, Less Cooperative? When LLMs Fail at Zero-Cost CollaborationAdvait Yadav,&nbsp;Sidney Black,&nbsp;Oliver SourbutLarge language model (LLM) agent...\">\n<meta name=\"citation_publisher\" content=\"PMLR\"/>\n<meta name=\"citation_title\" content=\"More Capable, Less Cooperative? When LLMs Fail at Zero-Cost Collaboration\"/>\n<meta name=\"citation_language\" content=\"en\"/>\n<meta name=\"citation_abstract_html_url\" content=\"https://proceedings.mlr.press/v306/yadav26a.html\"/>\n<meta name=\"citation_pdf_url\" content=\"https://raw.githubusercontent.com/mlresearch/v306/main/assets/yadav26a/yadav26a.pdf\">\n<meta name=\"citation_firstpage\" content=\"143359\">\n<meta name=\"citation_lastpage\" content=\"143379\">\n<meta name=\"citation_author\" content=\"Advait Yadav\">\n<meta name=\"citation_author\" content=\"Sidney Black\">\n<meta name=\"citation_author\" content=\"Oliver Sourbut\">\n<meta name=\"citation_publication_date\" content=\"2026/09/29\">\n<meta name=\"citation_inbook_title\" content=\"International Conference on Machine Learning\"/>\n<meta name=\"citation_conference_title\" content=\"International Conference on Machine Learning\"/>\n<meta name=\"citation_issn\" content=\"2640-3498\">\n<meta name=\"twitter:card\" content=\"summary\"/>\n<meta name=\"twitter:title\" content=\"More Capable, Less Cooperative? When LLMs Fail at Zero-Cost Collaboration\"/>\n<meta name=\"twitter:site\" content=\"@MLResearchPress\" />\n<meta name=\"twitter:description\" content=\"Large language model (LLM) agents increasingly coordinate in multi-agent systems, yet we lack an understanding of where and why cooperation fails. Many real-...\"/>\n<meta name=\"twitter:image\" content=\"https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png\"/>\n<meta name=\"twitter:image:alt\" content=\"PMLR Logo\"/>\n<meta property=\"og:title\" content=\"More Capable, Less Cooperative? When LLMs Fail at Zero-Cost Collaboration\"/>\n<meta property=\"og:description\" content=\"Large language model (LLM) agents increasingly coordinate in multi-agent systems, yet we lack an understanding of where and why cooperation fails. Many real-world coordination problems are not soci...\"/>\n<meta property=\"og:type\" content=\"article\"/>\n<meta property=\"article:published_time\" content=\"2026-09-29T00:00:00+00:00\">\n<meta property=\"og:url\" content=\"https://proceedings.mlr.press/v306/yadav26a.html\"/>\n<meta property=\"og:image\" content=\"https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png\"/>\n<meta property=\"og:site_name\" content=\"PMLR\"/>\n<h1>More Capable, Less Cooperative? When LLMs Fail at Zero-Cost Collaboration</h1>"
+ }
+}

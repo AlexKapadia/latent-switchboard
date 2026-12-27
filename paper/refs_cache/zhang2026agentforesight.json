@@ -1,0 +1,596 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2605.08715": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2605.08715v3</id>\n    <title>AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems</title>\n    <updated>2026-11-29T05:50:57Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.08715v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2605.08715v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>LLM-based multi-agent systems are increasingly deployed on long-horizon tasks, but a single decisive error is often accepted by downstream agents and cascades into trajectory-level failure. Existing work frames this as \\emph{post-hoc failure attribution}, diagnosing the responsible agent and step after the trajectory has ended. However, this paradigm forfeits any opportunity to intervene while trajectory is still unfolding. In this work, we introduce AgentForesight, a framework that reframes this problem as online auditing: at each step of an unfolding trajectory, an auditor observes only the current prefix and must either continue the run or alarm at the earliest decisive error, without access to future steps. To this end, we curate AFTraj-2K, a corpus of agentic trajectories across Coding, Math, and Agentic domains, in which safe trajectories are retained under a strict curation pipeline and unsafe trajectories are annotated at the step of their decisive error via consensus among multiple LLM judges. Built on that, we develop AgentForesight-7B, a compact online auditor trained with a coarse-to-fine reinforcement learning recipe that first equips it with a risk-anticipation prior at the failure boundary on adjacent safe/unsafe prefix pairs, then sharpens this prior into precise step-level localization under a three-axis reward jointly targeting the what, where, and who of an audit verdict. Across AFTraj-2K and an external Who\\&amp;When benchmark, AgentForesight-7B outperforms leading proprietary models, including GPT-4.1 and DeepSeek-V4-Pro, achieving up to +19.9% performance gain and 3$\\times$ lower step localization error, opening the loop from post-hoc failures detection to enabling deployment-time intervention. Project page: https://zbox1005.github.io/agent-foresight/</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-05-09T05:55:19Z</published>\n    <ns1:comment>Accepted by NeurIPS 2026</ns1:comment>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Boxuan Zhang</name>\n    </author>\n    <author>\n      <name>Jianing Zhu</name>\n    </author>\n    <author>\n      <name>Zeru Shi</name>\n    </author>\n    <author>\n      <name>Dongfang Liu</name>\n    </author>\n    <author>\n      <name>Ruixiang Tang</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=AgentForesight%3A+Online+Auditing+for+Early+Failure+Prediction+in+Multi-Agent+Systems&query.author=Boxuan+Zhang&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 349927,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        8,
+        14
+       ]
+      ]
+     },
+     "DOI": "10.1145/3534678.3539176",
+     "type": "proceedings-article",
+     "title": [
+      "Multi-task Hierarchical Classification for Disk Failure Prediction in Online Service Systems"
+     ],
+     "author": [
+      {
+       "given": "Yudong",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hailan",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Pu",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Minghua",
+       "family": "Ma",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chengwu",
+       "family": "Wen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hongyu",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chuan",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qingwei",
+       "family": "Lin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chang",
+       "family": "Yi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiaojian",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chenjian",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Paul",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yingnong",
+       "family": "Dang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Saravan",
+       "family": "Rajmohan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dongmei",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        8,
+        14
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        8,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/iscsic67494.2025.11352002",
+     "title": [
+      "Multi-Agent Auditing for Smart Contracts*"
+     ],
+     "author": [
+      {
+       "given": "Yepeng",
+       "family": "Ding",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Junwei",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ahmed",
+       "family": "Twabi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lingfeng",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tohru",
+       "family": "Kondo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hiroyuki",
+       "family": "Sato",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 9th International Symposium on Computer Science and Intelligent Control (ISCSIC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        9,
+        26
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        9,
+        26
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        30
+       ]
+      ]
+     },
+     "DOI": "10.1145/3797113",
+     "type": "journal-article",
+     "title": [
+      "Spectrum-Based Failure Attribution for Multi-agent Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0003-0487-5138",
+       "authenticated-orcid": false,
+       "given": "Yu",
+       "family": "Ge",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4163-8994",
+       "authenticated-orcid": false,
+       "given": "Linna",
+       "family": "Xie",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3849-3416",
+       "authenticated-orcid": false,
+       "given": "Zhong",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6065-6958",
+       "authenticated-orcid": false,
+       "given": "Yu",
+       "family": "Pei",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0104-2731",
+       "authenticated-orcid": false,
+       "given": "Tian",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        30
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the ACM on Software Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/chicc.2014.6896786",
+     "title": [
+      "Online planning for multi-agent systems with consensus protocol"
+     ],
+     "author": [
+      {
+       "given": "Wenxu",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Xiaolong",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Lei",
+       "family": "Ma",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 33rd Chinese Control Conference"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/chicc.2016.7554573",
+     "title": [
+      "Distributed online optimization of high-order multi-agent systems"
+     ],
+     "author": [
+      {
+       "given": "Zhenhua",
+       "family": "Deng",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yangqiong",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yiguang",
+       "family": "Hong",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2016 35th Chinese Control Conference (CCC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/acc.2011.5990608",
+     "title": [
+      "Consensus acceleration of multi-agent systems via model prediction"
+     ],
+     "author": [
+      {
+       "family": "Zhiyong Chen",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "family": "Hai-Tao Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2011 American Control Conference"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2011,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2011,
+        6
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,859 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=1707.06766": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/1707.06766v4</id>\n    <title>Outcome-Oriented Predictive Process Monitoring: Review and Benchmark</title>\n    <updated>2018-10-23T15:10:07Z</updated>\n    <link href=\"https://arxiv.org/abs/1707.06766v4\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/1707.06766v4\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Predictive business process monitoring refers to the act of making predictions about the future state of ongoing cases of a business process, based on their incomplete execution traces and logs of historical (completed) traces. Motivated by the increasingly pervasive availability of fine-grained event data about business process executions, the problem of predictive process monitoring has received substantial attention in the past years. In particular, a considerable number of methods have been put forward to address the problem of outcome-oriented predictive process monitoring, which refers to classifying each ongoing case of a process according to a given set of possible categorical outcomes - e.g., Will the customer complain or not? Will an order be delivered, canceled or withdrawn? Unfortunately, different authors have used different datasets, experimental settings, evaluation measures and baselines to assess their proposals, resulting in poor comparability and an unclear picture of the relative merits and applicability of different methods. To address this gap, this article presents a systematic review and taxonomy of outcome-oriented predictive process monitoring methods, and a comparative experimental evaluation of eleven representative methods using a benchmark covering 24 predictive process monitoring tasks based on nine real-life event logs.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2017-07-21T06:25:31Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Irene Teinemaa</name>\n    </author>\n    <author>\n      <name>Marlon Dumas</name>\n    </author>\n    <author>\n      <name>Marcello La Rosa</name>\n    </author>\n    <author>\n      <name>Fabrizio Maria Maggi</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Outcome-Oriented+Predictive+Process+Monitoring%3A+Review+and+Benchmark&query.author=Irene+Teinemaa&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 7948,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        4,
+        30
+       ]
+      ]
+     },
+     "DOI": "10.1145/3301300",
+     "type": "journal-article",
+     "title": [
+      "Outcome-Oriented Predictive Process Monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-8045-8238",
+       "authenticated-orcid": false,
+       "given": "Irene",
+       "family": "Teinemaa",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marlon",
+       "family": "Dumas",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marcello La",
+       "family": "Rosa",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fabrizio Maria",
+       "family": "Maggi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        3,
+        13
+       ]
+      ]
+     },
+     "container-title": [
+      "ACM Transactions on Knowledge Discovery from Data"
+     ],
+     "subtitle": [
+      "Review and Benchmark"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        3,
+        13
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tsc.2016.2645153",
+     "title": [
+      "Clustering-Based Predictive Process Monitoring"
+     ],
+     "author": [
+      {
+       "given": "Chiara Di",
+       "family": "Francescomarino",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9247-7476",
+       "authenticated-orcid": false,
+       "given": "Marlon",
+       "family": "Dumas",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9089-6896",
+       "authenticated-orcid": false,
+       "given": "Fabrizio Maria",
+       "family": "Maggi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Irene",
+       "family": "Teinemaa",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Services Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        11,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        11,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1007/s10618-018-0575-9",
+     "type": "journal-article",
+     "title": [
+      "Temporal stability in predictive process monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-8045-8238",
+       "authenticated-orcid": false,
+       "given": "Irene",
+       "family": "Teinemaa",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marlon",
+       "family": "Dumas",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Anna",
+       "family": "Leontjeva",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fabrizio Maria",
+       "family": "Maggi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2018,
+        6,
+        29
+       ]
+      ]
+     },
+     "container-title": [
+      "Data Mining and Knowledge Discovery"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        6,
+        29
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.dss.2021.113669",
+     "title": [
+      "Encoding resource experience for predictive process monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-3279-7440",
+       "authenticated-orcid": false,
+       "given": "Jongchan",
+       "family": "Kim",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6944-4705",
+       "authenticated-orcid": false,
+       "given": "Marco",
+       "family": "Comuzzi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9247-7476",
+       "authenticated-orcid": false,
+       "given": "Marlon",
+       "family": "Dumas",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9089-6896",
+       "authenticated-orcid": false,
+       "given": "Fabrizio Maria",
+       "family": "Maggi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8045-8238",
+       "authenticated-orcid": false,
+       "given": "Irene",
+       "family": "Teinemaa",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Decision Support Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        2
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-319-45348-4_23",
+     "type": "book-chapter",
+     "title": [
+      "Predictive Business Process Monitoring with Structured and Unstructured Data"
+     ],
+     "author": [
+      {
+       "given": "Irene",
+       "family": "Teinemaa",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marlon",
+       "family": "Dumas",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fabrizio Maria",
+       "family": "Maggi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chiara",
+       "family": "Di Francescomarino",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2016,
+        9,
+        8
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Business Process Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        7,
+        31
+       ]
+      ]
+     },
+     "DOI": "10.1145/3331449",
+     "type": "journal-article",
+     "title": [
+      "Survey and Cross-benchmark Comparison of Remaining Time Prediction Methods in Business Process Monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-8782-2407",
+       "authenticated-orcid": false,
+       "given": "Ilya",
+       "family": "Verenich",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marlon",
+       "family": "Dumas",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marcello La",
+       "family": "Rosa",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fabrizio Maria",
+       "family": "Maggi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Irene",
+       "family": "Teinemaa",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        7,
+        18
+       ]
+      ]
+     },
+     "container-title": [
+      "ACM Transactions on Intelligent Systems and Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        7,
+        18
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.1145/3301300": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      25
+     ]
+    ],
+    "date-time": "2026-12-25T01:27:10Z",
+    "timestamp": 1798162030292,
+    "version": "4.11.3"
+   },
+   "reference-count": 47,
+   "publisher": "Association for Computing Machinery (ACM)",
+   "issue": "2",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2019,
+        3,
+        13
+       ]
+      ],
+      "date-time": "2019-03-13T00:00:00Z",
+      "timestamp": 1552435200000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+   ],
+   "funder": [
+    {
+     "DOI": "10.13039/501100008530",
+     "name": "European Regional Development Fund",
+     "doi-asserted-by": "crossref",
+     "id": [
+      {
+       "id": "10.13039/501100008530",
+       "id-type": "DOI",
+       "asserted-by": "crossref"
+      }
+     ]
+    },
+    {
+     "DOI": "10.13039/501100002301",
+     "name": "Estonian Research Council",
+     "doi-asserted-by": "crossref",
+     "award": [
+      "IUT20-55"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "IUT20-55"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/501100002301",
+       "id-type": "DOI",
+       "asserted-by": "crossref"
+      }
+     ]
+    },
+    {
+     "DOI": "10.13039/501100000923",
+     "name": "Australian Research Council",
+     "doi-asserted-by": "crossref",
+     "award": [
+      "DP150103356"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "DP150103356"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/501100000923",
+       "id-type": "DOI",
+       "asserted-by": "crossref"
+      }
+     ]
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+   },
+   "short-container-title": [
+    "ACM Trans. Knowl. Discov. Data"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      2019,
+      4,
+      30
+     ]
+    ]
+   },
+   "DOI": "10.1145/3301300",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2019,
+      3,
+      14
+     ]
+    ],
+    "date-time": "2019-03-14T13:11:58Z",
+    "timestamp": 1552569118000
+   },
+   "page": "1-57",
+   "update-policy": "https://doi.org/10.1145/crossmark-policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 344,
+   "title": [
+    "Outcome-Oriented Predictive Process Monitoring"
+   ],
+   "prefix": "10.1145",
+   "volume": "13",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-8045-8238",
+     "authenticated-orcid": false,
+     "given": "Irene",
+     "family": "Teinemaa",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Marlon",
+     "family": "Dumas",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Marcello La",
+     "family": "Rosa",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Fabrizio Maria",
+     "family": "Maggi",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "320",
+   "published-online": {
+    "date-parts": [
+     [
+      2019,
+      3,
+      13
+     ]
+    ]
+   },
+   "container-title": [
+    "ACM Transactions on Knowledge Discovery from Data"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://dl.acm.org/doi/10.1145/3301300",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://dl.acm.org/doi/pdf/10.1145/3301300",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      6,
+      17
+     ]
+    ],
+    "date-time": "2025-06-17T21:02:04Z",
+    "timestamp": 1750194124000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://dl.acm.org/doi/10.1145/3301300"
+    }
+   },
+   "subtitle": [
+    "Review and Benchmark"
+   ],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2019,
+      3,
+      13
+     ]
+    ]
+   },
+   "references-count": 47,
+   "journal-issue": {
+    "issue": "2",
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       4,
+       30
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "10.1145/3301300"
+   ],
+   "URL": "https://doi.org/10.1145/3301300",
+   "relation": {},
+   "ISSN": [
+    "1556-4681",
+    "1556-472X"
+   ],
+   "issn-type": [
+    {
+     "value": "1556-4681",
+     "type": "print"
+    },
+    {
+     "value": "1556-472X",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      3,
+      13
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "2017-08-01",
+     "order": 0,
+     "name": "received",
+     "label": "Received",
+     "group": {
+      "name": "publication_history",
+      "label": "Publication History"
+     }
+    },
+    {
+     "value": "2018-12-01",
+     "order": 1,
+     "name": "accepted",
+     "label": "Accepted",
+     "group": {
+      "name": "publication_history",
+      "label": "Publication History"
+     }
+    },
+    {
+     "value": "2019-03-13",
+     "order": 2,
+     "name": "published",
+     "label": "Published",
+     "group": {
+      "name": "publication_history",
+      "label": "Publication History"
+     }
+    }
+   ]
+  }
+ }
+}

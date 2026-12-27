@@ -1,0 +1,468 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2510.00202": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2510.00202v3</id>\n    <title>RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers</title>\n    <updated>2025-11-27T20:14:18Z</updated>\n    <link href=\"https://arxiv.org/abs/2510.00202v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2510.00202v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Today's LLM ecosystem comprises a wide spectrum of models that differ in size, capability, and cost. No single model is optimal for all scenarios; hence, LLM routers have become essential for selecting the most appropriate model under varying circumstances. However, the rapid emergence of various routers makes choosing the right one increasingly challenging. To address this problem, we need a comprehensive router comparison and a standardized leaderboard, similar to those available for models. In this work, we introduce RouterArena, the first open platform enabling comprehensive comparison of LLM routers. RouterArena has (1) a principally constructed dataset with broad knowledge domain coverage, (2) distinguishable difficulty levels for each domain, (3) an extensive list of evaluation metrics, and (4) an automated framework for leaderboard updates. Leveraging our framework, we have produced the initial leaderboard with detailed metrics comparison as shown in Figure 1. Our framework for evaluating new routers is on https://github.com/RouteWorks/RouterArena. Our leaderboard is on https://routeworks.github.io/.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-09-30T19:22:28Z</published>\n    <ns1:comment>22 pages, 13 figures, 9 tables</ns1:comment>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Yifan Lu</name>\n    </author>\n    <author>\n      <name>Rixin Liu</name>\n    </author>\n    <author>\n      <name>Jiayi Yuan</name>\n    </author>\n    <author>\n      <name>Xingqi Cui</name>\n    </author>\n    <author>\n      <name>Shenrun Zhang</name>\n    </author>\n    <author>\n      <name>Hongyi Liu</name>\n    </author>\n    <author>\n      <name>Jiarong Xing</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=RouterArena%3A+An+Open+Platform+for+Comprehensive+Comparison+of+LLM+Routers&query.author=Yifan+Lu&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 23120,
+   "items": [
+    {
+     "DOI": "10.1587/elex.11.20140496",
+     "title": [
+      "A comprehensive comparison between virtual cut-through and wormhole routers for cache coherent Network on-Chips"
+     ],
+     "author": [
+      {
+       "given": "Peng",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sheng",
+       "family": "Ma",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hongyi",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhiying",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEICE Electronics Express"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2026.acl-long.2051",
+     "title": [
+      "Route to Rome Attack: Directing LLM Routers to Expensive Models via Adversarial Suffix Optimization"
+     ],
+     "author": [
+      {
+       "given": "Haochun",
+       "family": "Tang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuliang",
+       "family": "Yan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiahua",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Huaxiao",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Enyan",
+       "family": "Dai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2025.acl-long.4",
+     "title": [
+      "ELABORATION: A Comprehensive Benchmark on Human-LLM Competitive Programming"
+     ],
+     "author": [
+      {
+       "given": "Xinwei",
+       "family": "Yang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhaofeng",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Chen",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jiashuai",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Tong",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yifan",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Wenqiang",
+       "family": "Lei",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/asp-dac66049.2026.11420692",
+     "title": [
+      "LLM-Assisted Circuit Verification: A Comprehensive Survey"
+     ],
+     "author": [
+      {
+       "given": "Hongduo",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuntao",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mingjun",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xufeng",
+       "family": "Yao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bei",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2026 31st Asia and South Pacific Design Automation Conference (ASP-DAC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        19
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        19
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/icmee68468.2025.11749964",
+     "title": [
+      "An LLM-Based Control Framework for the Stewart Platform"
+     ],
+     "author": [
+      {
+       "given": "Xuehong",
+       "family": "Shangguan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hongqian",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Huixing",
+       "family": "Yan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 11th International Conference on Mechanical and Electronics Engineering (ICMEE)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.32614/cran.package.llmjoin",
+     "title": [
+      "llmjoin: LLM-Powered Fuzzy Join"
+     ],
+     "author": [
+      {
+       "given": "Yifan",
+       "family": "LIU",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "dataset",
+     "container-title": [
+      "CRAN: Contributed Packages"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        16
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        16
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4987bb24bc53c198785922d1bd9e18cf-Abstract-Conference.html": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n<title>RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers</title>\n<meta name=\"citation_title\" content=\"RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers\">\n<meta name=\"citation_author\" content=\"Lu, Yifan (Louie)\">\n<meta name=\"citation_author\" content=\"Liu, Rixin\">\n<meta name=\"citation_author\" content=\"Yuan, Jiayi\">\n<meta name=\"citation_author\" content=\"Cui, Xingqi\">\n<meta name=\"citation_author\" content=\"Zhang, Shenrun\">\n<meta name=\"citation_author\" content=\"Liu, Hongyi\">\n<meta name=\"citation_author\" content=\"Xing, Jiarong\">\n<meta name=\"citation_journal_title\" content=\"International Conference on Learning Representations\">\n<meta name=\"citation_volume\" content=\"2026\">\n<meta name=\"citation_firstpage\" content=\"44385\">\n<meta name=\"citation_lastpage\" content=\"44406\">\n<meta name=\"citation_pdf_url\" content=\"https://proceedings.iclr.cc/paper_files/paper/2026/file/4987bb24bc53c198785922d1bd9e18cf-Paper-Conference.pdf\">\n<meta name=\"citation_publication_date\" content=\"2026-04-20\">\n<h1 class=\"paper-title\">RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers</h1>"
+ }
+}

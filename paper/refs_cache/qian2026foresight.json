@@ -1,0 +1,871 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2601.03905": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2601.03905v2</id>\n    <title>Current Agents Fail to Leverage World Model as Tool for Foresight</title>\n    <updated>2026-01-08T02:36:21Z</updated>\n    <link href=\"https://arxiv.org/abs/2601.03905v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2601.03905v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Agents built on vision-language models increasingly face tasks that demand anticipating future states rather than relying on short-horizon reasoning. Generative world models offer a promising remedy: agents could use them as external simulators to foresee outcomes before acting. This paper empirically examines whether current agents can leverage such world models as tools to enhance their cognition. Across diverse agentic and visual question answering tasks, we observe that some agents rarely invoke simulation (fewer than 1%), frequently misuse predicted rollouts (approximately 15%), and often exhibit inconsistent or even degraded performance (up to 5%) when simulation is available or enforced. Attribution analysis further indicates that the primary bottleneck lies in the agents' capacity to decide when to simulate, how to interpret predicted outcomes, and how to integrate foresight into downstream reasoning. These findings underscore the need for mechanisms that foster calibrated, strategic interaction with world models, paving the way toward more reliable anticipatory cognition in future agent systems.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-01-07T13:15:23Z</published>\n    <ns1:comment>36 Pages, 13 Figures, 17 Tables (Meta data updated)</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Cheng Qian</name>\n    </author>\n    <author>\n      <name>Emre Can Acikgoz</name>\n    </author>\n    <author>\n      <name>Bingxuan Li</name>\n    </author>\n    <author>\n      <name>Xiusi Chen</name>\n    </author>\n    <author>\n      <name>Yuji Zhang</name>\n    </author>\n    <author>\n      <name>Bingxiang He</name>\n    </author>\n    <author>\n      <name>Qinyu Luo</name>\n    </author>\n    <author>\n      <name>Dilek Hakkani-Tür</name>\n    </author>\n    <author>\n      <name>Gokhan Tur</name>\n    </author>\n    <author>\n      <name>Yunzhu Li</name>\n    </author>\n    <author>\n      <name>Heng Ji</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Current+Agents+Fail+to+Leverage+World+Model+as+Tool+for+Foresight&query.author=Cheng+Qian&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 68780,
+   "items": [
+    {
+     "DOI": "10.18653/v1/2026.acl-long.623",
+     "title": [
+      "Current Agents Fail to Leverage World Model as Tool for Foresight"
+     ],
+     "author": [
+      {
+       "given": "Cheng",
+       "family": "Qian",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Emre Can",
+       "family": "Acikgoz",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bingxuan",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiusi",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuji",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bingxiang",
+       "family": "He",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qinyu",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gokhan",
+       "family": "Tur",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dilek",
+       "family": "Hakkani-Tür",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yunzhu",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Heng",
+       "family": "Ji",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/2026.findings-emnlp.1407",
+     "title": [
+      "Tool-R0: Self-Evolving LLM Agents for Tool-Learning from Zero Data"
+     ],
+     "author": [
+      {
+       "given": "Emre Can",
+       "family": "Acikgoz",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Cheng",
+       "family": "Qian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jonas",
+       "family": "Hübotter",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Heng",
+       "family": "Ji",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dilek",
+       "family": "Hakkani-Tür",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gokhan",
+       "family": "Tur",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: EMNLP 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        7
+       ]
+      ]
+     },
+     "DOI": "10.1088/1755-1315/170/2/022091",
+     "type": "journal-article",
+     "title": [
+      "Research on the current situation of water resources based on mathematical model"
+     ],
+     "author": [
+      {
+       "given": "Cuiping",
+       "family": "Ren",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Qian",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2018,
+        7,
+        17
+       ]
+      ]
+     },
+     "container-title": [
+      "IOP Conference Series: Earth and Environmental Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.52202/087202-0438",
+     "title": [
+      "When Audio-Language Models Fail to Leverage Multimodal Context for Dysarthric Speech Recognition"
+     ],
+     "author": [
+      {
+       "given": "Pehuen",
+       "family": "Moure",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Niclas",
+       "family": "Pokel",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bilal",
+       "family": "Bounajma",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yingqiang",
+       "family": "Gao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Roman",
+       "family": "Boehringer",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Longbiao",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shih-Chii",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Third Annual Conference on Language Modeling (COLM 2026)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.52202/087202-0156",
+     "title": [
+      "AdaPlanBench: Evaluating Adaptive Planning in Large Language Model Agents under World and User Constraints"
+     ],
+     "author": [
+      {
+       "given": "Jiayu",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Cheng",
+       "family": "Qian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhenhailong",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bingxuan",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiateng",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qing",
+       "family": "Zong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Heng",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jeonghwan",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yumeng",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bingxiang",
+       "family": "He",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiusi",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yi",
+       "family": "Fung",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Heng",
+       "family": "Ji",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Third Annual Conference on Language Modeling (COLM 2026)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/pesgm52009.2025.11225732",
+     "title": [
+      "Synchrophasor-Based Real-Time Oscillation Detection Tool Using Semi-Supervised Learning Approach at California ISO/RC West"
+     ],
+     "author": [
+      {
+       "given": "Cheng",
+       "family": "Qian",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 IEEE Power &amp;amp; Energy Society General Meeting (PESGM)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        27
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        27
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.18653/v1/2026.acl-long.623": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      1
+     ]
+    ],
+    "date-time": "2026-07-01T12:52:52Z",
+    "timestamp": 1782910372126,
+    "version": "3.54.5"
+   },
+   "publisher-location": "Stroudsburg, PA, USA",
+   "reference-count": 0,
+   "publisher": "Association for Computational Linguistics",
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "DOI": "10.18653/v1/2026.acl-long.623",
+   "type": "proceedings-article",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      1
+     ]
+    ],
+    "date-time": "2026-07-01T12:25:50Z",
+    "timestamp": 1782908750000
+   },
+   "page": "13686-13723",
+   "source": "Crossref",
+   "is-referenced-by-count": 0,
+   "title": [
+    "Current Agents Fail to Leverage World Model as Tool for Foresight"
+   ],
+   "prefix": "10.18653",
+   "author": [
+    {
+     "given": "Cheng",
+     "family": "Qian",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Emre Can",
+     "family": "Acikgoz",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Bingxuan",
+     "family": "Li",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xiusi",
+     "family": "Chen",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yuji",
+     "family": "Zhang",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Bingxiang",
+     "family": "He",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Qinyu",
+     "family": "Luo",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Gokhan",
+     "family": "Tur",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Dilek",
+     "family": "Hakkani-Tür",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yunzhu",
+     "family": "Li",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Heng",
+     "family": "Ji",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "1643",
+   "event": {
+    "name": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "location": "San Diego, California, United States",
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       7
+      ]
+     ]
+    },
+    "end": {
+     "date-parts": [
+      [
+       2026,
+       7
+      ]
+     ]
+    }
+   },
+   "container-title": [
+    "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+   ],
+   "original-title": [],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      1
+     ]
+    ],
+    "date-time": "2026-07-01T12:29:48Z",
+    "timestamp": 1782908988000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://aclanthology.org/2026.acl-long.623"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "references-count": 0,
+   "URL": "https://doi.org/10.18653/v1/2026.acl-long.623",
+   "relation": {},
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  }
+ }
+}

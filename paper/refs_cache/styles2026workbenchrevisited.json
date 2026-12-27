@@ -1,0 +1,363 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2606.13715": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2606.13715v2</id>\n    <title>WorkBench Revisited: Workplace Agents Two Years On</title>\n    <updated>2026-07-01T14:36:06Z</updated>\n    <link href=\"https://arxiv.org/abs/2606.13715v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2606.13715v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>The best agent on WorkBench in March 2024, GPT-4, completed just 43% of tasks. We revisit the benchmark in June 2026 and find that the best agent to date, Claude Fable 5, now completes 98%. Beyond this considerable progress in frontier agent performance, three things stand out. First, unintended harmful actions, such as emailing the wrong person, fell from 26% of tasks for GPT-4 to 1.9% for Claude Fable 5; capability and safety go together on WorkBench rather than trade off, so the models that finish the most tasks also do the least unintended damage. Second, the rise of open-weight models has drastically lowered costs for a performance level that was only accessible to proprietary models, while frontier costs have stayed stable. Third, while several classes of error have been eliminated, frontier models still make some basic mistakes that occasionally result in irreversible harm. We release an updated version of the benchmark with data and code quality improvements, new model scores, and analysis of agent progress on WorkBench since 2024.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-06-10T21:21:35Z</published>\n    <ns1:comment>8 pages, 3 figures. Follow-up to arXiv:2405.00823</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Olly Styles</name>\n    </author>\n    <author>\n      <name>Sam Miller</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=WorkBench+Revisited%3A+Workplace+Agents+Two+Years+On&query.author=Olly+Styles&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 144,
+   "items": [
+    {
+     "DOI": "10.52202/087200-0239",
+     "title": [
+      "WorkBench: a Benchmark Dataset for Agents in a Realistic Workplace Setting"
+     ],
+     "author": [
+      {
+       "given": "Olly",
+       "family": "Styles",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sam",
+       "family": "Miller",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Patricio",
+       "family": "Cerda-Mardini",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tanaya",
+       "family": "Guha",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Victor",
+       "family": "Sanchez",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bertie",
+       "family": "Vidgen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "First Annual Conference on Language Modeling (COLM 2024)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        1971,
+        9,
+        11
+       ]
+      ]
+     },
+     "DOI": "10.1136/bmj.3.5775.637-a",
+     "type": "journal-article",
+     "title": [
+      "Nitroprusside Revisited"
+     ],
+     "author": [
+      {
+       "given": "M.",
+       "family": "Styles",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "T. H.",
+       "family": "Taylor",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1971,
+        9,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "BMJ"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1971,
+        9,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4000/cy.9603",
+     "title": [
+      "Indian Ocean networks of Daʿwa, Tijāra, and Khizāna: The Bohras as Manuscript Agents in Yemen"
+     ],
+     "author": [
+      {
+       "given": "Olly",
+       "family": "Akkerman",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Arabian Humanities"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.64628/aa.7vs5p4dxn",
+     "title": [
+      "Embracing the unknown is the key to tapping workplace talent"
+     ],
+     "author": [
+      {
+       "given": "Chris",
+       "family": "Styles",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        4,
+        13
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.12968/bjon.2008.17.20.45121",
+     "title": [
+      "Consequences of workplace violence directed at nurses"
+     ],
+     "author": [
+      {
+       "given": "Rose",
+       "family": "Chapman",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Laura",
+       "family": "Perry",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Irene",
+       "family": "Styles",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Shane",
+       "family": "Combs",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "British Journal of Nursing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008,
+        11,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2008,
+        11,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1017/s0021875821000979",
+     "type": "journal-article",
+     "title": [
+      "Ery Shin, Gertrude Stein's Surrealist Years (Tuscaloosa: University of Alabama Press, 2020, $61.15). Pp. 224. <scp>isbn</scp> 978 0 8173 2063 8."
+     ],
+     "author": [
+      {
+       "given": "ROBIN",
+       "family": "STYLES",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        27
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of American Studies"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        12
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.38630": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.38630v1</id>\n    <title>ERP-JEPA: A Latent World Model for Planning in Enterprise Software</title>\n    <updated>2026-12-23T09:01:19Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.38630v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.38630v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Enterprise resource planning (ERP) software hides most of its state: one click can change the visible form while also moving stock or posting ledger entries in the database, so a world model of ERP software must predict both the next page and the hidden business state. We present ERP-JEPA, an action-conditioned joint-embedding world model that predicts learned latents of the next page and of the database, without generating text. We also release ERP-200k, 218,509 ERPNext transitions recorded with the database before and after every action in a self-hosted deployment with synthetic records; to our knowledge it is the first public dataset that pairs enterprise GUI actions with hidden business states. We evaluate on four document types never seen in training. In Planning, choosing which candidate action produces a given database change, ERP-JEPA picks the correct action in 68.9% of cases on average over three runs and ranks it above each wrong candidate 94.8% of the time; the same network trained to predict values instead of latents, and a fine-tuned 2-billion-parameter language model, pick it in only 1.6% and 1.0% of cases. Our results suggest that planning on unseen parts of an ERP system requires predicting hidden state in a learned latent space.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-12-23T09:01:19Z</published>\n    <ns1:comment>36 pages, 6 figures, 17 tables. Submitted to ICWM 2027. Equal contribution: A. Adarsh and H. Samrat (first authors); A. Shukla, S. Kumar, D. Tandon and A. Dohane (second authors). Code: https://github.com/RuntimeAgentlabs/ERP-JEPA. Dataset: https://huggingface.co/datasets/Runtimelabs/ERP-200k</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Ayush Adarsh</name>\n      <ns1:affiliation>Runtime Agent Labs</ns1:affiliation>\n    </author>\n    <author>\n      <name>Harshit Samrat</name>\n      <ns1:affiliation>Runtime Agent Labs</ns1:affiliation>\n    </author>\n    <author>\n      <name>Abhay Shukla</name>\n      <ns1:affiliation>Runtime Agent Labs</ns1:affiliation>\n    </author>\n    <author>\n      <name>Shivam Kumar</name>\n      <ns1:affiliation>Runtime Agent Labs</ns1:affiliation>\n    </author>\n    <author>\n      <name>Devyesh Tandon</name>\n      <ns1:affiliation>Runtime Agent Labs</ns1:affiliation>\n    </author>\n    <author>\n      <name>Abhipray Dohane</name>\n      <ns1:affiliation>Runtime Agent Labs</ns1:affiliation>\n    </author>\n  </entry>\n</feed>"
+ },
+ "https://api.crossref.org/works?query.title=ERP-JEPA%3A+A+Latent+World+Model+for+Planning+in+Enterprise+Software&query.author=Ayush+Adarsh&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 890,
+   "items": [
+    {
+     "DOI": "10.22214/ijraset.2020.5294",
+     "title": [
+      "Enterprise Resource Planning Software for Manufacturing Industry"
+     ],
+     "author": [
+      {
+       "given": "Adarsh",
+       "family": "Soni",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal for Research in Applied Science and Engineering Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        5,
+        31
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        5,
+        31
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-981-96-5126-9_24",
+     "type": "book-chapter",
+     "title": [
+      "Integrating AI with SAP: A New Frontier for Predictive Analytics in Enterprise Resource Planning (ERP)"
+     ],
+     "author": [
+      {
+       "given": "Chetan",
+       "family": "Sharma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Adarsh",
+       "family": "Vaid",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kavita",
+       "family": "Sharma",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        24
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Networks and Systems",
+      "Proceedings of International Conference on Information Technology and Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        24
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/acroset62108.2024.10743425",
+     "title": [
+      "A Detailed Analysis of College ERP Software Systems"
+     ],
+     "author": [
+      {
+       "family": "Ayush",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Rishant",
+       "family": "Jamwal",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Gautam",
+       "family": "Kumar",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Arshdeep",
+       "family": "Singh",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2024 International Conference on Advances in Computing Research on Science Engineering and Technology (ACROSET)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        9,
+        27
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        9,
+        27
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.30574/wjarr.2022.14.3.0276",
+     "title": [
+      "Leveraging SAP and Artificial Intelligence for optimized enterprise resource planning: enhancing efficiency, automation, and decision-making"
+     ],
+     "author": [
+      {
+       "family": "Adarsh Vaid",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "family": "Chetan Sharma",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "World Journal of Advanced Research and Reviews"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        6,
+        30
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        6,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.22214/ijraset.2025.68021",
+     "title": [
+      "Automated Software Analysis and Documentation Generator"
+     ],
+     "author": [
+      {
+       "given": "Adarsh",
+       "family": "Singh",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal for Research in Applied Science and Engineering Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        3,
+        31
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        3,
+        31
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1021/scimeetings.5c11690",
+     "title": [
+      "Latent space-driven Markov state models for RNA folding kinetics"
+     ],
+     "author": [
+      {
+       "given": "AYUSH",
+       "family": "GUPTA",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        18
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

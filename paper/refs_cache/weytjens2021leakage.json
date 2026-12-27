@@ -1,0 +1,848 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2107.01905": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2107.01905v1</id>\n    <title>Creating Unbiased Public Benchmark Datasets with Data Leakage Prevention for Predictive Process Monitoring</title>\n    <updated>2021-07-05T09:54:34Z</updated>\n    <link href=\"https://arxiv.org/abs/2107.01905v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2107.01905v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Advances in AI, and especially machine learning, are increasingly drawing research interest and efforts towards predictive process monitoring, the subfield of process mining (PM) that concerns predicting next events, process outcomes and remaining execution times. Unfortunately, researchers use a variety of datasets and ways to split them into training and test sets. The documentation of these preprocessing steps is not always complete. Consequently, research results are hard or even impossible to reproduce and to compare between papers. At times, the use of non-public domain knowledge further hampers the fair competition of ideas. Often the training and test sets are not completely separated, a data leakage problem particular to predictive process monitoring. Moreover, test sets usually suffer from bias in terms of both the mix of case durations and the number of running cases. These obstacles pose a challenge to the field's progress. The contribution of this paper is to identify and demonstrate the importance of these obstacles and to propose preprocessing steps to arrive at unbiased benchmark datasets in a principled way, thus creating representative test sets without data leakage with the aim of levelling the playing field, promoting open science and contributing to more rapid progress in predictive process monitoring.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2021-07-05T09:54:34Z</published>\n    <ns1:comment>Accepted for AI4BPM workshop at BMP2021 conferences</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Hans Weytjens</name>\n    </author>\n    <author>\n      <name>Jochen De Weerdt</name>\n    </author>\n    <ns1:doi>10.13140/RG.2.2.16036.19848</ns1:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.13140/RG.2.2.16036.19848\" title=\"doi\" />\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Creating+Unbiased+Public+Benchmark+Datasets+with+Data+Leakage+Prevention+for+Predictive+Process+Monitoring&query.author=Hans+Weytjens&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 13784,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-030-94343-1_2",
+     "type": "book-chapter",
+     "title": [
+      "Creating Unbiased Public Benchmark Datasets with Data Leakage Prevention for Predictive Process Monitoring"
+     ],
+     "author": [
+      {
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jochen",
+       "family": "De Weerdt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        1,
+        23
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.asoc.2022.109134",
+     "title": [
+      "Learning uncertainty with artificial neural networks for predictive process monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-4985-0367",
+       "authenticated-orcid": false,
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6151-0504",
+       "authenticated-orcid": false,
+       "given": "Jochen",
+       "family": "De Weerdt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Applied Soft Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/icpm66919.2025.11220278",
+     "title": [
+      "ProCause: Generating Counterfactual Outcomes to Evaluate Prescriptive Process Monitoring Methods"
+     ],
+     "author": [
+      {
+       "given": "Jakob",
+       "family": "De Moor",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Johannes De",
+       "family": "Smedt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 7th International Conference on Process Mining (ICPM)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        20
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        20
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2020
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-030-66498-5_24",
+     "type": "book-chapter",
+     "title": [
+      "Process Outcome Prediction: CNN vs. LSTM (with Attention)"
+     ],
+     "author": [
+      {
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jochen",
+       "family": "De Weerdt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        1,
+        19
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-02929-4_10",
+     "type": "book-chapter",
+     "title": [
+      "SimBank: From Simulation to Solution in Prescriptive Process Monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-4788-5346",
+       "authenticated-orcid": false,
+       "given": "Jakob",
+       "family": "De Moor",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4985-0367",
+       "authenticated-orcid": false,
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0389-0275",
+       "authenticated-orcid": false,
+       "given": "Johannes",
+       "family": "De Smedt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6151-0504",
+       "authenticated-orcid": false,
+       "given": "Jochen",
+       "family": "De Weerdt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        27
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Forum"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        27
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-50974-2_19",
+     "type": "book-chapter",
+     "title": [
+      "Timed Process Interventions: Causal Inference vs. Reinforcement Learning"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-4985-0367",
+       "authenticated-orcid": false,
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8438-0535",
+       "authenticated-orcid": false,
+       "given": "Wouter",
+       "family": "Verbeke",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6151-0504",
+       "authenticated-orcid": false,
+       "given": "Jochen",
+       "family": "De Weerdt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        1,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.13140/RG.2.2.16036.19848": {
+  "status": "404",
+  "accessed": "2026-12-27",
+  "body": null
+ },
+ "https://api.crossref.org/works/10.1007/978-3-030-94343-1_2": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      7
+     ]
+    ],
+    "date-time": "2026-12-07T14:27:31Z",
+    "timestamp": 1796653651728,
+    "version": "4.11.3"
+   },
+   "publisher-location": "Cham",
+   "reference-count": 8,
+   "publisher": "Springer International Publishing",
+   "isbn-type": [
+    {
+     "value": "9783030943424",
+     "type": "print"
+    },
+    {
+     "value": "9783030943431",
+     "type": "electronic"
+    }
+   ],
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2022,
+        1,
+        1
+       ]
+      ],
+      "date-time": "2022-01-01T00:00:00Z",
+      "timestamp": 1640995200000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.springer.com/tdm"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2022,
+        1,
+        1
+       ]
+      ],
+      "date-time": "2022-01-01T00:00:00Z",
+      "timestamp": 1640995200000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://www.springer.com/tdm"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "link.springer.com"
+    ],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "DOI": "10.1007/978-3-030-94343-1_2",
+   "type": "book-chapter",
+   "created": {
+    "date-parts": [
+     [
+      2022,
+      1,
+      23
+     ]
+    ],
+    "date-time": "2022-01-23T14:02:31Z",
+    "timestamp": 1642946551000
+   },
+   "page": "18-29",
+   "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 35,
+   "title": [
+    "Creating Unbiased Public Benchmark Datasets with Data Leakage Prevention for Predictive Process Monitoring"
+   ],
+   "prefix": "10.1007",
+   "author": [
+    {
+     "given": "Hans",
+     "family": "Weytjens",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jochen",
+     "family": "De Weerdt",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "297",
+   "published-online": {
+    "date-parts": [
+     [
+      2022,
+      1,
+      23
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Business Information Processing",
+    "Business Process Management Workshops"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://link.springer.com/content/pdf/10.1007/978-3-030-94343-1_2",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2022,
+      5,
+      5
+     ]
+    ],
+    "date-time": "2022-05-05T20:16:49Z",
+    "timestamp": 1651781809000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://link.springer.com/10.1007/978-3-030-94343-1_2"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "ISBN": [
+    "9783030943424",
+    "9783030943431"
+   ],
+   "references-count": 8,
+   "URL": "https://doi.org/10.1007/978-3-030-94343-1_2",
+   "relation": {
+    "is-part-of": [
+     {
+      "id-type": "doi",
+      "id": "https://doi.org/10.1007/978-3-030-94343-1",
+      "asserted-by": "object"
+     }
+    ]
+   },
+   "ISSN": [
+    "1865-1348",
+    "1865-1356"
+   ],
+   "issn-type": [
+    {
+     "value": "1865-1348",
+     "type": "print"
+    },
+    {
+     "value": "1865-1356",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "23 January 2022",
+     "order": 1,
+     "name": "first_online",
+     "label": "First Online",
+     "group": {
+      "name": "ChapterHistory",
+      "label": "Chapter History"
+     }
+    },
+    {
+     "value": "BPM",
+     "order": 1,
+     "name": "conference_acronym",
+     "label": "Conference Acronym",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "International Conference on Business Process Management",
+     "order": 2,
+     "name": "conference_name",
+     "label": "Conference Name",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Rome",
+     "order": 3,
+     "name": "conference_city",
+     "label": "Conference City",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Italy",
+     "order": 4,
+     "name": "conference_country",
+     "label": "Conference Country",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "2021",
+     "order": 5,
+     "name": "conference_year",
+     "label": "Conference Year",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "6 September 2021",
+     "order": 7,
+     "name": "conference_start_date",
+     "label": "Conference Start Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "10 September 2021",
+     "order": 8,
+     "name": "conference_end_date",
+     "label": "Conference End Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "19",
+     "order": 9,
+     "name": "conference_number",
+     "label": "Conference Number",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "bpm2021",
+     "order": 10,
+     "name": "conference_id",
+     "label": "Conference ID",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "https://bpm2021.diag.uniroma1.it/",
+     "order": 11,
+     "name": "conference_url",
+     "label": "Conference URL",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Single-blind",
+     "order": 1,
+     "name": "type",
+     "label": "Type",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    },
+    {
+     "value": "EasyChair",
+     "order": 2,
+     "name": "conference_management_system",
+     "label": "Conference Management System",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    },
+    {
+     "value": "92",
+     "order": 3,
+     "name": "number_of_submissions_sent_for_review",
+     "label": "Number of Submissions Sent for Review",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    },
+    {
+     "value": "16",
+     "order": 4,
+     "name": "number_of_full_papers_accepted",
+     "label": "Number of Full Papers Accepted",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    },
+    {
+     "value": "0",
+     "order": 5,
+     "name": "number_of_short_papers_accepted",
+     "label": "Number of Short Papers Accepted",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    },
+    {
+     "value": "17% - The value is computed by the equation \"Number of Full Papers Accepted / Number of Submissions Sent for Review * 100\" and then rounded to a whole number.",
+     "order": 6,
+     "name": "acceptance_rate_of_full_papers",
+     "label": "Acceptance Rate of Full Papers",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    },
+    {
+     "value": "4",
+     "order": 7,
+     "name": "average_number_of_reviews_per_paper",
+     "label": "Average Number of Reviews per Paper",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    },
+    {
+     "value": "4",
+     "order": 8,
+     "name": "average_number_of_papers_per_reviewer",
+     "label": "Average Number of Papers per Reviewer",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    },
+    {
+     "value": "Yes",
+     "order": 9,
+     "name": "external_reviewers_involved",
+     "label": "External Reviewers Involved",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    },
+    {
+     "value": "For the BPM forum 16 papers were accepted; and for the BPM and RPA Forum 8 papers were acceptedfrom 14 submissions. The BPM 2021 workshops accepted 31 full papers out of 60 submissions.",
+     "order": 10,
+     "name": "additional_info_on_review_process",
+     "label": "Additional Info on Review Process",
+     "group": {
+      "name": "ConfEventPeerReviewInformation",
+      "label": "Peer Review Information (provided by the conference organizers)"
+     }
+    }
+   ]
+  }
+ }
+}

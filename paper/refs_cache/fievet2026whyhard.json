@@ -1,0 +1,310 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.26120": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.26120v1</id>\n    <title>Why LLM Routing Is Hard</title>\n    <updated>2026-12-16T08:14:07Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.26120v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.26120v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Learning to route between language models seems straightforward: evaluate their capabilities, identify their strengths, and train a router. We study three statistical barriers through repeated evaluations on SWE-bench Verified, Terminal-Bench 2.0 and SuperGPQA.\n  Apparent specialization. Two identical models with a 50% success probability, evaluated independently ten times per model and task, exhibit 8.81 percentage points of expected apparent routing gain despite having no genuine routing advantage. We introduce noise-corrected specialization measures. On coding benchmarks, these estimates are closer to fresh estimates, and independently scored gains are much smaller than naive estimates suggest.\n  Identifiable specialization. Adding models can hurt routing under a finite evaluation budget, and the hardest comparisons are often the least consequential. We derive evaluation allocations that prioritize minimizing routing regret. Adaptive allocation yields only modest improvements over uniform sampling in our coding experiments.\n  Learnable specialization. Knowing task winners does not guarantee that they can be predicted from incoming requests. We characterize the limits imposed by observable task information. None of four text-based routers outperforms static selection on 58 held-out tasks, despite positive same-task gains. Our production model shows how imperfect task recognition reduces recoverable gain and increases data requirements.\n  Estimated same-task cost savings at comparable observed quality vary substantially across benchmarks. For coding agents, these findings motivate complementing request context with task context to make consequential model differences more recognizable.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-12-16T08:14:07Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Lucas Fievet</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Why+LLM+Routing+Is+Hard&query.author=Lucas+Fievet&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 635,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-39895-6_26",
+     "type": "book-chapter",
+     "title": [
+      "Prompt-Only LLM Routing with Conformal Regret Control"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0004-8611-2106",
+       "authenticated-orcid": false,
+       "given": "Lucas Brito",
+       "family": "Silva",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9238-8839",
+       "authenticated-orcid": false,
+       "given": "Frederico Gadelha",
+       "family": "Guimarães",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Intelligent Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.64628/ab.mejgnmre6",
+     "title": [
+      "Why it’s so hard to make sense of Trump’s foreign policy"
+     ],
+     "author": [
+      {
+       "given": "Scott",
+       "family": "Lucas",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        2,
+        20
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-47448-4_12",
+     "type": "book-chapter",
+     "title": [
+      "Post-LLM Academic Writing Considerations"
+     ],
+     "author": [
+      {
+       "given": "Lucas",
+       "family": "Potter",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xavier-Lewis",
+       "family": "Palmer",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        11,
+        8
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Networks and Systems",
+      "Proceedings of the Future Technologies Conference (FTC) 2023, Volume 4"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        1982,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1080/00219266.1982.9654463",
+     "type": "journal-article",
+     "title": [
+      "Why ‘science for all’?"
+     ],
+     "author": [
+      {
+       "given": "Arthur",
+       "family": "Lucas",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2010,
+        12,
+        13
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Biological Education"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1982,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        26
+       ]
+      ]
+     },
+     "DOI": "10.1145/3785462.3815861",
+     "type": "proceedings-article",
+     "title": [
+      "MindRouter: Open-Source LLM Inference Gateway for Institutional AI Sovereignty"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-8781-2041",
+       "authenticated-orcid": false,
+       "given": "Lucas",
+       "family": "Sheneman",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        26
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the Practice and Experience in Advanced Research Computing 2026: Resilient Roots + Empowered Communities"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        26
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/979-8-8688-1597-3",
+     "title": [
+      "Why Learn C"
+     ],
+     "subtitle": [
+      "Go Behind the Curtain of Modern Systems with C23"
+     ],
+     "author": [
+      {
+       "given": "Paul J.",
+       "family": "Lucas",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book",
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

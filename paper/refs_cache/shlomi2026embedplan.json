@@ -1,0 +1,338 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2602.04557": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2602.04557v2</id>\n    <title>Textual Planning with Explicit Latent Transitions</title>\n    <updated>2026-10-01T09:55:57Z</updated>\n    <link href=\"https://arxiv.org/abs/2602.04557v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2602.04557v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Planning requires a transition model that predicts how each action changes the current state. When a large language model (LLM) plays this role, every next state is generated token by token, which makes searching over many possible futures slow and expensive. Existing alternatives either still query an LLM at every step or require a symbolic model of the domain. We propose EmbedPlan, a transition model built on frozen text embeddings: it embeds natural language descriptions of the state and the action with a frozen LLM, predicts the embedding of the next state with a lightweight learned network, and returns the closest real state. Because this network can be trained on top of any encoder, EmbedPlan also provides a controlled way to compare text representations for learning transitions. We evaluate it on 9 classical planning domains, under six settings that hold out progressively more of the data, from transitions to entire domains, and against baselines ranging from predicting no change to learning symbolic action rules. On planning problems seen during training, EmbedPlan almost always ranks the true next state among its top five guesses, still does so for most queries even when every observed state is a candidate, and retains 92-99% of its single-step accuracy when predicting several steps ahead from its own outputs. Given the same candidate states as GPT-5.4, it picks the true next state more often while taking about 0.17 ms per transition with cached embeddings. Accuracy is lower on unseen problems and near chance on unseen domains, and the controlled comparison traces this limit to the state representation rather than to the learned transition.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-02-04T13:46:15Z</published>\n    <ns1:comment>40 pages, 9 figures. Code: https://github.com/embedplan/EmbedPlan . v2: revised throughout, adds reference methods from no-change baselines to symbolic action-model induction, candidate pools up to every observed state, multi-step rollout, comparisons with LLMs, a link to the public code repository, and a reader's appendix</ns1:comment>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Eliezer Shlomi</name>\n    </author>\n    <author>\n      <name>Ido Levy</name>\n    </author>\n    <author>\n      <name>Eilam Shapira</name>\n    </author>\n    <author>\n      <name>Michael Katz</name>\n    </author>\n    <author>\n      <name>Guy Uziel</name>\n    </author>\n    <author>\n      <name>Segev Shlomov</name>\n    </author>\n    <author>\n      <name>Nir Mashkif</name>\n    </author>\n    <author>\n      <name>Roi Reichart</name>\n    </author>\n    <author>\n      <name>Sarah Keren</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Textual+Planning+with+Explicit+Latent+Transitions&query.author=Eliezer+Shlomi&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 70,
+   "items": [
+    {
+     "DOI": "10.11647/obp.0164.07",
+     "title": [
+      "7. Two Textual Versions of Psiqata of the Ten Commandments"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-0801-0265",
+       "authenticated-orcid": false,
+       "given": "Shlomi",
+       "family": "Efrati",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Semitic Languages and Cultures",
+      "Studies in Rabbinic Hebrew"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        5,
+        19
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        5,
+        19
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/s0022-3182(86)80114-5",
+     "title": [
+      "Planning guide"
+     ],
+     "author": [
+      {
+       "given": "Amy D.",
+       "family": "Eliezer",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of Nutrition Education"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1986,
+        4
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        1986,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1038/s41598-025-15869-x",
+     "title": [
+      "Variational quantum recommendation system with embedded latent vectors"
+     ],
+     "author": [
+      {
+       "given": "Shlomi",
+       "family": "Debi",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Adi",
+       "family": "Makmal",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Scientific Reports"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        9,
+        25
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        9,
+        25
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1142/s0129054119500072",
+     "type": "journal-article",
+     "title": [
+      "Explicit Communication Among Stigmergic Robots"
+     ],
+     "author": [
+      {
+       "given": "Yoann",
+       "family": "Dieudonné",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Shlomi",
+       "family": "Dolev",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Franck",
+       "family": "Petit",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Michael",
+       "family": "Segal",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        3,
+        12
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Foundations of Computer Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2307/606688",
+     "title": [
+      "Introducing Tosefta: Textual, Intratextual and Intertextual Studies"
+     ],
+     "author": [
+      {
+       "given": "Eliezer",
+       "family": "Segal",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Harry",
+       "family": "Fox",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Tirzah",
+       "family": "Meacham",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of the American Oriental Society"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2001,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2001,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.bpj.2010.12.351",
+     "title": [
+      "Membrane Induced Conformational Transitions in Alpha-Synuclein Aggregation and Function"
+     ],
+     "author": [
+      {
+       "given": "David",
+       "family": "Eliezer",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Biophysical Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2011,
+        2
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2011,
+        2
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

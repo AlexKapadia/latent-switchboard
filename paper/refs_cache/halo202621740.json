@@ -1,0 +1,333 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2606.21740": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2606.21740v1</id>\n    <title>Training the Orchestrator: A Supervised Approach to End-to-End PDDL Planning with LLM Agents</title>\n    <updated>2026-06-19T20:53:10Z</updated>\n    <link href=\"https://arxiv.org/abs/2606.21740v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2606.21740v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Translating natural-language planning intent into verified plans is a longstanding challenge: people communicate goals in language, while classical planners require formal PDDL specifications. Recent agentic frameworks bridge this gap by orchestrating a pool of specialized repair agents inside a verifier-checked refinement loop, but the orchestrator at the centre is itself a prompted frontier LLM, paying a frontier-LLM API call at every refinement step. We present HALO (Hybrid Agent-Learned Orchestrator), which trains the orchestrator from refinement trajectories that an external verifier has certified as ending in valid plans, across 11 PDDL domains. HALO pairs a small QLoRA-tuned policy with three hardcoded rules for trivially decidable selections, and operates over an expanded 21-agent action space. Unlike approaches that prompt a frontier LLM at every step or learn an orchestrator from sparse end-of-episode rewards, our key observation is that the verifier already provides strong guidance: every accepted trajectory is a sequence of demonstrably correct (state, agent) decisions, directly usable as supervision. Across PlanBench, Natural Plan, and classical planning benchmarks, HALO matches or exceeds the GPT-5-mini prompted baseline on success rate, sits within three percentage points of the stronger Gemini-3-Flash prompted baseline, reduces orchestration cost by more than an order of magnitude (\\$0.18 to \\$0.004 per task against GPT-5-mini, roughly 45$\\times$ cheaper; roughly 15$\\times$ cheaper than Gemini-3-Flash), and cuts total LLM calls per episode by 40 to 50 percent.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-06-19T20:53:10Z</published>\n    <ns1:comment>22 pages, 2 figures</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Rajesh Mangannavar</name>\n    </author>\n    <author>\n      <name>Zachary Coalson</name>\n    </author>\n    <author>\n      <name>Pranay Dugar</name>\n    </author>\n    <author>\n      <name>Prasad Tadepalli</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Training+the+Orchestrator%3A+A+Supervised+Approach+to+End-to-End+PDDL+Planning+with+LLM+Agents&query.author=Rajesh+Mangannavar&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 4707,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-030-22796-8_22",
+     "type": "book-chapter",
+     "title": [
+      "Learning Agents with Prioritization and Parameter Noise in Continuous State and Action Space"
+     ],
+     "author": [
+      {
+       "given": "Rajesh",
+       "family": "Mangannavar",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gopalakrishnan",
+       "family": "Srinivasaraghavan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        26
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Advances in Neural Networks – ISNN 2019"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/access.2026.3696852",
+     "title": [
+      "End-to-End Architecture for LLM-Based Business Process Automation: A Low-Code Integration Framework With Performance Benchmarking"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0002-5436-4777",
+       "authenticated-orcid": false,
+       "given": "Rajesh",
+       "family": "Soma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Access"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-981-95-9450-4_15",
+     "type": "book-chapter",
+     "title": [
+      "End to End Rewritable DNA Data Storage"
+     ],
+     "author": [
+      {
+       "given": "Anagha",
+       "family": "Rajesh",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        28
+       ]
+      ]
+     },
+     "container-title": [
+      "DNA Data Storage"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.52202/085713-5735",
+     "title": [
+      "Graph Neural Network Based Action Ranking for Planning"
+     ],
+     "author": [
+      {
+       "given": "Rajesh",
+       "family": "Mangannavar",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Stefan",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Alan",
+       "family": "Fern",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Prasad",
+       "family": "Tadepalli",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Advances in Neural Information Processing Systems 38"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/ants.2007.4620218",
+     "title": [
+      "End-to-end QoS over internet"
+     ],
+     "author": [
+      {
+       "given": "Rajesh",
+       "family": "Joshi",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Girish P.",
+       "family": "Saraph",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2007 First International Symposium on Advanced Networks and Telecommunication Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2007,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2007,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/b978-0-12-818130-0.00002-7",
+     "title": [
+      "End-to-End Acoustic Modeling Using Convolutional Neural Networks"
+     ],
+     "author": [
+      {
+       "given": "Vishal",
+       "family": "Passricha",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rajesh Kumar",
+       "family": "Aggarwal",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Intelligent Speech Signal Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

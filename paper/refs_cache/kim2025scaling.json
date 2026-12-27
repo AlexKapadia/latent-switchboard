@@ -1,0 +1,626 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2512.08296": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2512.08296v3</id>\n    <title>Towards a Science of Scaling Agent Systems</title>\n    <updated>2026-04-08T21:31:49Z</updated>\n    <link href=\"https://arxiv.org/abs/2512.08296v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2512.08296v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Agents, language model-based systems capable of reasoning, planning, and acting are widely adopted in real-world tasks, yet how their performance changes as these systems scale across key dimensions remains underexplored. We introduce quantitative scaling principles for agent systems as a predictive model, capturing how performance varies with coordination, model capability, and measurable system and task factors. Across 260 configurations spanning six agentic benchmarks, five canonical architectures (Single-Agent and four Multi-Agent: Independent, Centralized, Decentralized, Hybrid), and three LLM families, we perform controlled evaluations, standardizing tools, prompts, and compute to isolate architectural effects. The resulting model achieves a cross-validated R^2=0.373 across all six benchmarks (R^2=0.413 with a task-grounded capability metric). We identify a robust capability-saturation effect and additional patterns: (1) a coordination yields diminishing returns once single-agent baselines exceed certain performance; (2) tool-heavy tasks appear to incur multi-agent overhead; and (3) architectures without centralized verification tend to propagate errors more than those with centralized coordination. Relative performance change compared to single-agent baseline ranges from +80.8% on decomposable financial reasoning to -70.0% on sequential planning, demonstrating that architecture-task alignment determines collaborative success. The framework identifies the best-performing architecture for 87% of held-out configurations and shows consistent relative architecture preferences on unseen frontier models. Agent effectiveness depends on alignment between coordination and task structure, and that mismatched coordination degrades the performance.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-12-09T06:52:21Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Yubin Kim</name>\n    </author>\n    <author>\n      <name>Ken Gu</name>\n    </author>\n    <author>\n      <name>Chanwoo Park</name>\n    </author>\n    <author>\n      <name>Chunjong Park</name>\n    </author>\n    <author>\n      <name>Samuel Schmidgall</name>\n    </author>\n    <author>\n      <name>A. Ali Heydari</name>\n    </author>\n    <author>\n      <name>Yao Yan</name>\n    </author>\n    <author>\n      <name>Zhihan Zhang</name>\n    </author>\n    <author>\n      <name>Yuchen Zhuang</name>\n    </author>\n    <author>\n      <name>Yun Liu</name>\n    </author>\n    <author>\n      <name>Mark Malhotra</name>\n    </author>\n    <author>\n      <name>Paul Pu Liang</name>\n    </author>\n    <author>\n      <name>Hae Won Park</name>\n    </author>\n    <author>\n      <name>Yuzhe Yang</name>\n    </author>\n    <author>\n      <name>Xuhai Xu</name>\n    </author>\n    <author>\n      <name>Yilun Du</name>\n    </author>\n    <author>\n      <name>Shwetak Patel</name>\n    </author>\n    <author>\n      <name>Tim Althoff</name>\n    </author>\n    <author>\n      <name>Daniel McDuff</name>\n    </author>\n    <author>\n      <name>Xin Liu</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Towards+a+Science+of+Scaling+Agent+Systems&query.author=Yubin+Kim&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 37457,
+   "items": [
+    {
+     "DOI": "10.21203/rs.3.rs-8414536/v1",
+     "title": [
+      "Towards a Science of Scaling Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Yubin",
+       "family": "Kim",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ken",
+       "family": "Gu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chanwoo",
+       "family": "Park",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chunjong",
+       "family": "Park",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Samuel",
+       "family": "Schmidgall",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "A. Ali",
+       "family": "Heydari",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yao",
+       "family": "Yan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7394-5409",
+       "authenticated-orcid": false,
+       "given": "Zhihan",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuchen",
+       "family": "Zhuang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yun",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mark",
+       "family": "Malhotra",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Paul",
+       "family": "Liang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hae Won",
+       "family": "Park",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuzhe",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xuhai",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yilun",
+       "family": "Du",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shwetak",
+       "family": "Patel",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tim",
+       "family": "Althoff",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7313-0082",
+       "authenticated-orcid": false,
+       "given": "Daniel",
+       "family": "McDuff",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xin",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        23
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        11,
+        5
+       ]
+      ]
+     },
+     "DOI": "10.1145/3267851.3267894",
+     "type": "proceedings-article",
+     "title": [
+      "Towards Automatic Generation of Peer-Targeted Science Talk in Curiosity-Evoking Virtual Agent"
+     ],
+     "author": [
+      {
+       "given": "Bhargavi",
+       "family": "Paranjape",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yubin",
+       "family": "Ge",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhen",
+       "family": "Bai",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jessica",
+       "family": "Hammer",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Justine",
+       "family": "Cassell",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2018,
+        11,
+        5
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 18th International Conference on Intelligent Virtual Agents"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        11,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.24985/kjss.2020.31.3.514",
+     "title": [
+      "Network-Agent systems dynamic modelling: A guide for sport science"
+     ],
+     "author": [
+      {
+       "given": "Chul-wook",
+       "family": "Park",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Seonjin",
+       "family": "Kim",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Korean Journal of Sport Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        9,
+        30
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        9,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.14711/thesis-hdl167707",
+     "title": [
+      "Orchestrating Multi‑Agent Systems for End‑to‑End Climate Data Science Workflows"
+     ],
+     "author": [
+      {
+       "given": "Hyeonjae",
+       "family": "Kim",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "dissertation",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.icte.2026.07.003",
+     "title": [
+      "Towards fully autonomous network management: A survey on LLM-based Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Ki-Hyeon",
+       "family": "Kim",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5386-0483",
+       "authenticated-orcid": false,
+       "given": "Cheoneum",
+       "family": "Park",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hyeonjeong",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chanjin",
+       "family": "Park",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9353-118X",
+       "authenticated-orcid": false,
+       "given": "Taehoon",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mi-Jung",
+       "family": "Choi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3558-7086",
+       "authenticated-orcid": false,
+       "given": "Eunkyung",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "ICT Express"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        6,
+        6
+       ]
+      ]
+     },
+     "DOI": "10.1145/3760269.3760339",
+     "type": "proceedings-article",
+     "title": [
+      "Advances and Future Directions in Flocking Control Models for Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0004-7647-3573",
+       "authenticated-orcid": false,
+       "given": "Jinyi",
+       "family": "Xie",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0006-0968-2636",
+       "authenticated-orcid": false,
+       "given": "Yubin",
+       "family": "Zhong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0009-0050-2477",
+       "authenticated-orcid": false,
+       "given": "Yiling",
+       "family": "Cui",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        9,
+        17
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 2025 5th International Conference on Automation Control, Algorithm and Intelligent Bionics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        6,
+        6
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

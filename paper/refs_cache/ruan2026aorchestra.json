@@ -1,0 +1,503 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2602.03786": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2602.03786v2</id>\n    <title>AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration</title>\n    <updated>2026-02-07T17:31:45Z</updated>\n    <link href=\"https://arxiv.org/abs/2602.03786v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2602.03786v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Language agents have shown strong promise for task automation. Realizing this promise for increasingly complex, long-horizon tasks has driven the rise of a sub-agent-as-tools paradigm for multi-turn task solving. However, existing designs still lack a dynamic abstraction view of sub-agents, thereby hurting adaptability. We address this challenge with a unified, framework-agnostic agent abstraction that models any agent as a tuple Instruction, Context, Tools, Model. This tuple acts as a compositional recipe for capabilities, enabling the system to spawn specialized executors for each task on demand. Building on this abstraction, we introduce an agentic system AOrchestra, where the central orchestrator concretizes the tuple at each step: it curates task-relevant context, selects tools and models, and delegates execution via on-the-fly automatic agent creation. Such designs enable reducing human engineering efforts, and remain framework-agnostic with plug-and-play support for diverse agents as task executors. It also enables a controllable performance-cost trade-off, allowing the system to approach Pareto-efficient. Across three challenging benchmarks (GAIA, SWE-Bench, Terminal-Bench), AOrchestra achieves 16.28% relative improvement against the strongest baseline when paired with Gemini-3-Flash. The code is available at: https://github.com/FoundationAgents/AOrchestra</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-02-03T17:46:16Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Jianhao Ruan</name>\n    </author>\n    <author>\n      <name>Zhihao Xu</name>\n    </author>\n    <author>\n      <name>Yiran Peng</name>\n    </author>\n    <author>\n      <name>Fashen Ren</name>\n    </author>\n    <author>\n      <name>Zhaoyang Yu</name>\n    </author>\n    <author>\n      <name>Xinbing Liang</name>\n    </author>\n    <author>\n      <name>Jinyu Xiang</name>\n    </author>\n    <author>\n      <name>Yongru Chen</name>\n    </author>\n    <author>\n      <name>Bang Liu</name>\n    </author>\n    <author>\n      <name>Chenglin Wu</name>\n    </author>\n    <author>\n      <name>Yuyu Luo</name>\n    </author>\n    <author>\n      <name>Jiayi Zhang</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=AOrchestra%3A+Automating+Sub-Agent+Creation+for+Agentic+Orchestration&query.author=Jianhao+Ruan&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 1607,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1145/3769534.3769540",
+     "type": "proceedings-article",
+     "title": [
+      "SceneWeaver: A Multi-Agent Collaborative System for 3D Scene Creation in Video Games"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-6807-3148",
+       "authenticated-orcid": false,
+       "given": "Rong",
+       "family": "Huang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0003-6191-4658",
+       "authenticated-orcid": false,
+       "given": "Chenxi",
+       "family": "Ruan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-1073-094X",
+       "authenticated-orcid": false,
+       "given": "Bingchuan",
+       "family": "Jiang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5600-8824",
+       "authenticated-orcid": false,
+       "given": "Wei",
+       "family": "Zeng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        18
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 18th International Symposium on Visual Information Communication and Interaction"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/taslpro.2025.3626926",
+     "title": [
+      "RefuteBench 2.0 – Agentic Benchmark for Dynamic Evaluation of LLM Responses to Refutation Instruction"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0005-2895-1822",
+       "authenticated-orcid": false,
+       "given": "Jianhao",
+       "family": "Yan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0448-9224",
+       "authenticated-orcid": false,
+       "given": "Yun",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5214-2268",
+       "authenticated-orcid": false,
+       "given": "Yue",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Audio, Speech and Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        4,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1002/ejic.202300773",
+     "type": "journal-article",
+     "title": [
+      "Ligand Functionalization of Metal‐Organic Frameworks for Photocatalytic H<sub>2</sub>O<sub>2</sub> Production"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-0293-7342",
+       "authenticated-orcid": false,
+       "given": "Jianhao",
+       "family": "Qiu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3619-6741",
+       "authenticated-orcid": false,
+       "given": "Jianfeng",
+       "family": "Yao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        27
+       ]
+      ]
+     },
+     "container-title": [
+      "European Journal of Inorganic Chemistry"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        27
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/jsen.2024.3441052",
+     "title": [
+      "MEMS Gas Sensors Based on In<sub>2</sub>O<sub>3</sub>-Decorated SnO<sub>2</sub> Nanosheets for Aniline Detection"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0003-1361-2567",
+       "authenticated-orcid": false,
+       "given": "Wenxin",
+       "family": "Luo",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0009-0272-1366",
+       "authenticated-orcid": false,
+       "given": "Jianhao",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7245-9644",
+       "authenticated-orcid": false,
+       "given": "Mingjie",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Sensors Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        8,
+        20
+       ]
+      ]
+     },
+     "DOI": "10.1021/acs.inorgchem.8b01385",
+     "type": "journal-article",
+     "title": [
+      "Photosensitizer-Conjugated Bi<sub>2</sub>Te<sub>3</sub> Nanosheets as Theranostic Agent for Synergistic Photothermal and Photodynamic Therapy"
+     ],
+     "author": [
+      {
+       "given": "Jing",
+       "family": "Bai",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaodan",
+       "family": "Jia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yudi",
+       "family": "Ruan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chao",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0194-1553",
+       "authenticated-orcid": true,
+       "given": "Xiue",
+       "family": "Jiang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2018,
+        8,
+        8
+       ]
+      ]
+     },
+     "container-title": [
+      "Inorganic Chemistry"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        8,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.procir.2026.02.208",
+     "title": [
+      "Agentic Memory: Enabling Situational Resonance in Human-Robot Collaboration"
+     ],
+     "author": [
+      {
+       "given": "Jiahui",
+       "family": "Si",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Wenchao",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jie",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jianhao",
+       "family": "Lv",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tao",
+       "family": "Peng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jinsong",
+       "family": "Bao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Procedia CIRP"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://proceedings.mlr.press/v306/ruan26e.html": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<meta charset=\"utf-8\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration</title>\n<meta name=\"description\" content=\"AOrchestra: Automating Sub-Agent Creation for Agentic OrchestrationJianhao Ruan,&nbsp;Zhihao Xu,&nbsp;Yiran Peng,&nbsp;Fashen Ren,&nbsp;Zhaoyang Yu,&nbsp;Xin...\">\n<meta name=\"citation_publisher\" content=\"PMLR\"/>\n<meta name=\"citation_title\" content=\"AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration\"/>\n<meta name=\"citation_language\" content=\"en\"/>\n<meta name=\"citation_abstract_html_url\" content=\"https://proceedings.mlr.press/v306/ruan26e.html\"/>\n<meta name=\"citation_pdf_url\" content=\"https://raw.githubusercontent.com/mlresearch/v306/main/assets/ruan26e/ruan26e.pdf\">\n<meta name=\"citation_firstpage\" content=\"106017\">\n<meta name=\"citation_lastpage\" content=\"106040\">\n<meta name=\"citation_author\" content=\"Jianhao Ruan\">\n<meta name=\"citation_author\" content=\"Zhihao Xu\">\n<meta name=\"citation_author\" content=\"Yiran Peng\">\n<meta name=\"citation_author\" content=\"Fashen Ren\">\n<meta name=\"citation_author\" content=\"Zhaoyang Yu\">\n<meta name=\"citation_author\" content=\"Xinbing Liang\">\n<meta name=\"citation_author\" content=\"Jinyu Xiang\">\n<meta name=\"citation_author\" content=\"Yongru Chen\">\n<meta name=\"citation_author\" content=\"Bang Liu\">\n<meta name=\"citation_author\" content=\"Chenglin Wu\">\n<meta name=\"citation_author\" content=\"Yuyu Luo\">\n<meta name=\"citation_author\" content=\"Jiayi Zhang\">\n<meta name=\"citation_publication_date\" content=\"2026/09/29\">\n<meta name=\"citation_inbook_title\" content=\"International Conference on Machine Learning\"/>\n<meta name=\"citation_conference_title\" content=\"International Conference on Machine Learning\"/>\n<meta name=\"citation_issn\" content=\"2640-3498\">\n<meta name=\"twitter:card\" content=\"summary\"/>\n<meta name=\"twitter:title\" content=\"AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration\"/>\n<meta name=\"twitter:site\" content=\"@MLResearchPress\" />\n<meta name=\"twitter:description\" content=\"Language agents have shown strong promise for task automation. Realizing this promise for increasingly complex, long-horizon tasks has driven the rise of a s...\"/>\n<meta name=\"twitter:image\" content=\"https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png\"/>\n<meta name=\"twitter:image:alt\" content=\"PMLR Logo\"/>\n<meta property=\"og:title\" content=\"AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration\"/>\n<meta property=\"og:description\" content=\"Language agents have shown strong promise for task automation. Realizing this promise for increasingly complex, long-horizon tasks has driven the rise of a subagent-as-tools paradigm for multi-turn...\"/>\n<meta property=\"og:type\" content=\"article\"/>\n<meta property=\"article:published_time\" content=\"2026-09-29T00:00:00+00:00\">\n<meta property=\"og:url\" content=\"https://proceedings.mlr.press/v306/ruan26e.html\"/>\n<meta property=\"og:image\" content=\"https://proceedings.mlr.press/v306/assets/images/logo-pmlr.png\"/>\n<meta property=\"og:site_name\" content=\"PMLR\"/>\n<h1>AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration</h1>"
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2606.05173": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2606.05173v1</id>\n    <title>Predict and Reconstruct: Joint Objectives for Self-Supervised Language Representation Learning</title>\n    <updated>2026-04-16T22:26:47Z</updated>\n    <link href=\"https://arxiv.org/abs/2606.05173v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2606.05173v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Masked language modelling (MLM) has been the dominant pre-training objective for text encoders since BERT, yet it encourages representations that are strongly anchored to surface-form token identity rather than deeper semantic structure. Inspired by the success of Joint Embedding Predictive Architectures (JEPA) (LeCun, 2022) in vision and audio, we propose a hybrid pre-training objective that combines a JEPA-style latent-space prediction loss with a standard MLM objective over a single shared encoder. A learnable scalar parameter continuously balances the two objectives during training. We pre-train both a hybrid model and a pure-MLM baseline on English Wikipedia using identical architectures and compute budgets (NVIDIA H100). Extensive representation analysis across five GLUE benchmarks (SST-2, MRPC, MNLI, CoLA, STS-B) using four pooling strategies reveals that the hybrid encoder produces significantly more uniform embeddings (uniformity less than -0.16 vs -0.05 for MLM), exhibits richer spectral geometry under max pooling, encodes less surface-level lexical information, and achieves a better semantic-to-lexical balance. Despite similar linear-probe downstream accuracy, the geometric differences are consistent and significant, suggesting that the JEPA predictive objective reshapes the latent space in ways that standard accuracy metrics alone cannot capture.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-04-16T22:26:47Z</published>\n    <ns1:comment>12 pages, 10 figures, 11 tables. Preprint. Code available at : https://github.com/aymen-000/predict-reconstruct-language-models</ns1:comment>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Aimen Boukhari</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Predict+and+Reconstruct%3A+Joint+Objectives+for+Self-Supervised+Language+Representation+Learning&query.author=Aimen+Boukhari&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 123,
+   "items": [
+    {
+     "DOI": "10.1109/wacv51458.2022.00294",
+     "title": [
+      "How and What to Learn: Taxonomizing Self-Supervised Learning for 3D Action Recognition"
+     ],
+     "author": [
+      {
+       "given": "Amor Ben",
+       "family": "Tanfous",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Aimen",
+       "family": "Zerroug",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Drew",
+       "family": "Linsley",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Thomas",
+       "family": "Serre",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2022 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        2,
+        29
+       ]
+      ]
+     },
+     "DOI": "10.18280/ria.340114",
+     "type": "journal-article",
+     "title": [
+      "Using Intelligent Models to Predict Weight Loss of Raw Materials During Cement Clinker Production"
+     ],
+     "author": [
+      {
+       "given": "Yakoub",
+       "family": "Boukhari",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        2,
+        29
+       ]
+      ]
+     },
+     "container-title": [
+      "Revue d'Intelligence Artificielle"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        2,
+        29
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1007/s12215-024-01135-y",
+     "type": "journal-article",
+     "title": [
+      "On complete convergence of normed sums of random variables irrespective of their joint distributions"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-2323-6238",
+       "authenticated-orcid": false,
+       "given": "Fakhreddine",
+       "family": "Boukhari",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        28
+       ]
+      ]
+     },
+     "container-title": [
+      "Rendiconti del Circolo Matematico di Palermo Series 2"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        28
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-87993-7_192-1",
+     "type": "book-chapter",
+     "title": [
+      "A Decolonial Reading of Vulnerability in AI Legal Language"
+     ],
+     "author": [
+      {
+       "given": "Aimen",
+       "family": "Taimur",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        25
+       ]
+      ]
+     },
+     "container-title": [
+      "International Handbook of Legal Language and Communication"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.65150/ep-jsshrs/v2e4/2026-12",
+     "title": [
+      "Bridging Theory and Practice: A Multi-Disciplinary Approach to Language and Communication Development for Learners with Complex Disabilities in Morocco"
+     ],
+     "author": [
+      {
+       "given": "Oussama",
+       "family": "Boukhari",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of Social Science and Human Research Studies"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        28
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        28
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        9,
+        30
+       ]
+      ]
+     },
+     "DOI": "10.18280/ria.340404",
+     "type": "journal-article",
+     "title": [
+      "Application and Comparison of Machine Learning Algorithms for Predicting Mass Loss of Cement Raw Materials due to Decarbonation Process"
+     ],
+     "author": [
+      {
+       "given": "Yakoub",
+       "family": "Boukhari",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        9,
+        30
+       ]
+      ]
+     },
+     "container-title": [
+      "Revue d'Intelligence Artificielle"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        9,
+        30
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

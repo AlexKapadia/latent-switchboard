@@ -1,0 +1,716 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2502.11133": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2502.11133v1</id>\n    <title>MasRouter: Learning to Route LLMs for Multi-Agent Systems</title>\n    <updated>2025-02-16T14:00:59Z</updated>\n    <link href=\"https://arxiv.org/abs/2502.11133v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2502.11133v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Multi-agent systems (MAS) powered by Large Language Models (LLMs) have been demonstrated to push the boundaries of LLM capabilities, yet they often incur significant costs and face challenges in dynamic LLM selection. Current LLM routing methods effectively reduce overhead in single-agent scenarios by customizing LLM selection for each query, but they overlook the critical decisions regarding collaboration modes and agent roles in MAS. In response to this challenge, we first introduce the problem of Multi-Agent System Routing (MASR), which integrates all components of MAS into a unified routing framework. Toward this goal, we propose MasRouter, the first high-performing, cost-effective, and inductive MASR solution. MasRouter employs collaboration mode determination, role allocation, and LLM routing through a cascaded controller network, progressively constructing a MAS that balances effectiveness and efficiency. Extensive experiments demonstrate that MasRouter is (1) high-performing, achieving a $1.8\\%\\sim8.2\\%$ improvement over the state-of-the-art method on MBPP; (2) economical, reducing overhead by up to $52.07\\%$ compared to SOTA methods on HumanEval; and (3) plug-and-play, seamlessly integrating with mainstream MAS frameworks, reducing overhead by $17.21\\%\\sim28.17\\%$ via customized routing. The code is available at https://github.com/yanweiyue/masrouter.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-02-16T14:00:59Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Yanwei Yue</name>\n    </author>\n    <author>\n      <name>Guibin Zhang</name>\n    </author>\n    <author>\n      <name>Boyang Liu</name>\n    </author>\n    <author>\n      <name>Guancheng Wan</name>\n    </author>\n    <author>\n      <name>Kun Wang</name>\n    </author>\n    <author>\n      <name>Dawei Cheng</name>\n    </author>\n    <author>\n      <name>Yiyan Qi</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=MasRouter%3A+Learning+to+Route+LLMs+for+Multi-Agent+Systems&query.author=Yanwei+Yue&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 30458,
+   "items": [
+    {
+     "DOI": "10.18653/v1/2025.acl-long.757",
+     "title": [
+      "MasRouter: Learning to Route LLMs for Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Yanwei",
+       "family": "Yue",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Guibin",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Boyang",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Guancheng",
+       "family": "Wan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kun",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dawei",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yiyan",
+       "family": "Qi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.23919/chicc.2017.8028686",
+     "title": [
+      "Robust consensus for a class of uncertain multi-agent systems"
+     ],
+     "author": [
+      {
+       "given": "Wenchao",
+       "family": "Huang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yanwei",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2017 36th Chinese Control Conference (CCC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2017,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tcsi.2025.3598198",
+     "title": [
+      "Distributed Data-Driven Inverse Reinforcement Learning for Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-6405-1382",
+       "authenticated-orcid": false,
+       "given": "Huaipin",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yingying",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8045-2549",
+       "authenticated-orcid": false,
+       "given": "Wei",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7810-9338",
+       "authenticated-orcid": false,
+       "given": "Dong",
+       "family": "Yue",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Circuits and Systems I: Regular Papers"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/ccta.2019.8920701",
+     "title": [
+      "Distributed adaptive disturbance rejection control for general linear multi-agent systems"
+     ],
+     "author": [
+      {
+       "given": "Yanwei",
+       "family": "Huo",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yu",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhisheng",
+       "family": "Duan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2019 IEEE Conference on Control Technology and Applications (CCTA)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.neucom.2020.03.012",
+     "title": [
+      "On reachable set estimation of multi-agent systems"
+     ],
+     "author": [
+      {
+       "given": "Weikang",
+       "family": "Hu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Wenchao",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yanwei",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Shaobin",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Ai-Guo",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Neurocomputing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2026.findings-acl.1980",
+     "title": [
+      "Topology Matters: Measuring Memory Leakage in Multi-Agent LLMs"
+     ],
+     "author": [
+      {
+       "given": "Jinbo",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Defu",
+       "family": "Cao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yifei",
+       "family": "Wei",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tianyao",
+       "family": "Su",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuan",
+       "family": "Liang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yushun",
+       "family": "Dong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yan",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yue",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiyang",
+       "family": "Hu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: ACL 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.18653/v1/2025.acl-long.757": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      24
+     ]
+    ],
+    "date-time": "2026-12-24T03:25:30Z",
+    "timestamp": 1798082730655,
+    "version": "4.11.3"
+   },
+   "publisher-location": "Stroudsburg, PA, USA",
+   "reference-count": 0,
+   "publisher": "Association for Computational Linguistics",
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "DOI": "10.18653/v1/2025.acl-long.757",
+   "type": "proceedings-article",
+   "created": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      4
+     ]
+    ],
+    "date-time": "2025-08-04T09:54:03Z",
+    "timestamp": 1754301243000
+   },
+   "page": "15549-15572",
+   "source": "Crossref",
+   "is-referenced-by-count": 27,
+   "title": [
+    "MasRouter: Learning to Route LLMs for Multi-Agent Systems"
+   ],
+   "prefix": "10.18653",
+   "author": [
+    {
+     "given": "Yanwei",
+     "family": "Yue",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Guibin",
+     "family": "Zhang",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Boyang",
+     "family": "Liu",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Guancheng",
+     "family": "Wan",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kun",
+     "family": "Wang",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Dawei",
+     "family": "Cheng",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yiyan",
+     "family": "Qi",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "1643",
+   "event": {
+    "name": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "location": "Vienna, Austria",
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       7
+      ]
+     ]
+    },
+    "end": {
+     "date-parts": [
+      [
+       2025,
+       7
+      ]
+     ]
+    }
+   },
+   "container-title": [
+    "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+   ],
+   "original-title": [],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      4
+     ]
+    ],
+    "date-time": "2025-08-04T09:56:45Z",
+    "timestamp": 1754301405000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://aclanthology.org/2025.acl-long.757"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "references-count": 0,
+   "URL": "https://doi.org/10.18653/v1/2025.acl-long.757",
+   "relation": {},
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,4 +1,4 @@
-.PHONY: all data test smoke experiments figures lean refs paper
+.PHONY: all data data-ext test smoke experiments figures lean refs paper
 
 all: test smoke experiments figures lean refs paper
 
@@ -16,6 +16,11 @@ data:
 	uv run python scripts/download_data.py bpic2012 bpic2017 sepsis traffic_fines
 	uv run python scripts/data_stats.py
 
+# The extended set of logs (data/README_extended.md). Reports, and fails on, any file it cannot get.
+data-ext:
+	uv run python scripts/download_data_ext.py
+	uv run python scripts/data_stats_ext.py
+
 experiments:
 	@echo "not implemented yet (Stage 7)"; exit 1
 
@@ -29,7 +34,7 @@ lean:
 	bash lean/check.sh
 
 refs:
-	@echo "not implemented yet (Stage 12)"; exit 1
+	uv run python scripts/check_refs.py
 
 paper:
 	@echo "not implemented yet (Stage 13)"; exit 1

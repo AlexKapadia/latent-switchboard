@@ -1,0 +1,610 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2601.19204": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2601.19204v1</id>\n    <title>MATA: A Trainable Hierarchical Automaton System for Multi-Agent Visual Reasoning</title>\n    <updated>2026-01-27T05:06:54Z</updated>\n    <link href=\"https://arxiv.org/abs/2601.19204v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2601.19204v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Recent vision-language models have strong perceptual ability but their implicit reasoning is hard to explain and easily generates hallucinations on complex queries. Compositional methods improve interpretability, but most rely on a single agent or hand-crafted pipeline and cannot decide when to collaborate across complementary agents or compete among overlapping ones. We introduce MATA (Multi-Agent hierarchical Trainable Automaton), a multi-agent system presented as a hierarchical finite-state automaton for visual reasoning whose top-level transitions are chosen by a trainable hyper agent. Each agent corresponds to a state in the hyper automaton, and runs a small rule-based sub-automaton for reliable micro-control. All agents read and write a shared memory, yielding transparent execution history. To supervise the hyper agent's transition policy, we build transition-trajectory trees and transform to memory-to-next-state pairs, forming the MATA-SFT-90K dataset for supervised finetuning (SFT). The finetuned LLM as the transition policy understands the query and the capacity of agents, and it can efficiently choose the optimal agent to solve the task. Across multiple visual reasoning benchmarks, MATA achieves the state-of-the-art results compared with monolithic and compositional baselines. The code and dataset are available at https://github.com/ControlNet/MATA.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CV\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-01-27T05:06:54Z</published>\n    <ns1:comment>ICLR 2026</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Zhixi Cai</name>\n    </author>\n    <author>\n      <name>Fucai Ke</name>\n    </author>\n    <author>\n      <name>Kevin Leo</name>\n    </author>\n    <author>\n      <name>Sukai Huang</name>\n    </author>\n    <author>\n      <name>Maria Garcia de la Banda</name>\n    </author>\n    <author>\n      <name>Peter J. Stuckey</name>\n    </author>\n    <author>\n      <name>Hamid Rezatofighi</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=MATA%3A+A+Trainable+Hierarchical+Automaton+System+for+Multi-Agent+Visual+Reasoning&query.author=Zhixi+Cai&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 29352,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-72661-3_8",
+     "type": "book-chapter",
+     "title": [
+      "HYDRA: A Hyper Agent for Dynamic Compositional Visual Reasoning"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-9709-1305",
+       "authenticated-orcid": false,
+       "given": "Fucai",
+       "family": "Ke",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7978-0860",
+       "authenticated-orcid": false,
+       "given": "Zhixi",
+       "family": "Cai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8903-5175",
+       "authenticated-orcid": false,
+       "given": "Simindokht",
+       "family": "Jahangard",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9578-819X",
+       "authenticated-orcid": false,
+       "given": "Weiqing",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9922-1214",
+       "authenticated-orcid": false,
+       "given": "Pari Delir",
+       "family": "Haghighi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8659-8773",
+       "authenticated-orcid": false,
+       "given": "Hamid",
+       "family": "Rezatofighi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        11,
+        27
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Computer Vision – ECCV 2024"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        11,
+        27
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/iccv51701.2025.02232",
+     "title": [
+      "Naver: a Neuro-Symbolic Compositional Automaton for Visual Grounding with Explicit Logic Reasoning"
+     ],
+     "author": [
+      {
+       "given": "Zhixi",
+       "family": "Cai",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fucai",
+       "family": "Ke",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Simindokht",
+       "family": "Jahangard",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Maria",
+       "family": "Garcia de la Banda",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Reza",
+       "family": "Haffari",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Peter J.",
+       "family": "Stuckey",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hamid",
+       "family": "Rezatofighi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 IEEE/CVF International Conference on Computer Vision (ICCV)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        19
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        19
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1609/aaai.v40i7.37443",
+     "title": [
+      "JRDB-Reasoning: A Difficulty-Graded Benchmark for Visual Reasoning in Robotics"
+     ],
+     "author": [
+      {
+       "given": "Simindokht",
+       "family": "Jahangard",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Mehrzad",
+       "family": "Mohammadi",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yi",
+       "family": "Shen",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhixi",
+       "family": "Cai",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hamid",
+       "family": "Rezatofighi",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Proceedings of the AAAI Conference on Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        14
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-37531-5_29",
+     "type": "book-chapter",
+     "title": [
+      "VIEW2SPACE: Studying Multi-view Visual Reasoning from Sparse Observations"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-9709-1305",
+       "authenticated-orcid": false,
+       "given": "Fucai",
+       "family": "Ke",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7978-0860",
+       "authenticated-orcid": false,
+       "given": "Zhixi",
+       "family": "Cai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7616-080X",
+       "authenticated-orcid": false,
+       "given": "Boying",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Long",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0007-2492-1604",
+       "authenticated-orcid": false,
+       "given": "Beibei",
+       "family": "Lin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9578-819X",
+       "authenticated-orcid": false,
+       "given": "Weiqing",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9922-1214",
+       "authenticated-orcid": false,
+       "given": "Pari Delir",
+       "family": "Haghighi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7326-8380",
+       "authenticated-orcid": false,
+       "given": "Gholamreza",
+       "family": "Haffari",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8659-8773",
+       "authenticated-orcid": false,
+       "given": "Hamid",
+       "family": "Rezatofighi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        2
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Computer Vision – ECCV 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/isgt-asia.2012.6303204",
+     "title": [
+      "A multi-agent system for households response to dynamic pricing"
+     ],
+     "author": [
+      {
+       "given": "Jiang",
+       "family": "Wu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Feng",
+       "family": "Gao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhixi",
+       "family": "Kang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "IEEE PES Innovative Smart Grid Technologies"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        5
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2012,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1609/aaai.v40i1.36991",
+     "title": [
+      "RCAFlow: A Workflow-Informed Hierarchical Planning Multi-Agent System for Root Cause Analysis"
+     ],
+     "author": [
+      {
+       "given": "Yufei",
+       "family": "Gao",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhengong",
+       "family": "Cai",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Bowei",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Proceedings of the AAAI Conference on Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        14
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        14
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e1194b07221de8783a02087bb899d69f-Abstract-Conference.html": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n<title>MATA: A Trainable Hierarchical Automaton System for Multi-Agent Visual Reasoning</title>\n<meta name=\"citation_title\" content=\"MATA: A Trainable Hierarchical Automaton System for Multi-Agent Visual Reasoning\">\n<meta name=\"citation_author\" content=\"Cai, Zhixi\">\n<meta name=\"citation_author\" content=\"Ke, Fucai\">\n<meta name=\"citation_author\" content=\"Leo, Kevin\">\n<meta name=\"citation_author\" content=\"Huang, Sukai\">\n<meta name=\"citation_author\" content=\"de la Banda, Maria\">\n<meta name=\"citation_author\" content=\"Stuckey, Peter\">\n<meta name=\"citation_author\" content=\"Rezatofighi, Hamid\">\n<meta name=\"citation_journal_title\" content=\"International Conference on Learning Representations\">\n<meta name=\"citation_volume\" content=\"2026\">\n<meta name=\"citation_firstpage\" content=\"139116\">\n<meta name=\"citation_lastpage\" content=\"139132\">\n<meta name=\"citation_pdf_url\" content=\"https://proceedings.iclr.cc/paper_files/paper/2026/file/e1194b07221de8783a02087bb899d69f-Paper-Conference.pdf\">\n<meta name=\"citation_publication_date\" content=\"2026-04-20\">\n<h1 class=\"paper-title\">MATA: A Trainable Hierarchical Automaton System for Multi-Agent Visual Reasoning</h1>"
+ }
+}

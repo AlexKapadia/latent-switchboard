@@ -1,0 +1,499 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2610.15993": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2610.15993v1</id>\n    <title>Handoff Curves: Initial Selection, Later Handoff, and Supervision Targets in Multi-turn LLM Routing</title>\n    <updated>2026-10-11T23:45:23Z</updated>\n    <link href=\"https://arxiv.org/abs/2610.15993v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2610.15993v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>We study how initial model selection, later handoff, and training targets affect success and cost in LLM tasks that span multiple turns. We compare several router architectures using handoff curves, which record task success and cost as the handoff step changes. Our dataset contains 34,204 complete executions of three Qwen models across BFCL, MultiWOZ, and $τ$-retail, providing offline supervision for routing decisions. In our primary comparison, with Qwen3.5 35B-A3B as the starting model, allowing a later handoff does not establish an improvement in utility over initial selection on BFCL or MultiWOZ, and increases cost on BFCL across a range of cost weights. Changing the supervision targets improves router performance on both our dataset and TwinRouterBench. On our dataset, replacing noisy training success curves with monotone fits raises success by 0.2 to 4.1 percentage points at the same cost across the reported operating points. On TwinRouterBench, we construct targets that describe the model capability needed for the remaining work and difficult steps ahead. Compared with training on the benchmark's per-step labels, these targets raise trajectory pass scores by 7.8 percentage points and cost savings by 6.3 percentage points on the full static bank. A live deployment of the router trained with these targets resolves 79 of 100 instances at a router cost of 0.59 US dollars per instance.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-11T23:45:23Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Daniel Matos</name>\n    </author>\n    <author>\n      <name>Lu Liu</name>\n    </author>\n    <author>\n      <name>Yanfeng Zhang</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Handoff+Curves%3A+Initial+Selection%2C+Later+Handoff%2C+and+Supervision+Targets+in+Multi-turn+LLM+Routing&query.author=Daniel+Matos&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 28845,
+   "items": [
+    {
+     "DOI": "10.1016/j.acap.2016.04.002",
+     "title": [
+      "Reliability of Verbal Handoff Assessment and Handoff Quality Before and After Implementation of a Resident Handoff Bundle"
+     ],
+     "author": [
+      {
+       "given": "Angela M.",
+       "family": "Feraco",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Amy J.",
+       "family": "Starmer",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5041-8198",
+       "authenticated-orcid": false,
+       "given": "Theodore C.",
+       "family": "Sectish",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6576-4560",
+       "authenticated-orcid": false,
+       "given": "Nancy D.",
+       "family": "Spector",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Daniel C.",
+       "family": "West",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Christopher P.",
+       "family": "Landrigan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Academic Pediatrics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        11,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1542/peds.2016-2681",
+     "type": "journal-article",
+     "title": [
+      "Standardization of Inpatient Handoff Communication"
+     ],
+     "author": [
+      {
+       "given": "Jennifer A.",
+       "family": "Jewell",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "name": "COMMITTEE ON HOSPITAL CARE",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jack M.",
+       "family": "Percelay",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vanessa L.",
+       "family": "Hill",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Claudia K.",
+       "family": "Preuschoff",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniel A.",
+       "family": "Rauch",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Richard A.",
+       "family": "Salerno",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2016,
+        11,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Pediatrics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        11,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.25046/aj0203201",
+     "title": [
+      "Soft Handoff Evaluation and Efficient Access Network Selection in Next Generation Cellular Systems"
+     ],
+     "author": [
+      {
+       "given": "Moses",
+       "family": "Ekpenyong",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniel",
+       "family": "Asuquo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Samuel",
+       "family": "Robinson",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Imeh",
+       "family": "Umoren",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Etebong",
+       "family": "Isong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Advances in Science, Technology and Engineering Systems Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        8
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2017,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        5
+       ]
+      ]
+     },
+     "DOI": "10.1007/s11606-014-2806-0",
+     "type": "journal-article",
+     "title": [
+      "Handoff Practices in Undergraduate Medical Education"
+     ],
+     "author": [
+      {
+       "given": "Beth W.",
+       "family": "Liston",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kimberly M.",
+       "family": "Tartaglia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniel",
+       "family": "Evans",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Curt",
+       "family": "Walker",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dario",
+       "family": "Torre",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2014,
+        2,
+        19
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of General Internal Medicine"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        2,
+        19
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2009,
+        10,
+        26
+       ]
+      ]
+     },
+     "DOI": "10.1145/1641776.1641780",
+     "type": "proceedings-article",
+     "title": [
+      "The performance of multiple tcp flows with vertical handoff"
+     ],
+     "author": [
+      {
+       "given": "Laila",
+       "family": "Daniel",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Markku",
+       "family": "Kojo",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2009,
+        10,
+        26
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 7th ACM international symposium on Mobility management and wireless access"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2009,
+        10,
+        26
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.47749/t/unicamp.2011.795319",
+     "title": [
+      "Algoritmos de handoff vertical para sistemas de comunicação GPRS/ Satélite"
+     ],
+     "author": [
+      {
+       "given": "Daniel",
+       "family": "Prado",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "dissertation",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

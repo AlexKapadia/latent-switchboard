@@ -1,0 +1,589 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2510.12367": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2510.12367v2</id>\n    <title>LLM-REVal: Can We Trust LLM Reviewers Yet?</title>\n    <updated>2026-11-29T13:31:47Z</updated>\n    <link href=\"https://arxiv.org/abs/2510.12367v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2510.12367v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>The rapid advancement of large language models (LLMs) has encouraged their integration into academic workflows, potentially reshaping how research is conducted and reviewed. While previous studies highlight the potential of LLMs in supporting research and peer review, their dual roles in academic workflows and the interaction between research and review introduce risks that remain underexplored. In this study, we examine how the joint use of LLMs in research generation and peer review may affect scholarly fairness, focusing on the risks of using LLMs as reviewers through simulation. Our simulation incorporates a research agent that generates and revises papers, alongside a review agent that evaluates the submissions. Based on the simulation results, we conduct human annotations and identify notable misalignment between LLM-based reviews and human judgments: (1) LLM reviewers assign more favorable scores to LLM-authored papers than to matched human-authored papers; (2) LLM reviewers persistently underrate human-authored papers on limitation-oriented topics (e.g., risk and fairness), even after multiple rounds of revision. Further analyses investigate these findings through paper-level linguistic profiles, the effect of LLM polishing, and limitation-oriented topics. These results highlight risks and equity concerns for human authors and scholarly evaluation if LLMs are deployed in peer review without adequate caution. On the other hand, revisions guided by LLM reviews yield quality improvements, particularly for initially lower-quality papers, illustrating the potential of LLMs as reviewers to support early-stage researchers.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-10-14T10:30:20Z</published>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Rui Li</name>\n    </author>\n    <author>\n      <name>Jia-Chen Gu</name>\n    </author>\n    <author>\n      <name>Po-Nien Kung</name>\n    </author>\n    <author>\n      <name>Heming Xia</name>\n    </author>\n    <author>\n      <name>Junfeng Liu</name>\n    </author>\n    <author>\n      <name>Xiangwen Kong</name>\n    </author>\n    <author>\n      <name>Zhifang Sui</name>\n    </author>\n    <author>\n      <name>Nanyun Peng</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=LLM-REVal%3A+Can+We+Trust+LLM+Reviewers+Yet%3F&query.author=Rui+Li&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 23999,
+   "items": [
+    {
+     "DOI": "10.18653/2026.emnlp-main.2128",
+     "title": [
+      "How Much Can We Trust LLM Search Agents? Measuring Endorsement Vulnerability to Web Content Manipulation"
+     ],
+     "author": [
+      {
+       "given": "Yimeng",
+       "family": "Chen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhe",
+       "family": "Ren",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Firas",
+       "family": "Laakom",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yu",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dandan",
+       "family": "Guo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jürgen",
+       "family": "Schmidhuber",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-29755-6_18",
+     "type": "book-chapter",
+     "title": [
+      "Can We Trust AI’s Self-assessment? Evaluating and Improving LLM Confidence Calibration in Educational Dialogue Coding"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-6024-677X",
+       "authenticated-orcid": false,
+       "given": "Hongming",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2651-2867",
+       "authenticated-orcid": false,
+       "given": "Huan",
+       "family": "Kuang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7373-4959",
+       "authenticated-orcid": false,
+       "given": "Anthony F.",
+       "family": "Botelho",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        25
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Artificial Intelligence in Education"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        25
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/cnml68938.2026.11452539",
+     "title": [
+      "LLM-TDA: A LLM-based Tabular Data Augmentation Framework"
+     ],
+     "author": [
+      {
+       "given": "Rui",
+       "family": "Lin",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhiwei",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2026 International Conference on Communication Networks and Machine Learning (CNML)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        30
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2026.acl-long.1134",
+     "title": [
+      "BadScientist: Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?"
+     ],
+     "author": [
+      {
+       "given": "Fengqing",
+       "family": "Jiang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yichen",
+       "family": "Feng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuetai",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Luyao",
+       "family": "Niu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Basel",
+       "family": "Alomair",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Radha",
+       "family": "Poovendran",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/s0016-5107(26)03643-6",
+     "title": [
+      "Su2014 PERFORMANCE OF LLM-DRAFTED HEPATOLOGY E-CONSULT RESPONSES AS EVALUATED BY HUMAN AND LLM REVIEWERS"
+     ],
+     "author": [
+      {
+       "given": "Holly",
+       "family": "Huang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Debra",
+       "family": "Yen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Michelle",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gabrielle",
+       "family": "Jutras",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lisa",
+       "family": "Deng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Charles",
+       "family": "McCulloch",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mark",
+       "family": "Pletcher",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jennifer C.",
+       "family": "Lai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jin",
+       "family": "Ge",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Gastrointestinal Endoscopy"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        5
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/s0016-5085(26)03712-1",
+     "title": [
+      "Su2014 PERFORMANCE OF LLM-DRAFTED HEPATOLOGY E-CONSULT RESPONSES AS EVALUATED BY HUMAN AND LLM REVIEWERS"
+     ],
+     "author": [
+      {
+       "given": "Holly",
+       "family": "Huang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Debra",
+       "family": "Yen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Michelle",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gabrielle",
+       "family": "Jutras",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lisa",
+       "family": "Deng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Charles",
+       "family": "McCulloch",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mark",
+       "family": "Pletcher",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jennifer C.",
+       "family": "Lai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jin",
+       "family": "Ge",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Gastroenterology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        5
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        5
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

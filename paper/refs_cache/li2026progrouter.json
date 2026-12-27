@@ -1,0 +1,682 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2608.25992": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2608.25992v2</id>\n    <title>ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs</title>\n    <updated>2026-08-30T20:09:33Z</updated>\n    <link href=\"https://arxiv.org/abs/2608.25992v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2608.25992v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Multi-agent large language model (LLM) workflows have emerged as a powerful paradigm for solving complex, open-ended tasks through collaborative reasoning among specialized LLM agents, but they incur substantial operating costs due to repeated LLM invocations and long-horizon context accumulation. Existing cascade routing methods make one-shot, query-level decisions and cannot adapt to the dynamic, state-dependent nature of multi-step workflows, in which the right LLM at each step depends on evolving task progress, remaining task difficulty, and cost-efficiency requirements. We present ProgRouter, an online progress-guided routing framework that adaptively selects LLM agents across workflow steps to preserve task-solving quality while adhering to time and cost budgets. ProgRouter introduces a multi-view task progress scorer that combines coarse workflow outcome regimes with fine-grained signals on subtask completion, progress trends, and workflow state quality. Then, a dual-path task progress predictor and an adaptive meta-gating mechanism estimate the progress gain for each candidate routed LLM. ProgRouter makes online step-wise routing decisions that balance progress gain, task time budgets, and long-term operating cost efficiency. Experiments on HumanEval Plus, MBPP, MATH-500, and ASQA, spanning agentic code generation, mathematical reasoning, and retrieval-augmented long-form question answering, demonstrate that ProgRouter reduces the operating cost relative to key baselines while maintaining strong task-solving performance.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-08-26T16:42:02Z</published>\n    <ns1:comment>Accepted in Findings of the Association for Computational Linguistics: EMNLP 2026. Index Terms: Collaborative agentic workflows, LLM agent orchestration, Quality-cost trade-off, Task progress prediction, Online decision-making</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Songyuan Li</name>\n    </author>\n    <author>\n      <name>Ahmed M. Abdelmoniem</name>\n    </author>\n    <author>\n      <name>Shiqiang Wang</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=ProgRouter%3A+Online+Progress-Guided+Orchestration+for+Multi-Agent+LLM+Workflows+under+Quality-Cost+Tradeoffs&query.author=Songyuan+Li&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 402172,
+   "items": [
+    {
+     "DOI": "10.18653/2026.findings-emnlp.156",
+     "title": [
+      "ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs"
+     ],
+     "author": [
+      {
+       "given": "Songyuan",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ahmed",
+       "family": "M. Abdelmoniem",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shiqiang",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: EMNLP 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/jcc72984.2026.00053",
+     "title": [
+      "Utility-Guided Orchestration for Cost-Efficient Tool-Augmented LLM Services"
+     ],
+     "author": [
+      {
+       "given": "Boyan",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gongming",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hongli",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Huihui",
+       "family": "Tang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Wenpeng",
+       "family": "Zhu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Li",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuanpu",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2026 IEEE International Conference on Joint Cloud Computing (JCC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tnsm.2026.3745670",
+     "title": [
+      "LLM-Guided RL for Cybersecurity Orchestration"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-8804-2787",
+       "authenticated-orcid": false,
+       "given": "Hang",
+       "family": "Shen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kerui",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xin",
+       "family": "Liang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6152-4292",
+       "authenticated-orcid": false,
+       "given": "Tianjing",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9878-9067",
+       "authenticated-orcid": false,
+       "given": "Guangwei",
+       "family": "Bai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Network and Service Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/2575-8411.2026.00032",
+     "title": [
+      "EDAgent: A Concurrent Orchestration Method for Collaborative LLM Multi-Agent System"
+     ],
+     "author": [
+      {
+       "given": "Zongyang",
+       "family": "Yuan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zechang",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qinbin",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lailong",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Deke",
+       "family": "Guo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mingrui",
+       "family": "Lao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2026 IEEE 46th International Conference on Distributed Computing Systems (ICDCS)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/2026.emnlp-main.1916",
+     "title": [
+      "Can Workflow Search Be Amortized? Demonstration-Guided Synthesis of LLM Agent Workflows"
+     ],
+     "author": [
+      {
+       "given": "Shiyi",
+       "family": "Du",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiayuan",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Weihua",
+       "family": "Du",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yue",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiayi",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yingtao",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiangliang",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vincent",
+       "family": "Conitzer",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Carl",
+       "family": "Kingsford",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.7486558",
+     "title": [
+      "Geospatial Agent Orchestration: Adaptive Runtime Control of GIS Workflows"
+     ],
+     "author": [
+      {
+       "given": "Ali",
+       "family": "Khosravi Kazazi",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8938-5466",
+       "authenticated-orcid": true,
+       "given": "Zhenlong",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.18653/2026.findings-emnlp.156": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      29
+     ]
+    ],
+    "date-time": "2026-10-29T17:31:46Z",
+    "timestamp": 1793295106147,
+    "version": "4.5.0"
+   },
+   "publisher-location": "Stroudsburg, PA, USA",
+   "reference-count": 0,
+   "publisher": "Association for Computational Linguistics",
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "DOI": "10.18653/2026.findings-emnlp.156",
+   "type": "proceedings-article",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      29
+     ]
+    ],
+    "date-time": "2026-10-29T16:16:22Z",
+    "timestamp": 1793290582000
+   },
+   "page": "3272-3287",
+   "source": "Crossref",
+   "is-referenced-by-count": 0,
+   "title": [
+    "ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs"
+   ],
+   "prefix": "10.18653",
+   "author": [
+    {
+     "given": "Songyuan",
+     "family": "Li",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ahmed",
+     "family": "M. Abdelmoniem",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Shiqiang",
+     "family": "Wang",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "1643",
+   "event": {
+    "name": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+    "location": "Budapest, Hungary",
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       10
+      ]
+     ]
+    },
+    "end": {
+     "date-parts": [
+      [
+       2026,
+       10
+      ]
+     ]
+    }
+   },
+   "container-title": [
+    "Findings of the Association for Computational Linguistics: EMNLP 2026"
+   ],
+   "original-title": [],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      29
+     ]
+    ],
+    "date-time": "2026-10-29T16:33:01Z",
+    "timestamp": 1793291581000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://aclanthology.org/2026.findings-emnlp.156"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "references-count": 0,
+   "URL": "https://doi.org/10.18653/2026.findings-emnlp.156",
+   "relation": {},
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  }
+ }
+}

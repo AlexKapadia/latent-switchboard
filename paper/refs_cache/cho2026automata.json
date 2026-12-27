@@ -1,0 +1,458 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2608.23670": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2608.23670v2</id>\n    <title>Automata from Agent Traces: Failure and Next-Step Prediction</title>\n    <updated>2026-11-12T06:59:30Z</updated>\n    <link href=\"https://arxiv.org/abs/2608.23670v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2608.23670v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>LLM-based agents execute multi-step tasks, but their behavioral structure remains opaque: long unstructured traces resist the safety auditing and runtime monitoring that deployment requires. Existing approaches operate per-trace or success-only, so they miss the cross-run topology that links next-step and failure prediction. To recover that shared structure, we collapse an entire trace corpus into a single, compact finite-state machine (FSM) that serves as a structural substrate for the otherwise unpredictable behavior of LLM agents. Across twelve public datasets, the FSMs are compact (7-43 states), replay held-out data at &gt;=0.997 fitness with near-identical topology across splits, and build in milliseconds. This substrate addresses both prediction goals. For next-step prediction, FSM-state context outperforms Agent Workflow Memory on every ground-truth-matched dataset. For failure prediction, per-state behavioral features reach held-out AUROC up to 0.94, and an online monitor ranks failing runs above passing ones from a partial trace, triggering early stopping well before completion. Behavioral topology thus appears shaped more by the deployment harness than by the LLM, providing a model-agnostic structural primitive for safety auditing and runtime monitoring.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-08-24T17:58:01Z</published>\n    <ns1:comment>Accepted at NeurIPS 2026. 43 pages, 17 figures</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Seonglae Cho</name>\n    </author>\n    <author>\n      <name>Franklin Cardenoso Fernandez</name>\n    </author>\n    <author>\n      <name>Umar Mohammed</name>\n    </author>\n    <author>\n      <name>Zekun Wu</name>\n    </author>\n    <author>\n      <name>Kleyton Da Costa</name>\n    </author>\n    <author>\n      <name>Ilham Wicaksono</name>\n    </author>\n    <author>\n      <name>Adriano Koshiyama</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Automata+from+Agent+Traces%3A+Failure+and+Next-Step+Prediction&query.author=Seonglae+Cho&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 28575,
+   "items": [
+    {
+     "DOI": "10.5045/kjh.2011.46.2.60",
+     "title": [
+      "The next step for Burkitt lymphoma"
+     ],
+     "author": [
+      {
+       "given": "Bin",
+       "family": "Cho",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "The Korean Journal of Hematology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2011
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2011
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.microrel.2020.113874",
+     "title": [
+      "Novel failure traces beyond the barrier on the floating device"
+     ],
+     "author": [
+      {
+       "given": "Gwang Wook",
+       "family": "Lee",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sunnu",
+       "family": "Shim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Wookhyun",
+       "family": "Cho",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Wonse",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Kisoo",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jaehyun",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Seongjun",
+       "family": "Cho",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Seokjun",
+       "family": "Won",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Bonyoung",
+       "family": "Koo",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Microelectronics Reliability"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        11
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3390/bdcc10070209",
+     "title": [
+      "Leakage-Guarded Next-Window Superchat Prediction from VTuber Live Chat Dynamics"
+     ],
+     "author": [
+      {
+       "given": "Hwan Soo",
+       "family": "Yu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0000-4502-3888",
+       "authenticated-orcid": false,
+       "given": "Jae-Uk",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Soo Young",
+       "family": "Cho",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Big Data and Cognitive Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        29
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        29
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/ispass.2009.4919655",
+     "title": [
+      "Accurately approximating superscalar processor performance from traces"
+     ],
+     "author": [
+      {
+       "given": "Kiyeon",
+       "family": "Lee",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shayne",
+       "family": "Evans",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sangyeun",
+       "family": "Cho",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2009 IEEE International Symposium on Performance Analysis of Systems and Software"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2009,
+        4
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2009,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.17287/kbr.2015.19.1.249",
+     "title": [
+      "Toward the Next Step in Social CRM using Promised-based Model"
+     ],
+     "author": [
+      {
+       "given": "Karol",
+       "family": "Jacewicz",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "June-Suh",
+       "family": "Cho",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Korea Business Review"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        2,
+        28
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        2,
+        28
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        7,
+        18
+       ]
+      ]
+     },
+     "DOI": "10.1080/00207543.2017.1407883",
+     "type": "journal-article",
+     "title": [
+      "Product failure prediction with missing data"
+     ],
+     "author": [
+      {
+       "given": "Seokho",
+       "family": "Kang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Eunji",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jaewoong",
+       "family": "Shim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Wonsang",
+       "family": "Chang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sungzoon",
+       "family": "Cho",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2017,
+        11,
+        29
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Production Research"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        11,
+        29
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

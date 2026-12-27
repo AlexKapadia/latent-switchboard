@@ -1,0 +1,581 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2611.32365": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2611.32365v1</id>\n    <title>The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows</title>\n    <updated>2026-11-24T10:36:06Z</updated>\n    <link href=\"https://arxiv.org/abs/2611.32365v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2611.32365v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>An agent can spend almost as much deciding what to do as doing it. In our documentation workflow, control-flow routing accounts for 42.5% of baseline reference cost on the initial task. Lower token prices alone do not solve this control-flow tax: inexpensive general-purpose routers can trigger additional calls to the expensive generator. We evaluate a heterogeneous architecture in which Jev, a specialized System 1 decision model, controls finite actions while Sol generates documents. Across four software tasks, 480 valid runs comprise 470 completions and ten request-limit endpoints. Jev full routing achieves the lowest mean cost and elapsed time on every task, completing all 40 specialist-controlled runs along the shortest trajectory. On the initial task, mean cost falls by 49.6% (95% paired-bootstrap interval: 42.9% to 56.3%) and elapsed time by 33.2% (19.6% to 46.7%). Across three further tasks, cost reductions are 40.5% to 42.9% and concurrent elapsed-time reductions are 12.9% to 14.4%. Existence-only specialization saves just 1.8% on the initial task. Separately, Sol and Jev each select accepted actions on 100/100 reviewed retail states, with Jev using 97.88% less reference cost and 72.30% less mean request time. The results identify two requirements for efficient agent control: inexpensive decisions and trajectories that preserve those savings.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-11-24T10:36:06Z</published>\n    <ns1:comment>20 pages, 4 figures, 9 tables. Shuanghu Wang and Li Jiang share second authorship</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Zhikai Cheng</name>\n      <ns1:affiliation>Talkdesk</ns1:affiliation>\n    </author>\n    <author>\n      <name>Shuanghu Wang</name>\n      <ns1:affiliation>Talkdesk</ns1:affiliation>\n    </author>\n    <author>\n      <name>Li Jiang</name>\n      <ns1:affiliation>Talkdesk</ns1:affiliation>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=The+Control-Flow+Tax%3A+Specialized+Decision+Routing+for+LLM+Agent+Workflows&query.author=Zhikai+Cheng&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 41757,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        11
+       ]
+      ]
+     },
+     "DOI": "10.1080/17538947.2026.2767354",
+     "type": "journal-article",
+     "title": [
+      "GeoAnalysisAgent: a reliability-oriented LLM agent for autonomous geospatial analysis workflows"
+     ],
+     "author": [
+      {
+       "given": "Dongge",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chongjun",
+       "family": "Feng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bo",
+       "family": "Ai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Liang",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Leyan",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rui",
+       "family": "Xie",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Digital Earth"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1134/s0097807815050048",
+     "type": "journal-article",
+     "title": [
+      "Flow routing during ice control period"
+     ],
+     "author": [
+      {
+       "given": "Gang",
+       "family": "Kong",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Tao",
+       "family": "Bai",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jian-xia",
+       "family": "Chang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Cheng-guo",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Deng-feng",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2015,
+        9,
+        3
+       ]
+      ]
+     },
+     "container-title": [
+      "Water Resources"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.7170498",
+     "title": [
+      "Auditable Storage Reduction for Growing LLM Agent Memory"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0001-1516-3748",
+       "authenticated-orcid": true,
+       "given": "Parag",
+       "family": "Paul",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Avinash",
+       "family": "Anand",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ashutosh",
+       "family": "Sahoo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Soumick",
+       "family": "Chakraborty",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Eugene Cheng",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/esem64174.2025.00013",
+     "title": [
+      "Rethinking Code Review Workflows with LLM Assistance: An Empirical Study"
+     ],
+     "author": [
+      {
+       "given": "Fannar Steinn",
+       "family": "Aðalsteinsson",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Björn Borgar",
+       "family": "Magnússon",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mislav",
+       "family": "Milicevic",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Adam Nirving",
+       "family": "Davidsson",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chih-Hong",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        2
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        10,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.ijthermalsci.2020.106459",
+     "title": [
+      "Investigation of the flow and heat transfer characteristics in advanced vortex combustor"
+     ],
+     "author": [
+      {
+       "given": "Zhuoxiong",
+       "family": "Zeng",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Heng",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhikai",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal of Thermal Sciences"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        10
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        13
+       ]
+      ]
+     },
+     "DOI": "10.1145/3774904.3792261",
+     "type": "proceedings-article",
+     "title": [
+      "Dynamic Routing-Based Adaptive Multi-LLM Collaboration: A Unified Recommendation Framework with Decision Knowledge Complementation"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0001-3626-7933",
+       "authenticated-orcid": false,
+       "given": "Jiale",
+       "family": "Huang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5711-8638",
+       "authenticated-orcid": false,
+       "given": "Yingyuan",
+       "family": "Xiao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4929-8587",
+       "authenticated-orcid": false,
+       "given": "Likang",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4724-5748",
+       "authenticated-orcid": false,
+       "given": "Xu",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0474-6611",
+       "authenticated-orcid": false,
+       "given": "Wengguang",
+       "family": "Zheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9490-4948",
+       "authenticated-orcid": false,
+       "given": "Qingbo",
+       "family": "Hao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-1870-7472",
+       "authenticated-orcid": false,
+       "given": "Ming",
+       "family": "He",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3099-4803",
+       "authenticated-orcid": false,
+       "given": "Hongke",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        12
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the ACM Web Conference 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        12
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

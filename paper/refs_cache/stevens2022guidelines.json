@@ -1,0 +1,708 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2203.16073": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2203.16073v5</id>\n    <title>Explainability in Process Outcome Prediction: Guidelines to Obtain Interpretable and Faithful Models</title>\n    <updated>2023-07-30T14:31:42Z</updated>\n    <link href=\"https://arxiv.org/abs/2203.16073v5\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2203.16073v5\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Although a recent shift has been made in the field of predictive process monitoring to use models from the explainable artificial intelligence field, the evaluation still occurs mainly through performance-based metrics, thus not accounting for the actionability and implications of the explanations. In this paper, we define explainability through the interpretability of the explanations and the faithfulness of the explainability model in the field of process outcome prediction. The introduced properties are analysed along the event, case, and control flow perspective which are typical for a process-based analysis. This allows comparing inherently created explanations with post-hoc explanations. We benchmark seven classifiers on thirteen real-life events logs, and these cover a range of transparent and non-transparent machine learning and deep learning models, further complemented with explainability techniques. Next, this paper contributes a set of guidelines named X-MOP which allows selecting the appropriate model based on the event log specifications, by providing insight into how the varying preprocessing, model complexity and explainability techniques typical in process outcome prediction influence the explainability of the model.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.SE\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2022-03-30T05:59:50Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Alexander Stevens</name>\n    </author>\n    <author>\n      <name>Johannes De Smedt</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Explainability+in+Process+Outcome+Prediction%3A+Guidelines+to+Obtain+Interpretable+and+Faithful+Models&query.author=Alexander+Stevens&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 25733,
+   "items": [
+    {
+     "DOI": "10.1016/j.ejor.2023.09.010",
+     "title": [
+      "Explainability in process outcome prediction: Guidelines to obtain interpretable and faithful models"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-6140-8788",
+       "authenticated-orcid": false,
+       "given": "Alexander",
+       "family": "Stevens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0389-0275",
+       "authenticated-orcid": false,
+       "given": "Johannes",
+       "family": "De Smedt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "European Journal of Operational Research"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-030-98581-3_15",
+     "type": "book-chapter",
+     "title": [
+      "Quantifying Explainability in Outcome-Oriented Predictive Process Monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-6140-8788",
+       "authenticated-orcid": false,
+       "given": "Alexander",
+       "family": "Stevens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0389-0275",
+       "authenticated-orcid": false,
+       "given": "Johannes",
+       "family": "De Smedt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4644-4881",
+       "authenticated-orcid": false,
+       "given": "Jari",
+       "family": "Peeperkorn",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        3,
+        24
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Process Mining Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1007/s12525-022-00599-z",
+     "type": "journal-article",
+     "title": [
+      "Explainable product backorder prediction exploiting CNN: Introducing explainable models in businesses"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9011-708X",
+       "authenticated-orcid": false,
+       "given": "Md",
+       "family": "Shajalal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6470-1151",
+       "authenticated-orcid": false,
+       "given": "Alexander",
+       "family": "Boden",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gunnar",
+       "family": "Stevens",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        11,
+        9
+       ]
+      ]
+     },
+     "container-title": [
+      "Electronic Markets"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        11,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tsc.2025.3609837",
+     "title": [
+      "Generating Feasible and Plausible Counterfactual Explanations for Outcome Prediction of Business Processes"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-6140-8788",
+       "authenticated-orcid": false,
+       "given": "Alexander",
+       "family": "Stevens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7098-5480",
+       "authenticated-orcid": false,
+       "given": "Chun",
+       "family": "Ouyang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0389-0275",
+       "authenticated-orcid": false,
+       "given": "Johannes",
+       "family": "De Smedt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8826-5163",
+       "authenticated-orcid": false,
+       "given": "Catarina",
+       "family": "Moreira",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Services Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        11
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1037/e722292011-155",
+     "title": [
+      "Similarity in intertemporal choice: An outcome and process approach"
+     ],
+     "subtitle": [
+      "(722292011-155)"
+     ],
+     "author": [
+      {
+       "given": "Jeffrey R.",
+       "family": "Stevens",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "dataset",
+     "container-title": [
+      "PsycEXTRA Dataset"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2007
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2007
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1007/s40598-019-00121-y",
+     "type": "journal-article",
+     "title": [
+      "Faithful tropicalizations of elliptic curves using minimal models and inflection points"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-2362-2537",
+       "authenticated-orcid": false,
+       "given": "Paul Alexander",
+       "family": "Helminck",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        9,
+        27
+       ]
+      ]
+     },
+     "container-title": [
+      "Arnold Mathematical Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        9,
+        27
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.1016/j.ejor.2023.09.010": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      19
+     ]
+    ],
+    "date-time": "2026-10-19T03:26:53Z",
+    "timestamp": 1792380413827,
+    "version": "4.4.0"
+   },
+   "reference-count": 42,
+   "publisher": "Elsevier BV",
+   "issue": "2",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2024,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2024-09-01T00:00:00Z",
+      "timestamp": 1725148800000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2024,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2024-09-01T00:00:00Z",
+      "timestamp": 1725148800000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2023,
+        9,
+        14
+       ]
+      ],
+      "date-time": "2023-09-14T00:00:00Z",
+      "timestamp": 1694649600000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "funder": [
+    {
+     "DOI": "10.13039/501100004497",
+     "name": "KU Leuven Research Council",
+     "doi-asserted-by": "publisher",
+     "id": [
+      {
+       "id": "10.13039/501100004497",
+       "id-type": "DOI",
+       "asserted-by": "publisher"
+      }
+     ]
+    },
+    {
+     "DOI": "10.13039/501100003130",
+     "name": "Fonds Wetenschappelijk Onderzoek",
+     "doi-asserted-by": "publisher",
+     "award": [
+      "G039923N"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "G039923N"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/501100003130",
+       "id-type": "DOI",
+       "asserted-by": "publisher"
+      }
+     ]
+    },
+    {
+     "DOI": "10.13039/501100004040",
+     "name": "KU Leuven",
+     "doi-asserted-by": "publisher",
+     "award": [
+      "C14/23/031"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "C14/23/031"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/501100004040",
+       "id-type": "DOI",
+       "asserted-by": "publisher"
+      }
+     ]
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "elsevier.com",
+     "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+   },
+   "short-container-title": [
+    "European Journal of Operational Research"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      9
+     ]
+    ]
+   },
+   "DOI": "10.1016/j.ejor.2023.09.010",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2023,
+      9,
+      15
+     ]
+    ],
+    "date-time": "2023-09-15T08:45:39Z",
+    "timestamp": 1694767539000
+   },
+   "page": "317-329",
+   "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 38,
+   "title": [
+    "Explainability in process outcome prediction: Guidelines to obtain interpretable and faithful models"
+   ],
+   "prefix": "10.1016",
+   "volume": "317",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-6140-8788",
+     "authenticated-orcid": false,
+     "given": "Alexander",
+     "family": "Stevens",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0389-0275",
+     "authenticated-orcid": false,
+     "given": "Johannes",
+     "family": "De Smedt",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "78",
+   "container-title": [
+    "European Journal of Operational Research"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S0377221723007117?httpAccept=text/xml",
+     "content-type": "text/xml",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S0377221723007117?httpAccept=text/plain",
+     "content-type": "text/plain",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2024,
+      5,
+      20
+     ]
+    ],
+    "date-time": "2024-05-20T06:41:47Z",
+    "timestamp": 1716187307000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0377221723007117"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      9
+     ]
+    ]
+   },
+   "references-count": 42,
+   "journal-issue": {
+    "issue": "2",
+    "published-print": {
+     "date-parts": [
+      [
+       2024,
+       9
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "S0377221723007117"
+   ],
+   "URL": "https://doi.org/10.1016/j.ejor.2023.09.010",
+   "relation": {},
+   "ISSN": [
+    "0377-2217"
+   ],
+   "issn-type": [
+    {
+     "value": "0377-2217",
+     "type": "print"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      9
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "Elsevier",
+     "name": "publisher",
+     "label": "This article is maintained by"
+    },
+    {
+     "value": "Explainability in process outcome prediction: Guidelines to obtain interpretable and faithful models",
+     "name": "articletitle",
+     "label": "Article Title"
+    },
+    {
+     "value": "European Journal of Operational Research",
+     "name": "journaltitle",
+     "label": "Journal Title"
+    },
+    {
+     "value": "https://doi.org/10.1016/j.ejor.2023.09.010",
+     "name": "articlelink",
+     "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+     "value": "article",
+     "name": "content_type",
+     "label": "Content Type"
+    },
+    {
+     "value": "© 2023 The Author(s). Published by Elsevier B.V.",
+     "name": "copyright",
+     "label": "Copyright"
+    }
+   ]
+  }
+ }
+}

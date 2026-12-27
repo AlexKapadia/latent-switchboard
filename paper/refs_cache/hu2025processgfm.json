@@ -1,0 +1,244 @@
+{
+ "https://api.crossref.org/works/10.3390/math13243991": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      18
+     ]
+    ],
+    "date-time": "2026-11-18T02:32:00Z",
+    "timestamp": 1794969120790,
+    "version": "4.9.1"
+   },
+   "reference-count": 43,
+   "publisher": "MDPI AG",
+   "issue": "24",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        15
+       ]
+      ],
+      "date-time": "2025-12-15T00:00:00Z",
+      "timestamp": 1765756800000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "funder": [
+    {
+     "name": "National Social Science Fund of China",
+     "award": [
+      "20BJL122"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "20BJL122"
+       ]
+      }
+     ]
+    }
+   ],
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [
+    "Mathematics"
+   ],
+   "DOI": "10.3390/math13243991",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      15
+     ]
+    ],
+    "date-time": "2025-12-15T15:15:08Z",
+    "timestamp": 1765811708000
+   },
+   "page": "3991",
+   "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 5,
+   "title": [
+    "ProcessGFM: A Domain-Specific Graph Pretraining Prototype for Predictive Process Monitoring"
+   ],
+   "prefix": "10.3390",
+   "volume": "13",
+   "author": [
+    {
+     "given": "Yikai",
+     "family": "Hu",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jian",
+     "family": "Lu",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xuhai",
+     "family": "Zhao",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yimeng",
+     "family": "Li",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0009-2962-6334",
+     "authenticated-orcid": false,
+     "given": "Zhen",
+     "family": "Tian",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0464-5693",
+     "authenticated-orcid": false,
+     "given": "Zhiping",
+     "family": "Li",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "1968",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      15
+     ]
+    ]
+   },
+   "container-title": [
+    "Mathematics"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://www.mdpi.com/2227-7390/13/24/3991/pdf",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      17
+     ]
+    ],
+    "date-time": "2025-12-17T05:19:17Z",
+    "timestamp": 1765948757000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://www.mdpi.com/2227-7390/13/24/3991"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      15
+     ]
+    ]
+   },
+   "references-count": 43,
+   "journal-issue": {
+    "issue": "24",
+    "published-online": {
+     "date-parts": [
+      [
+       2025,
+       12
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "math13243991"
+   ],
+   "URL": "https://doi.org/10.3390/math13243991",
+   "relation": {},
+   "ISSN": [
+    "2227-7390"
+   ],
+   "issn-type": [
+    {
+     "value": "2227-7390",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      15
+     ]
+    ]
+   }
+  }
+ }
+}

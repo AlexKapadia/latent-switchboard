@@ -1,0 +1,603 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2602.18673": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2602.18673v4</id>\n    <title>When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks</title>\n    <updated>2026-07-25T03:27:54Z</updated>\n    <link href=\"https://arxiv.org/abs/2602.18673v4\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2602.18673v4\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Organizations devote substantial resources to coordination, yet which tasks actually require it for correctness remains unclear. The problem is acute in multi-agent AI systems, where coordination cost is directly measurable and can exceed the cost of the work itself. Distributed systems theory provides a precise criterion: coordination is required when a task specification is non-monotonic, meaning that as histories grow, new information can invalidate prior conclusions. Here we show that Thompson's classic taxonomy of interdependence maps to that criterion, yielding a decision rule for when coordination is required for correctness. We formalize the correspondence in a bridge theorem, apply the rule to 65 workflows from the American Productivity &amp; Quality Center (APQC) and, with a calibrated large language model (LLM), 13,417 Occupational Information Network (O*NET) tasks, and illustrate it in multi-agent AI simulations. Under our decompositions, 74% of workflows and 42% of O*NET tasks are monotonic, implying that up to 24-57% of coordination spending is unnecessary for correctness.</summary>\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.DC\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-02-21T00:55:09Z</published>\n    <ns1:comment>27 pages, 1 figure, 10 tables</ns1:comment>\n    <ns1:primary_category term=\"cs.MA\" />\n    <author>\n      <name>Harang Ju</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=When+Coordination+Is+Avoidable%3A+A+Monotonicity+Analysis+of+Organizational+Tasks&query.author=Harang+Ju&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 17709,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1073/pnas.2606267123",
+     "type": "journal-article",
+     "title": [
+      "When coordination is avoidable: A monotonicity analysis of organizational tasks"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-1904-1753",
+       "authenticated-orcid": false,
+       "given": "Harang",
+       "family": "Ju",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        27
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the National Academy of Sciences"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        27
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3390/su12229526",
+     "title": [
+      "A Meta-Analysis of Industrial Security Research for Sustainable Organizational Growth"
+     ],
+     "author": [
+      {
+       "given": "Harang",
+       "family": "Yu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6098-1419",
+       "authenticated-orcid": false,
+       "given": "Hangbae",
+       "family": "Chang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Sustainability"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        11,
+        16
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        11,
+        16
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1145/3737446",
+     "type": "journal-article",
+     "title": [
+      "Are Crypto Ecosystems (De)centralizing? A Framework for Longitudinal Analysis"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-1904-1753",
+       "authenticated-orcid": false,
+       "given": "Harang",
+       "family": "Ju",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ehsan",
+       "family": "Valavi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Madhav",
+       "family": "Kumar",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sinan",
+       "family": "Aral",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        11,
+        25
+       ]
+      ]
+     },
+     "container-title": [
+      "Communications of the ACM"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        11,
+        25
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.5279686",
+     "title": [
+      "Are Crypto Ecosystems (De)centralizing? A Framework for Longitudinal Analysis"
+     ],
+     "author": [
+      {
+       "given": "Harang",
+       "family": "Ju",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ehsan",
+       "family": "Valavi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Madhav",
+       "family": "Kumar",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sinan",
+       "family": "Aral",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/s11238-005-0576-1",
+     "title": [
+      "Unanimity and Resource Monotonicity"
+     ],
+     "author": [
+      {
+       "given": "Biung-Ghi",
+       "family": "Ju",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Theory and Decision"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2005,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2005,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        6
+       ]
+      ]
+     },
+     "DOI": "10.1057/s41284-020-00279-7",
+     "type": "journal-article",
+     "title": [
+      "Design of the required tasks of industrial security experts based on job openings"
+     ],
+     "author": [
+      {
+       "given": "Sangho",
+       "family": "Park",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Harang",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6098-1419",
+       "authenticated-orcid": false,
+       "given": "Hangbae",
+       "family": "Chang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        1,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "Security Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        1,
+        11
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.1073/pnas.2606267123": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      3
+     ]
+    ],
+    "date-time": "2026-12-03T16:41:45Z",
+    "timestamp": 1796316105090,
+    "version": "4.11.3"
+   },
+   "reference-count": 22,
+   "publisher": "National Academy of Sciences",
+   "issue": "31",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        27
+       ]
+      ],
+      "date-time": "2026-07-27T00:00:00Z",
+      "timestamp": 1785110400000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "www.pnas.org"
+    ],
+    "crossmark-restriction": true
+   },
+   "short-container-title": [
+    "Proc. Natl. Acad. Sci. U.S.A."
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      4
+     ]
+    ]
+   },
+   "DOI": "10.1073/pnas.2606267123",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      27
+     ]
+    ],
+    "date-time": "2026-07-27T19:47:08Z",
+    "timestamp": 1785181628000
+   },
+   "update-policy": "https://doi.org/10.1073/pnas.cm10313",
+   "source": "Crossref",
+   "is-referenced-by-count": 1,
+   "title": [
+    "When coordination is avoidable: A monotonicity analysis of organizational tasks"
+   ],
+   "prefix": "10.1073",
+   "volume": "123",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-1904-1753",
+     "authenticated-orcid": false,
+     "given": "Harang",
+     "family": "Ju",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "341",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      27
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the National Academy of Sciences"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://pnas.org/doi/pdf/10.1073/pnas.2606267123",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      27
+     ]
+    ],
+    "date-time": "2026-07-27T19:48:11Z",
+    "timestamp": 1785181691000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://pnas.org/doi/10.1073/pnas.2606267123"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      27
+     ]
+    ]
+   },
+   "references-count": 22,
+   "journal-issue": {
+    "issue": "31",
+    "published-print": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       4
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "10.1073/pnas.2606267123"
+   ],
+   "URL": "https://doi.org/10.1073/pnas.2606267123",
+   "relation": {},
+   "ISSN": [
+    "0027-8424",
+    "1091-6490"
+   ],
+   "issn-type": [
+    {
+     "value": "0027-8424",
+     "type": "print"
+    },
+    {
+     "value": "1091-6490",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      27
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "2026-02-20",
+     "order": 0,
+     "name": "received",
+     "label": "Received",
+     "group": {
+      "name": "publication_history",
+      "label": "Publication History"
+     }
+    },
+    {
+     "value": "2026-07-02",
+     "order": 2,
+     "name": "accepted",
+     "label": "Accepted",
+     "group": {
+      "name": "publication_history",
+      "label": "Publication History"
+     }
+    },
+    {
+     "value": "2026-07-27",
+     "order": 3,
+     "name": "published",
+     "label": "Published",
+     "group": {
+      "name": "publication_history",
+      "label": "Publication History"
+     }
+    }
+   ],
+   "article-number": "e2606267123"
+  }
+ }
+}

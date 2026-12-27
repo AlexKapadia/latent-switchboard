@@ -1,0 +1,344 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2411.00640": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2411.00640v1</id>\n    <title>Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations</title>\n    <updated>2024-11-01T14:57:16Z</updated>\n    <link href=\"https://arxiv.org/abs/2411.00640v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2411.00640v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Evaluations are critical for understanding the capabilities of large language models (LLMs). Fundamentally, evaluations are experiments; but the literature on evaluations has largely ignored the literature from other sciences on experiment analysis and planning. This article shows researchers with some training in statistics how to think about and analyze data from language model evaluations. Conceptualizing evaluation questions as having been drawn from an unseen super-population, we present formulas for analyzing evaluation data, measuring differences between two models, and planning an evaluation experiment. We make a number of specific recommendations for running language model evaluations and reporting experiment results in a way that minimizes statistical noise and maximizes informativeness.</summary>\n    <category term=\"stat.AP\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2024-11-01T14:57:16Z</published>\n    <ns1:comment>14 pages</ns1:comment>\n    <ns1:primary_category term=\"stat.AP\" />\n    <author>\n      <name>Evan Miller</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Adding+Error+Bars+to+Evals%3A+A+Statistical+Approach+to+Language+Model+Evaluations&query.author=Evan+Miller&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 16097,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2000,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1080/00103620009370458",
+     "type": "journal-article",
+     "title": [
+      "Testing statistical hypotheses using standard error bars and confidence intervals"
+     ],
+     "author": [
+      {
+       "given": "Mark E.",
+       "family": "Payton",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Anthony E.",
+       "family": "Miller",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "William R.",
+       "family": "Raun",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2008,
+        11,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "Communications in Soil Science and Plant Analysis"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2000,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1037/e571552014-001",
+     "title": [
+      "Are core self-evaluations a statistical fallacy? An empirical content validation approach"
+     ],
+     "subtitle": [
+      "(571552014-001)"
+     ],
+     "author": [
+      {
+       "given": "Richard J.",
+       "family": "Chambers",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Evan R.",
+       "family": "Theys",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "dataset",
+     "container-title": [
+      "PsycEXTRA Dataset"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3115/981863.981871",
+     "title": [
+      "A fully statistical approach to natural language interfaces"
+     ],
+     "author": [
+      {
+       "given": "Scott",
+       "family": "Miller",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "David",
+       "family": "Stallard",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Robert",
+       "family": "Bobrow",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Richard",
+       "family": "Schwartz",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 34th annual meeting on Association for Computational Linguistics  -"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1996
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        1996
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1037/11135-004",
+     "title": [
+      "The Statistical Approach."
+     ],
+     "author": [
+      {
+       "given": "George A.",
+       "family": "Miller",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Language and communication."
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2008,
+        8
+       ]
+      ]
+     },
+     "DOI": "10.1007/s11229-007-9303-5",
+     "type": "journal-article",
+     "title": [
+      "The error statistical philosopher as normative naturalist"
+     ],
+     "author": [
+      {
+       "given": "Deborah",
+       "family": "Mayo",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jean",
+       "family": "Miller",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2008,
+        3,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "Synthese"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008,
+        3,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2140/apde.2023.16.997",
+     "title": [
+      "Finite-time blowup for a Navier–Stokes model\nequation for the self-amplification of strain"
+     ],
+     "author": [
+      {
+       "given": "Evan",
+       "family": "Miller",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Analysis &amp; PDE"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        6,
+        15
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        6,
+        15
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

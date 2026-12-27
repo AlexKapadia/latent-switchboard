@@ -1,0 +1,6 @@
+key,field,expected_difference,reason,source_checked,date
+qian2026foresight,arxiv:authors,Cheng Qian; Emre Can Acikgoz; Bingxuan Li; Xiusi Chen; Yuji Zhang; Bingxiang He; Qinyu Luo; Dilek Hakkani-Tür; Gokhan Tur; Yunzhu Li; Heng Ji,The published ACL 2026 version lists Gokhan Tur before Dilek Hakkani-Tür; arXiv has them the other way round. The entry follows the published version.,https://aclanthology.org/2026.acl-long.623.bib and doi:10.18653/v1/2026.acl-long.623,2026-12-27
+enterprisejepa2026,record,not machine-checkable: OpenReview,"OpenReview requires a browser check, so no script can confirm this entry; needs a human check.",literature/matrix.csv record,2026-12-27
+relay2026,record,not machine-checkable: OpenReview,"OpenReview requires a browser check, so no script can confirm this entry; needs a human check.",literature/matrix.csv record,2026-12-27
+sejepaevents2026,record,not machine-checkable: OpenReview,"OpenReview requires a browser check, so no script can confirm this entry; needs a human check.",literature/matrix.csv record,2026-12-27
+lecun2022path,record,not machine-checkable: OpenReview,"Author, title and year come from Semantic Scholar, but OpenReview requires a browser check, so no script can confirm the linked page; needs a human check.",Semantic Scholar paper 775f42ed458b8c5b0f2094ea4ff5b64c557b1a34,2026-12-27

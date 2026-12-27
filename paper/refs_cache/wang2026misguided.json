@@ -1,0 +1,364 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2610.02762": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2610.02762v1</id>\n    <title>Dynamic LLM Routers are Often Misguided</title>\n    <updated>2026-10-02T03:42:28Z</updated>\n    <link href=\"https://arxiv.org/abs/2610.02762v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2610.02762v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Dynamic LLM routers promise to cut inference costs by sending each query to the cheapest model that can answer it correctly. We analyze six commercial routers across 14 settings on a diverse benchmark spanning eight task categories, finding that none of them outperforms a router that randomly selects between two well-chosen models at matched cost. Some underperform by more than 10 percentage points. We trace this gap to four patterns prevalent across routers: difficulty blindness, length reversal, semantic matching, and roster suboptimality. We show that the first three are what the standard objective rewards: cost-accuracy Pareto efficiency on realized costs favors escalating moderately hard queries over the hardest ones, shorter queries over longer ones, and routing by a query's source over its difficulty. We also argue that the two assumptions that would justify large rosters, model granularity and model specialization, do not hold empirically. We propose an alternative evaluation methodology that does not reward these patterns, and as a proof of concept, we design a simple two-model router that avoids all four. Nevertheless, its gain over random routing is limited, because a well-chosen roster leaves little to route.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-02T03:42:28Z</published>\n    <ns1:comment>8 pages, 15 figures, under review at NAACL</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Sam Wang</name>\n    </author>\n    <author>\n      <name>Julia White</name>\n    </author>\n    <author>\n      <name>Sahibzada Allahyar</name>\n    </author>\n    <author>\n      <name>Dhruv Atreja</name>\n    </author>\n    <author>\n      <name>Urchade Zaratiana</name>\n    </author>\n    <author>\n      <name>Kelton Zhang</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Dynamic+LLM+Routers+are+Often+Misguided&query.author=Sam+Wang&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 88361,
+   "items": [
+    {
+     "DOI": "10.4324/9780429400278-9",
+     "title": [
+      "Misguided Loyalties"
+     ],
+     "author": [
+      {
+       "given": "Sam S.",
+       "family": "Souryal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "John T.",
+       "family": "Whitehead",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Ethics in Criminal Justice"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        9,
+        17
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        9,
+        17
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1108/978-1-83753-922-220241027",
+     "title": [
+      "The Patchwork Representation We Too Often Miss"
+     ],
+     "author": [
+      {
+       "given": "Sam",
+       "family": "Drummond",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Dwarfism Arts and Advocacy"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        29
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        29
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/cisis.2008.46",
+     "title": [
+      "Escaping from Blocking: A Dynamic Virtual Channel for Pipelined Routers"
+     ],
+     "author": [
+      {
+       "given": "Lai",
+       "family": "Mingche",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Gao",
+       "family": "Lei",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Shi",
+       "family": "Wei",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Wang",
+       "family": "Zhiying",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2008 International Conference on Complex, Intelligent and Software Intensive Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2008
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.7748/ns.24.43.32.s45",
+     "title": [
+      "Caseload midwifery often results in stressed midwives"
+     ],
+     "author": [
+      {
+       "given": "Sam",
+       "family": "Chenery-Morris",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Nursing Standard"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2010,
+        6,
+        30
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2010,
+        6,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        10,
+        17
+       ]
+      ]
+     },
+     "DOI": "10.1145/3313231.3352360",
+     "type": "proceedings-article",
+     "title": [
+      "Ghost routers"
+     ],
+     "author": [
+      {
+       "given": "Hyojun",
+       "family": "Son",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hanjoon",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hao",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Nam Sung",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "John",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        10,
+        17
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 13th IEEE/ACM International Symposium on Networks-on-Chip"
+     ],
+     "subtitle": [
+      "energy-efficient asymmetric multicore processors with symmetric NoCs"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        10,
+        17
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.21590/ijhit.08.01.09",
+     "title": [
+      "LLM-Based Human-machine Teaming for Air Traffic Controllers"
+     ],
+     "author": [
+      {
+       "given": "Sam",
+       "family": "Suseelan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal of Humanities and Information Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        25
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        25
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

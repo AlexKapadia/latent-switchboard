@@ -1,0 +1,324 @@
+{
+ "https://api.crossref.org/works/10.4121/uuid%3A5f3067df-f10b-45da-b98b-86ae4c7a310b": {
+  "status": "404",
+  "accessed": "2026-12-27",
+  "body": null
+ },
+ "https://api.datacite.org/dois/10.4121/uuid%3A5f3067df-f10b-45da-b98b-86ae4c7a310b": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "doi": "10.4121/uuid:5f3067df-f10b-45da-b98b-86ae4c7a310b",
+   "prefix": "10.4121",
+   "suffix": "uuid:5f3067df-f10b-45da-b98b-86ae4c7a310b",
+   "identifiers": [],
+   "alternateIdentifiers": [],
+   "creators": [
+    {
+     "name": "van Dongen, Boudewijn",
+     "nameType": "Personal",
+     "givenName": "Boudewijn",
+     "familyName": "van Dongen",
+     "nameIdentifiers": [
+      {
+       "nameIdentifier": "0000-0002-3978-6464",
+       "nameIdentifierScheme": "https://orcid.org/"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "BPI Challenge 2017"
+    }
+   ],
+   "publisher": "Eindhoven University of Technology",
+   "container": {},
+   "publicationYear": 2017,
+   "subjects": [
+    {
+     "subject": "Information Systems",
+     "subjectScheme": "Australian and New Zealand Standard Research Classification (ANZSRC), 2008",
+     "classificationCode": "0806"
+    },
+    {
+     "subject": "FOS: Computer and information sciences",
+     "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+     "subjectScheme": "Fields of Science and Technology (FOS)"
+    },
+    {
+     "subject": "Business and Management",
+     "subjectScheme": "Australian and New Zealand Standard Research Classification (ANZSRC), 2008",
+     "classificationCode": "1503"
+    },
+    {
+     "subject": "FOS: Economics and business",
+     "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+     "subjectScheme": "Fields of Science and Technology (FOS)"
+    },
+    {
+     "subject": "000 Computer science, knowledge &amp; systems"
+    },
+    {
+     "subject": "Business Process Intelligence (BPI)"
+    },
+    {
+     "subject": "IEEE Task Force on Process Mining"
+    },
+    {
+     "subject": "real life event logs"
+    },
+    {
+     "subject": "Time: 2016-01-01/2017-02-01"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Eindhoven University Of Technology",
+     "nameType": "Organizational",
+     "affiliation": [],
+     "contributorType": "Other",
+     "nameIdentifiers": []
+    }
+   ],
+   "dates": [
+    {
+     "date": "2017-02-06",
+     "dateType": "Issued"
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [
+    {
+     "relationType": "References",
+     "relatedIdentifier": "https://doi.org/10.4121/uuid:3926db30-f712-4394-aebc-75976070e91f",
+     "relatedIdentifierType": "URL"
+    }
+   ],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [
+    "media types: application/x-gzip, text/xml"
+   ],
+   "version": "1",
+   "rightsList": [
+    {
+     "rights": "4TU General Terms of Use",
+     "rightsUri": "https://doi.org/10.4121/resource:terms_of_use"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "This event log pertains to a loan application process of a Dutch financial institute. The data contains all applications filed trough an online system in 2016 and their subsequent events until February 1st 2017, 15:11. The company providing the data and the process under consideration is the same as doi:10.4121/uuid:3926db30-f712-4394-aebc-75976070e91f. However, the system supporting the process has changed in the meantime. In particular, the system now allows for multiple offers per application. These offers can be tracked through their IDs in the log.",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjQvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40MTIxL1VVSUQ6NUYzMDY3REYtRjEwQi00NURBLUI5OEItODZBRTRDN0EzMTBCPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5Cb3VkZXdpam4gdmFuIERvbmdlbjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+Qm91ZGV3aWpuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPnZhbiBEb25nZW48L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDItMzk3OC02NDY0PC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+QlBJIENoYWxsZW5nZSAyMDE3PC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPkVpbmRob3ZlbiBVbml2ZXJzaXR5IG9mIFRlY2hub2xvZ3k8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMTc8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGFzZXQ8L3Jlc291cmNlVHlwZT4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJBdXN0cmFsaWFuIGFuZCBOZXcgWmVhbGFuZCBTdGFuZGFyZCBSZXNlYXJjaCBDbGFzc2lmaWNhdGlvbiAoQU5aU1JDKSwgMjAwOCIgY2xhc3NpZmljYXRpb25Db2RlPSIwODA2Ij5JbmZvcm1hdGlvbiBTeXN0ZW1zPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iQXVzdHJhbGlhbiBhbmQgTmV3IFplYWxhbmQgU3RhbmRhcmQgUmVzZWFyY2ggQ2xhc3NpZmljYXRpb24gKEFOWlNSQyksIDIwMDgiIGNsYXNzaWZpY2F0aW9uQ29kZT0iMTUwMyI+QnVzaW5lc3MgYW5kIE1hbmFnZW1lbnQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdD4wMDAgQ29tcHV0ZXIgc2NpZW5jZSwga25vd2xlZGdlICZhbXA7IHN5c3RlbXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5CdXNpbmVzcyBQcm9jZXNzIEludGVsbGlnZW5jZSAoQlBJKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PklFRUUgVGFzayBGb3JjZSBvbiBQcm9jZXNzIE1pbmluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnJlYWwgbGlmZSBldmVudCBsb2dzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+VGltZTogMjAxNi0wMS0wMS8yMDE3LTAyLTAxPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9Ik90aGVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iT3JnYW5pemF0aW9uYWwiPkVpbmRob3ZlbiBVbml2ZXJzaXR5IG9mIFRlY2hub2xvZ3k8L2NvbnRyaWJ1dG9yTmFtZT4KICAgIDwvY29udHJpYnV0b3I+CiAgPC9jb250cmlidXRvcnM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAxNy0wMi0wNjwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJVUkwiIHJlbGF0aW9uVHlwZT0iUmVmZXJlbmNlcyI+aHR0cHM6Ly9kb2kub3JnLzEwLjQxMjEvdXVpZDozOTI2ZGIzMC1mNzEyLTQzOTQtYWViYy03NTk3NjA3MGU5MWY8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxmb3JtYXRzPgogICAgPGZvcm1hdD5tZWRpYSB0eXBlczogYXBwbGljYXRpb24veC1nemlwLCB0ZXh0L3htbDwvZm9ybWF0PgogIDwvZm9ybWF0cz4KICA8dmVyc2lvbj4xPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vZG9pLm9yZy8xMC40MTIxL3Jlc291cmNlOnRlcm1zX29mX3VzZSI+NFRVIEdlbmVyYWwgVGVybXMgb2YgVXNlPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+VGhpcyBldmVudCBsb2cgcGVydGFpbnMgdG8gYSBsb2FuIGFwcGxpY2F0aW9uIHByb2Nlc3Mgb2YgYSBEdXRjaCBmaW5hbmNpYWwgaW5zdGl0dXRlLiBUaGUgZGF0YSBjb250YWlucyBhbGwgYXBwbGljYXRpb25zIGZpbGVkIHRyb3VnaCBhbiBvbmxpbmUgc3lzdGVtIGluIDIwMTYgYW5kIHRoZWlyIHN1YnNlcXVlbnQgZXZlbnRzIHVudGlsIEZlYnJ1YXJ5IDFzdCAyMDE3LCAxNToxMS4gCgpUaGUgY29tcGFueSBwcm92aWRpbmcgdGhlIGRhdGEgYW5kIHRoZSBwcm9jZXNzIHVuZGVyIGNvbnNpZGVyYXRpb24gaXMgdGhlIHNhbWUgYXMgIGRvaToxMC40MTIxL3V1aWQ6MzkyNmRiMzAtZjcxMi00Mzk0LWFlYmMtNzU5NzYwNzBlOTFmLiBIb3dldmVyLCB0aGUgc3lzdGVtIHN1cHBvcnRpbmcgdGhlIHByb2Nlc3MgaGFzIGNoYW5nZWQgaW4gdGhlIG1lYW50aW1lLiBJbiBwYXJ0aWN1bGFyLCB0aGUgc3lzdGVtIG5vdyBhbGxvd3MgZm9yIG11bHRpcGxlIG9mZmVycyBwZXIgYXBwbGljYXRpb24uIFRoZXNlIG9mZmVycyBjYW4gYmUgdHJhY2tlZCB0aHJvdWdoIHRoZWlyIElEcyBpbiB0aGUgbG9nLjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+",
+   "url": "https://data.4tu.nl/articles/_/12696884/1",
+   "contentUrl": null,
+   "metadataVersion": 10,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "mds",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 84,
+   "viewsOverTime": [
+    {
+     "yearMonth": "2025-03",
+     "total": 4
+    },
+    {
+     "yearMonth": "2025-03",
+     "total": 4
+    },
+    {
+     "yearMonth": "2025-04",
+     "total": 7
+    },
+    {
+     "yearMonth": "2025-06",
+     "total": 3
+    },
+    {
+     "yearMonth": "2025-07",
+     "total": 4
+    },
+    {
+     "yearMonth": "2025-08",
+     "total": 6
+    },
+    {
+     "yearMonth": "2025-09",
+     "total": 4
+    },
+    {
+     "yearMonth": "2025-10",
+     "total": 3
+    },
+    {
+     "yearMonth": "2025-11",
+     "total": 5
+    },
+    {
+     "yearMonth": "2025-12",
+     "total": 8
+    },
+    {
+     "yearMonth": "2026-01",
+     "total": 4
+    },
+    {
+     "yearMonth": "2026-02",
+     "total": 5
+    },
+    {
+     "yearMonth": "2026-03",
+     "total": 3
+    },
+    {
+     "yearMonth": "2026-05",
+     "total": 4
+    },
+    {
+     "yearMonth": "2026-06",
+     "total": 3
+    },
+    {
+     "yearMonth": "2026-07",
+     "total": 3
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 11
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 3
+    }
+   ],
+   "downloadCount": 20,
+   "downloadsOverTime": [
+    {
+     "yearMonth": "2025-03",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-03",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-04",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-06",
+     "total": 1
+    },
+    {
+     "yearMonth": "2025-07",
+     "total": 2
+    },
+    {
+     "yearMonth": "2025-08",
+     "total": 2
+    },
+    {
+     "yearMonth": "2025-09",
+     "total": 3
+    },
+    {
+     "yearMonth": "2025-10",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-11",
+     "total": 2
+    },
+    {
+     "yearMonth": "2025-12",
+     "total": 0
+    },
+    {
+     "yearMonth": "2026-01",
+     "total": 0
+    },
+    {
+     "yearMonth": "2026-02",
+     "total": 0
+    },
+    {
+     "yearMonth": "2026-03",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-05",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-06",
+     "total": 2
+    },
+    {
+     "yearMonth": "2026-07",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 4
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 1
+    }
+   ],
+   "referenceCount": 1,
+   "citationCount": 29,
+   "citationsOverTime": [
+    {
+     "year": "2020",
+     "total": 2
+    },
+    {
+     "year": "2021",
+     "total": 1
+    },
+    {
+     "year": "2022",
+     "total": 1
+    },
+    {
+     "year": "2024",
+     "total": 3
+    },
+    {
+     "year": "2025",
+     "total": 6
+    },
+    {
+     "year": "2026",
+     "total": 16
+    }
+   ],
+   "partCount": 1,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2017-02-06T13:42:02.000Z",
+   "registered": "2017-02-06T13:42:03.000Z",
+   "published": "2017",
+   "updated": "2025-05-01T02:34:59.000Z"
+  }
+ }
+}

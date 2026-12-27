@@ -1,0 +1,405 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2610.38445": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2610.38445v1</id>\n    <title>DES-JEPA: Learning a Shared Vocabulary for High-Dimensional Discrete Event Sequences</title>\n    <updated>2026-10-28T08:24:09Z</updated>\n    <link href=\"https://arxiv.org/abs/2610.38445v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2610.38445v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Temporal foundation models such as Chronos and TimesFM generalize across domains through a shared numerical observation space. In contrast, discrete event sequences (DESs), including operational event logs or patient clinical-event trajectories, have domain-specific event vocabularies whose labels lack a consistent correspondence across domains. Beyond this lack of consistency, the number of distinct events in real-world settings is high enough to challenge both classical temporal point process modeling and current in-context foundation inference models such as FIM-PP. Critically, current foundation models for DESs are limited to a small, fixed number of event types, restricting their applicability to realistic, high-dimensional event streams. To address this, we propose two complementary modules: (i) DES-JEPA, a joint-embedding predictive architecture that learns a shared discrete vocabulary from synthetic stochastic processes with unaligned event vocabularies; and (ii) DES-PFN, a discrete event sequence prior-fitted network that reuses the learned vocabulary for in-context next-event prediction. Without task-specific fine-tuning, this framework achieves competitive zero-shot performance on eight unseen real-world datasets and scales up to 700 distinct event types.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-28T08:24:09Z</published>\n    <ns1:comment>5 pages</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <ns1:journal_ref>NeurIPS 2026 Workshop: Foundation Models for Temporal Systems: From Forecasting to World Modeling</ns1:journal_ref>\n    <author>\n      <name>Hugo Math</name>\n    </author>\n    <author>\n      <name>Maximilian Forstenhäusler</name>\n    </author>\n    <author>\n      <name>Christos Anagnostopoulos</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=DES-JEPA%3A+Learning+a+Shared+Vocabulary+for+High-Dimensional+Discrete+Event+Sequences&query.author=Hugo+Math&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 7563,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        2,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1088/1742-5468/adb1d6",
+     "type": "journal-article",
+     "title": [
+      "High-dimensional learning of narrow neural networks"
+     ],
+     "author": [
+      {
+       "given": "Hugo",
+       "family": "Cui",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        2,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Statistical Mechanics: Theory and Experiment"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        2,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1609/aaai.v39i18.34138",
+     "title": [
+      "Harnessing Event Sensory Data for Error Pattern Prediction in Vehicles: A Language Model Approach"
+     ],
+     "author": [
+      {
+       "given": "Hugo",
+       "family": "Math",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Rainer",
+       "family": "Lienhart",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Robin",
+       "family": "Schön",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Proceedings of the AAAI Conference on Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        11
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/cdc.2017.8264524",
+     "title": [
+      "Diagnosability degree of stochastic discrete event systems"
+     ],
+     "author": [
+      {
+       "given": "Hugo",
+       "family": "Bazille",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Eric",
+       "family": "Fabre",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Blaise",
+       "family": "Genest",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2017 IEEE 56th Annual Conference on Decision and Control (CDC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2017,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4018/979-8-3373-9785-6.ch004",
+     "title": [
+      "Quantum-Inspired or Neuromorphic Discrete-Event Computing Paradigms for Future Ubiquitous Systems"
+     ],
+     "subtitle": [
+      ""
+     ],
+     "author": [
+      {
+       "given": "Shrishail",
+       "family": "Math",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "H. D.",
+       "family": "Madhuri",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vijaykumar",
+       "family": "Yadhav",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mallanagouda",
+       "family": "Patil",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3650-4548",
+       "authenticated-orcid": true,
+       "given": "P.",
+       "family": "Selvakumar",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Advances in Computational Intelligence and Robotics",
+      "Ubiquitous Computing for Discrete Event Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        5
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/wodes.2008.4605916",
+     "title": [
+      "Yet another approach to compositional synthesis of discrete event systems"
+     ],
+     "author": [
+      {
+       "given": "Robi",
+       "family": "Malik",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hugo",
+       "family": "Flordal",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2008 9th International Workshop on Discrete Event Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2008
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3934/amc.2013.7.187",
+     "title": [
+      "Discrete logarithm like problems and linear recurring sequences"
+     ],
+     "author": [
+      {
+       "given": "Santos",
+       "family": "González",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Llorenç",
+       "family": "Huguet",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Consuelo",
+       "family": "Martínez",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hugo",
+       "family": "Villafañe",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Advances in Mathematics of Communications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

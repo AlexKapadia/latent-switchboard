@@ -1,0 +1,301 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2611.28350": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2611.28350v1</id>\n    <title>Two Actions from One State: Fork Futures Teach JEPA World Models to Compare</title>\n    <updated>2026-11-20T22:01:18Z</updated>\n    <link href=\"https://arxiv.org/abs/2611.28350v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2611.28350v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>JEPA world models are trained to predict logged transitions but used to compare counterfactual actions from one state. The logged behavior data show one action per state, and under a local linear approximation we prove the action response is unidentified along any direction the policy never varies within a state. We therefore supplement behavior data with measured outcomes of alternative actions from the same state. Our fork futures execute two actions from one restored state, and their outcome difference cancels the state term, identifying the action response on the sampled span. The resulting model, Fork-JEPA, matches predicted to measured differences, anchors the logged successor with behavior prediction, and adds a lookback head that keeps the predecessor recoverable, all at training time, leaving planning unchanged. On three visual control tasks, behavior-only training leaves the predicted action effect no better than a constant guess. Fork-JEPA makes it readable and raises planning success by up to 14\\% over LeWM, its base model. Where the action response changes across hidden zones, it nearly doubles cross-zone success, and 1,024 fork pairs beat 1.2M extra behavior steps. Our project is available at https://fork-jepa.github.io/.</summary>\n    <category term=\"cs.CV\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-11-20T22:01:18Z</published>\n    <ns1:primary_category term=\"cs.CV\" />\n    <author>\n      <name>Yihao Wu</name>\n    </author>\n    <author>\n      <name>Runjia Zeng</name>\n    </author>\n    <author>\n      <name>Tongyan Wang</name>\n    </author>\n    <author>\n      <name>Renzhong Huang</name>\n    </author>\n    <author>\n      <name>Chongzhou Fang</name>\n    </author>\n    <author>\n      <name>Qifan Wang</name>\n    </author>\n    <author>\n      <name>Fan Heng</name>\n    </author>\n    <author>\n      <name>Dongfang Liu</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Two+Actions+from+One+State%3A+Fork+Futures+Teach+JEPA+World+Models+to+Compare&query.author=Yihao+Wu&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 230742,
+   "items": [
+    {
+     "DOI": "10.1016/j.bcra.2025.100377",
+     "title": [
+      "A3Verkle Trie: A world state tree organization model oriented to active accounts"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0003-5680-9650",
+       "authenticated-orcid": false,
+       "given": "Yihao",
+       "family": "Wu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8118-9508",
+       "authenticated-orcid": false,
+       "given": "Lanju",
+       "family": "Kong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Blockchain: Research and Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        10
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-10511499/v1",
+     "title": [
+      "Ground-JEPA: Learning Physically Grounded Latent World Models for Zero-Shot Dynamics Generalization of Legged Robots"
+     ],
+     "author": [
+      {
+       "given": "Yu-Xiang",
+       "family": "Wu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuyan",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        29
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        7
+       ]
+      ]
+     },
+     "DOI": "10.1145/3799682.3839934",
+     "type": "proceedings-article",
+     "title": [
+      "Predict to Generate: Enhancing Diffusion World Models with JEPA-based Latent Dynamics for Traffic Management"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0000-4344-2034",
+       "authenticated-orcid": false,
+       "given": "Jiahang",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0599-0296",
+       "authenticated-orcid": false,
+       "given": "Jia",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        6
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 35th ACM International Conference on Information and Knowledge Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.regsciurbeco.2026.104264",
+     "title": [
+      "Sponge city and impermeable housing value: Evidence from London"
+     ],
+     "author": [
+      {
+       "given": "Yihao",
+       "family": "Wu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Regional Science and Urban Economics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.54097/5ahsec92",
+     "title": [
+      "Time Series Analysis of Grains Commodity Futures Price Trends"
+     ],
+     "author": [
+      {
+       "given": "Yihao",
+       "family": "Shao",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Highlights in Science, Engineering and Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        4,
+        10
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        4,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.67037/epinova.rc.2026.001",
+     "title": [
+      "The Architectural AI Information Cocoon: JEPA, the Limits of Predictive Abstraction, and the Future of Large Language Models"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0008-0660-8232",
+       "authenticated-orcid": false,
+       "given": "Shaoyuan",
+       "family": "Wu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "report",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        15
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        15
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

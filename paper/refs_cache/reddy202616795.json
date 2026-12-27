@@ -1,0 +1,305 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.16795": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.16795v1</id>\n    <title>QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities</title>\n    <updated>2026-12-10T13:57:15Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.16795v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.16795v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Near a trailing price high, a stock may be absorbing supply ahead of a sustained breakout or forming a thin-liquidity bull trap, and scalar indicators often score the two alike. Joint-embedding predictive architectures (JEPAs) promise to separate such regimes, but whether their context-target alignment adds predictive value in equity markets has not been isolated under controlled conditions. We study QuadGlyph-JEPA, a patch-mixer encoder pretrained to predict the embedding of one quadrant of a deterministic four-quadrant market image from the other three. Six arms share architecture, epoch budget, 25 numerical features, and seeds, and differ only in the pretraining signal: the example's own target, a shuffled target, the minibatch-mean target, variance-covariance regularization alone, supervised training alone, or a numerical-feature model. Each arm drives a self-financing portfolio on 100 listed U.S. equities from September 2024 to December 2026, with an external panel of 30 non-U.S. ADRs. The numerical model earns the highest primary-panel return among the arms (+22.6%, Sharpe 0.88), though equal-weight buy-and-hold earns more (+30.4%). The aligned JEPA earns +3.0%, trails the shuffled control (95% block-bootstrap interval for the difference [-15.9%, -0.3%]), and ranks at the 15th percentile of random entry. Its learned predictor does not beat a constant training-mean target on held-out data. A pre-registered test excludes an alignment gain of 0.020 ROC-AUC on all three panels, while a planted-signal simulation with the same loss weights recovers a +0.036 ROC-AUC alignment benefit that shrinks as numerical features become redundant. On daily listed-equity data, example-level target pairing adds no detectable value.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CE\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-12-10T13:57:15Z</published>\n    <ns1:comment>16 pages, 5 figures, 6 tables. Code and results: https://github.com/mohankreddy/quadglyph-jepa</ns1:comment>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Mohan Reddy</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=QuadGlyph-JEPA%3A+Visual+Market+Encodings%2C+Matched+Pretraining+Controls%2C+and+an+Empirical+Test+of+Target+Alignment+on+Listed+Equities&query.author=Mohan+Reddy&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 4884,
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.7807982",
+     "title": [
+      "QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities"
+     ],
+     "author": [
+      {
+       "given": "Mohan",
+       "family": "Reddy",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.33545/26648792.2026.v8.i10a.1014",
+     "type": "journal-article",
+     "title": [
+      "Impact of COVID-19 on NCDEX agricultural commodities spot and futures market prices- an empirical study"
+     ],
+     "author": [
+      {
+       "given": "Karnamkota",
+       "family": "Siva",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "P Mohan",
+       "family": "Reddy",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Research in Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1108/00251749010005286",
+     "title": [
+      "Market Opportunity Analysis for Emerging Technologies"
+     ],
+     "author": [
+      {
+       "given": "N.",
+       "family": "Mohan Reddy",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Management Decision"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1990,
+        8,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        1990,
+        8,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.51983/ajms-2019.8.1.1444",
+     "title": [
+      "An Empirical Analysis of Food Security and Public Distribution System"
+     ],
+     "author": [
+      {
+       "given": "K.",
+       "family": "Mohan Reddy",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Asian Journal of Managerial Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        2,
+        5
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        2,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1108/02652320310498447",
+     "title": [
+      "Empirical modelling of bank market exclusion"
+     ],
+     "author": [
+      {
+       "given": "Pramendra",
+       "family": "Sharma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mahendra",
+       "family": "Reddy",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal of Bank Marketing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2003,
+        12,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        12,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        30
+       ]
+      ]
+     },
+     "DOI": "10.26706/ijaefea.4.8.20211203",
+     "type": "journal-article",
+     "title": [
+      "Human Resource Management, AI in HR, Strategic Alignment, Predictive Analytics, Talent Management, Workforce Planning"
+     ],
+     "author": [
+      {
+       "given": "Mohan Reddy",
+       "family": "Sareddy",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "R",
+       "family": "Pushpakumar",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        30
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Analytical Experimental and Finite Element Analysis (IJAEFEA)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        30
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

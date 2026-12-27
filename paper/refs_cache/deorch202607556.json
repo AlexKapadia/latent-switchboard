@@ -1,0 +1,476 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2610.07556": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2610.07556v2</id>\n    <title>Decoupled Multi-Agent Orchestration</title>\n    <updated>2026-10-07T13:42:36Z</updated>\n    <link href=\"https://arxiv.org/abs/2610.07556v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2610.07556v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Learned orchestration can automatically construct effective language-model multi-agent systems, but existing approaches couple planning to fixed worker pools and train decomposition and collaboration from the same terminal outcome, limiting transfer and obscuring credit assignment. We introduce DeOrch, which separates worker-agnostic planning from concrete worker selection. Its two-stage planner first decomposes the task without worker information, then chooses collaboration operations using compact, worker-identity-free matchability feedback from the pool, enabling conditional credit assignment to decomposition and collaboration decisions. A lightweight matcher estimates worker suitability from behavior on a fixed probe set and adapts online with a contextual bandit, allowing new workers to be incorporated without retraining the planner or matcher. Across diverse in- and out-of-distribution tasks, DeOrch outperforms prior automatic MAS orchestration methods with fewer worker calls than competing learned orchestrators, remains effective when transferred to an entirely unseen worker pool without retraining, and shows consistent gains from both components.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-06T00:41:46Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Xinle Wu</name>\n    </author>\n    <author>\n      <name>Yao Lu</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Decoupled+Multi-Agent+Orchestration&query.author=Xinle+Wu&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 57963,
+   "items": [
+    {
+     "DOI": "10.18653/2026.emnlp-main.2061",
+     "title": [
+      "MACRO: A Benchmark for Clarification-Aware Multi-Agent Orchestration"
+     ],
+     "author": [
+      {
+       "given": "Tao",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jianyi",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yaqiang",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jie",
+       "family": "Ma",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shangda",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Oguz H",
+       "family": "Elibol",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Pradyumna S.",
+       "family": "Singh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.36227/techrxiv.173030647.74677873/v1",
+     "title": [
+      "Multi-agent Distributed Decentralized Dynamic Resource Orchestration in 5G Edge-Cloud Networks"
+     ],
+     "author": [
+      {
+       "given": "Xingqi",
+       "family": "Wu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0618-9345",
+       "authenticated-orcid": false,
+       "given": "Junaid",
+       "family": "Farooq",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Juntao",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/globecom59602.2025.11432149",
+     "title": [
+      "Edge-Aware Multi-Agent Orchestration for Integrated Energy Services via Multi-Objective PPO"
+     ],
+     "author": [
+      {
+       "given": "Peng",
+       "family": "He",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Chunsen",
+       "family": "Hong",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yaping",
+       "family": "Cui",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Ruyan",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Dapeng",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Xinqi",
+       "family": "Lin",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "GLOBECOM 2025 - 2025 IEEE Global Communications Conference"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/jiot.2026.3745210",
+     "title": [
+      "Lyapunov-Guided Decoupled Online Resource Orchestration for MEC–MCS Collaborative Networks"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0000-7923-2987",
+       "authenticated-orcid": false,
+       "given": "Xiangguo",
+       "family": "Wu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2728-3357",
+       "authenticated-orcid": false,
+       "given": "Jianwei",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Internet of Things Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/ic2ect66838.2025.11291040",
+     "title": [
+      "Large Model-Driven Multi-Agent Task Orchestration and Collaboration System for Complex Tasks"
+     ],
+     "author": [
+      {
+       "given": "Zhonghua",
+       "family": "Si",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Qianjun",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Xiaolong",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 5th International Conference on Electrical Engineering and Computer Technology (IC2ECT)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        9,
+        19
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        9,
+        19
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.7716/aem.v15i3.4269",
+     "title": [
+      "A Multi-Agent Workflow Orchestration System for Complex Long-Cycle Tasks"
+     ],
+     "author": [
+      {
+       "given": "Y. T.",
+       "family": "Qin",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Z. C.",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "L. H.",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "J. C.",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "T. Y.",
+       "family": "Lyu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Advanced Electromagnetics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        21
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        21
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "https://api.crossref.org/works/10.5281/zenodo.20237490": {
+  "status": "404",
+  "accessed": "2026-12-27",
+  "body": null
+ },
+ "https://api.datacite.org/dois/10.5281/zenodo.20237490": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "doi": "10.5281/zenodo.20237490",
+   "prefix": "10.5281",
+   "suffix": "zenodo.20237490",
+   "identifiers": [
+    {
+     "identifier": "oai:zenodo.org:20237490",
+     "identifierType": "oai"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "oai",
+     "alternateIdentifier": "oai:zenodo.org:20237490"
+    }
+   ],
+   "creators": [
+    {
+     "name": "Rodrigo-Ginés, Francisco-Javier",
+     "nameType": "Personal",
+     "givenName": "Francisco-Javier",
+     "familyName": "Rodrigo-Ginés",
+     "affiliation": [
+      "Universidad Nacional de Educación a Distancia (UNED), NLP & IR Group"
+     ],
+     "nameIdentifiers": [
+      {
+       "nameIdentifier": "0000-0001-6235-6860",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    }
+   ],
+   "titles": [
+    {
+     "title": "Agentic-JEPA: A Self-Supervised World Model for Planning in Text-Based Agent Environments"
+    }
+   ],
+   "publisher": "Zenodo",
+   "container": {},
+   "publicationYear": 2026,
+   "subjects": [
+    {
+     "subject": "JEPA"
+    },
+    {
+     "subject": "Joint Embedding Predictive Architecture"
+    },
+    {
+     "subject": "world models"
+    },
+    {
+     "subject": "self-supervised learning"
+    },
+    {
+     "subject": "agent planning"
+    },
+    {
+     "subject": "text-based environments"
+    },
+    {
+     "subject": "language model agents"
+    },
+    {
+     "subject": "out-of-distribution generalization"
+    },
+    {
+     "subject": "reward-free learning"
+    }
+   ],
+   "contributors": [],
+   "dates": [
+    {
+     "date": "2026-05-16",
+     "dateType": "Issued"
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "GEN",
+    "bibtex": "misc",
+    "citeproc": "article",
+    "schemaOrg": "CreativeWork",
+    "resourceType": "",
+    "resourceTypeGeneral": "Preprint"
+   },
+   "relatedIdentifiers": [
+    {
+     "relationType": "IsSupplementedBy",
+     "relatedIdentifier": "https://github.com/franfj/agentic-jepa",
+     "resourceTypeGeneral": "Software",
+     "relatedIdentifierType": "URL"
+    },
+    {
+     "relationType": "IsVersionOf",
+     "relatedIdentifier": "10.5281/zenodo.20237489",
+     "relatedIdentifierType": "DOI"
+    }
+   ],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [],
+   "version": null,
+   "rightsList": [
+    {
+     "rights": "Creative Commons Attribution 4.0 International",
+     "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+     "schemeUri": "https://spdx.org/licenses/",
+     "rightsIdentifier": "cc-by-4.0",
+     "rightsIdentifierScheme": "SPDX"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "Large language model (LLM) agents select actions through next-token prediction or chain-of-thought reasoning, without an explicit model of how those actions transform the world. We ask whether the Joint Embedding Predictive Architecture (JEPA), originally proposed for self-supervised visual representation learning, can serve as the foundation for a reward-free world model in the text-based agent setting. We present Agentic-JEPA, a system that trains a lightweight transformer predictor to map (state, action) pairs to next-state embeddings, using decoder-only LLM backbones as state and action encoders and an EMA target encoder to prevent representation collapse. At inference time, the agent plans without any reward signal by scoring candidate actions via cosine similarity between predicted outcomes and a goal embedding, with optional k-step lookahead.\n\nOn a controlled benchmark of 17 text-based environments spanning three transition dynamics (linear, branching, stochastic) and a strict 10 train / 7 held-out test split, our experiments reveal a sharp generalization boundary. Agentic-JEPA achieves 100% success and near-oracle planning efficiency on all in-distribution environments, demonstrating for the first time that JEPA can learn text-environment dynamics from self-supervised trajectories alone, yet fails completely (0% success) on every out-of-distribution environment, regardless of dynamics type. We formalize two necessary conditions for cross-environment transfer (encoder coverage and structural alignment) and show, including through a t-SNE visualization of the learned latent space, that neither holds: the encoder partitions representations by environment identity rather than by functional role. Two secondary findings round out the picture: k-step lookahead degrades performance (100% to 40% at k=3) due to compounding prediction error, and scaling the backbone from GPT-2 to a 4-bit quantized Qwen 2.5-1.5B does not recover OOD success.\n\nThese findings characterize both the promise and the current boundaries of self-supervised world models for text-based agents, and turn the 0% OOD result from a flat negative into a diagnostic with concrete, testable targets for future work. Code, environments, and training trajectories are publicly available at https://github.com/franfj/agentic-jepa.",
+     "descriptionType": "Abstract"
+    },
+    {
+     "description": "Preprint v2. Source code, environments, and training trajectories: https://github.com/franfj/agentic-jepa",
+     "descriptionType": "Other"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTI4MS9aRU5PRE8uMjAyMzc0OTA8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlJvZHJpZ28tR2luw6lzLCBGcmFuY2lzY28tSmF2aWVyPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5GcmFuY2lzY28tSmF2aWVyPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJvZHJpZ28tR2luw6lzPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwMC0wMDAxLTYyMzUtNjg2MDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5Vbml2ZXJzaWRhZCBOYWNpb25hbCBkZSBFZHVjYWNpw7NuIGEgRGlzdGFuY2lhIChVTkVEKSwgTkxQICZhbXA7IElSIEdyb3VwPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+QWdlbnRpYy1KRVBBOiBBIFNlbGYtU3VwZXJ2aXNlZCBXb3JsZCBNb2RlbCBmb3IgUGxhbm5pbmcgaW4gVGV4dC1CYXNlZCBBZ2VudCBFbnZpcm9ubWVudHM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+WmVub2RvPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI2PC9wdWJsaWNhdGlvblllYXI+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJQcmVwcmludCIvPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0PkpFUEE8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5Kb2ludCBFbWJlZGRpbmcgUHJlZGljdGl2ZSBBcmNoaXRlY3R1cmU8L3N1YmplY3Q+CiAgICA8c3ViamVjdD53b3JsZCBtb2RlbHM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5zZWxmLXN1cGVydmlzZWQgbGVhcm5pbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5hZ2VudCBwbGFubmluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnRleHQtYmFzZWQgZW52aXJvbm1lbnRzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+bGFuZ3VhZ2UgbW9kZWwgYWdlbnRzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+b3V0LW9mLWRpc3RyaWJ1dGlvbiBnZW5lcmFsaXphdGlvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnJld2FyZC1mcmVlIGxlYXJuaW5nPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAyNi0wNS0xNjwvZGF0ZT4KICA8L2RhdGVzPgogIDxsYW5ndWFnZT5lbjwvbGFuZ3VhZ2U+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9Im9haSI+b2FpOnplbm9kby5vcmc6MjAyMzc0OTA8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iVVJMIiByZWxhdGlvblR5cGU9IklzU3VwcGxlbWVudGVkQnkiIHJlc291cmNlVHlwZUdlbmVyYWw9IlNvZnR3YXJlIj5odHRwczovL2dpdGh1Yi5jb20vZnJhbmZqL2FnZW50aWMtamVwYTwvcmVsYXRlZElkZW50aWZpZXI+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjUyODEvemVub2RvLjIwMjM3NDg5PC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8c2l6ZXMvPgogIDxmb3JtYXRzLz4KICA8dmVyc2lvbi8+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC9sZWdhbGNvZGUiIHJpZ2h0c0lkZW50aWZpZXI9ImNjLWJ5LTQuMCIgcmlnaHRzSWRlbnRpZmllclNjaGVtZT0iU1BEWCIgc2NoZW1lVVJJPSJodHRwczovL3NwZHgub3JnL2xpY2Vuc2VzLyI+Q3JlYXRpdmUgQ29tbW9ucyBBdHRyaWJ1dGlvbiA0LjAgSW50ZXJuYXRpb25hbDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPkxhcmdlIGxhbmd1YWdlIG1vZGVsIChMTE0pIGFnZW50cyBzZWxlY3QgYWN0aW9ucyB0aHJvdWdoIG5leHQtdG9rZW4gcHJlZGljdGlvbiBvciBjaGFpbi1vZi10aG91Z2h0IHJlYXNvbmluZywgd2l0aG91dCBhbiBleHBsaWNpdCBtb2RlbCBvZiBob3cgdGhvc2UgYWN0aW9ucyB0cmFuc2Zvcm0gdGhlIHdvcmxkLiBXZSBhc2sgd2hldGhlciB0aGUgSm9pbnQgRW1iZWRkaW5nIFByZWRpY3RpdmUgQXJjaGl0ZWN0dXJlIChKRVBBKSwgb3JpZ2luYWxseSBwcm9wb3NlZCBmb3Igc2VsZi1zdXBlcnZpc2VkIHZpc3VhbCByZXByZXNlbnRhdGlvbiBsZWFybmluZywgY2FuIHNlcnZlIGFzIHRoZSBmb3VuZGF0aW9uIGZvciBhIHJld2FyZC1mcmVlIHdvcmxkIG1vZGVsIGluIHRoZSB0ZXh0LWJhc2VkIGFnZW50IHNldHRpbmcuIFdlIHByZXNlbnQgQWdlbnRpYy1KRVBBLCBhIHN5c3RlbSB0aGF0IHRyYWlucyBhIGxpZ2h0d2VpZ2h0IHRyYW5zZm9ybWVyIHByZWRpY3RvciB0byBtYXAgKHN0YXRlLCBhY3Rpb24pIHBhaXJzIHRvIG5leHQtc3RhdGUgZW1iZWRkaW5ncywgdXNpbmcgZGVjb2Rlci1vbmx5IExMTSBiYWNrYm9uZXMgYXMgc3RhdGUgYW5kIGFjdGlvbiBlbmNvZGVycyBhbmQgYW4gRU1BIHRhcmdldCBlbmNvZGVyIHRvIHByZXZlbnQgcmVwcmVzZW50YXRpb24gY29sbGFwc2UuIEF0IGluZmVyZW5jZSB0aW1lLCB0aGUgYWdlbnQgcGxhbnMgd2l0aG91dCBhbnkgcmV3YXJkIHNpZ25hbCBieSBzY29yaW5nIGNhbmRpZGF0ZSBhY3Rpb25zIHZpYSBjb3NpbmUgc2ltaWxhcml0eSBiZXR3ZWVuIHByZWRpY3RlZCBvdXRjb21lcyBhbmQgYSBnb2FsIGVtYmVkZGluZywgd2l0aCBvcHRpb25hbCBrLXN0ZXAgbG9va2FoZWFkLgoKT24gYSBjb250cm9sbGVkIGJlbmNobWFyayBvZiAxNyB0ZXh0LWJhc2VkIGVudmlyb25tZW50cyBzcGFubmluZyB0aHJlZSB0cmFuc2l0aW9uIGR5bmFtaWNzIChsaW5lYXIsIGJyYW5jaGluZywgc3RvY2hhc3RpYykgYW5kIGEgc3RyaWN0IDEwIHRyYWluIC8gNyBoZWxkLW91dCB0ZXN0IHNwbGl0LCBvdXIgZXhwZXJpbWVudHMgcmV2ZWFsIGEgc2hhcnAgZ2VuZXJhbGl6YXRpb24gYm91bmRhcnkuIEFnZW50aWMtSkVQQSBhY2hpZXZlcyAxMDAlIHN1Y2Nlc3MgYW5kIG5lYXItb3JhY2xlIHBsYW5uaW5nIGVmZmljaWVuY3kgb24gYWxsIGluLWRpc3RyaWJ1dGlvbiBlbnZpcm9ubWVudHMsIGRlbW9uc3RyYXRpbmcgZm9yIHRoZSBmaXJzdCB0aW1lIHRoYXQgSkVQQSBjYW4gbGVhcm4gdGV4dC1lbnZpcm9ubWVudCBkeW5hbWljcyBmcm9tIHNlbGYtc3VwZXJ2aXNlZCB0cmFqZWN0b3JpZXMgYWxvbmUsIHlldCBmYWlscyBjb21wbGV0ZWx5ICgwJSBzdWNjZXNzKSBvbiBldmVyeSBvdXQtb2YtZGlzdHJpYnV0aW9uIGVudmlyb25tZW50LCByZWdhcmRsZXNzIG9mIGR5bmFtaWNzIHR5cGUuIFdlIGZvcm1hbGl6ZSB0d28gbmVjZXNzYXJ5IGNvbmRpdGlvbnMgZm9yIGNyb3NzLWVudmlyb25tZW50IHRyYW5zZmVyIChlbmNvZGVyIGNvdmVyYWdlIGFuZCBzdHJ1Y3R1cmFsIGFsaWdubWVudCkgYW5kIHNob3csIGluY2x1ZGluZyB0aHJvdWdoIGEgdC1TTkUgdmlzdWFsaXphdGlvbiBvZiB0aGUgbGVhcm5lZCBsYXRlbnQgc3BhY2UsIHRoYXQgbmVpdGhlciBob2xkczogdGhlIGVuY29kZXIgcGFydGl0aW9ucyByZXByZXNlbnRhdGlvbnMgYnkgZW52aXJvbm1lbnQgaWRlbnRpdHkgcmF0aGVyIHRoYW4gYnkgZnVuY3Rpb25hbCByb2xlLiBUd28gc2Vjb25kYXJ5IGZpbmRpbmdzIHJvdW5kIG91dCB0aGUgcGljdHVyZTogay1zdGVwIGxvb2thaGVhZCBkZWdyYWRlcyBwZXJmb3JtYW5jZSAoMTAwJSB0byA0MCUgYXQgaz0zKSBkdWUgdG8gY29tcG91bmRpbmcgcHJlZGljdGlvbiBlcnJvciwgYW5kIHNjYWxpbmcgdGhlIGJhY2tib25lIGZyb20gR1BULTIgdG8gYSA0LWJpdCBxdWFudGl6ZWQgUXdlbiAyLjUtMS41QiBkb2VzIG5vdCByZWNvdmVyIE9PRCBzdWNjZXNzLgoKVGhlc2UgZmluZGluZ3MgY2hhcmFjdGVyaXplIGJvdGggdGhlIHByb21pc2UgYW5kIHRoZSBjdXJyZW50IGJvdW5kYXJpZXMgb2Ygc2VsZi1zdXBlcnZpc2VkIHdvcmxkIG1vZGVscyBmb3IgdGV4dC1iYXNlZCBhZ2VudHMsIGFuZCB0dXJuIHRoZSAwJSBPT0QgcmVzdWx0IGZyb20gYSBmbGF0IG5lZ2F0aXZlIGludG8gYSBkaWFnbm9zdGljIHdpdGggY29uY3JldGUsIHRlc3RhYmxlIHRhcmdldHMgZm9yIGZ1dHVyZSB3b3JrLiBDb2RlLCBlbnZpcm9ubWVudHMsIGFuZCB0cmFpbmluZyB0cmFqZWN0b3JpZXMgYXJlIHB1YmxpY2x5IGF2YWlsYWJsZSBhdCBodHRwczovL2dpdGh1Yi5jb20vZnJhbmZqL2FnZW50aWMtamVwYS48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPlByZXByaW50IHYyLiBTb3VyY2UgY29kZSwgZW52aXJvbm1lbnRzLCBhbmQgdHJhaW5pbmcgdHJhamVjdG9yaWVzOiBodHRwczovL2dpdGh1Yi5jb20vZnJhbmZqL2FnZW50aWMtamVwYTwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+Cg==",
+   "url": "https://zenodo.org/doi/10.5281/zenodo.20237490",
+   "contentUrl": null,
+   "metadataVersion": 1,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 1,
+   "created": "2026-05-16T14:46:51.000Z",
+   "registered": "2026-05-16T14:46:51.000Z",
+   "published": "2026",
+   "updated": "2026-09-04T16:51:21.000Z"
+  }
+ }
+}

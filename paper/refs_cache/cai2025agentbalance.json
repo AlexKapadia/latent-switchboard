@@ -1,0 +1,479 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2512.11426": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2512.11426v1</id>\n    <title>AgentBalance: Backbone-then-Topology Design for Cost-Effective Multi-Agent Systems under Budget Constraints</title>\n    <updated>2025-12-12T10:08:03Z</updated>\n    <link href=\"https://arxiv.org/abs/2512.11426v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2512.11426v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Large Language Model (LLM)-based multi-agent systems (MAS) are becoming indispensable building blocks for web-scale applications such as web search, social network analytics, and online customer support, where cost-effectiveness is increasingly the primary constraint for large-scale deployment. While recent work improves MAS cost-effectiveness by shaping inter-agent communication topologies and selecting agent backbones, it rarely models and optimizes under explicit token-cost and latency budgets that reflect deployment constraints. This often leads to topology-first designs and suboptimal cost-effectiveness when budgets are binding. We present AgentBalance, a framework for constructing cost-effective MAS under explicit token-cost and latency budgets via a backbone-then-topology design. AgentBalance first performs backbone-oriented agent generation, constructing agents with heterogeneous backbones through LLM pool construction, pool selection, and role-backbone matching. It then performs adaptive MAS topology generation, guiding inter-agent communication via agent representation learning, gating, and latency-aware topology synthesis. Experiments on benchmarks with 14 candidate LLM backbones show that AgentBalance achieves up to 10% and 22% performance gains under matched token-cost and latency budgets, respectively, and yields strong AUC on performance-versus-budget curves across benchmarks. AgentBalance also functions as a plug-in for existing MAS, improving performance under the same token-cost and latency constraints, and it generalizes well to unseen LLMs for practical, budget-aware deployment. Code: https://github.com/usail-hkust/AgentBalance</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-12-12T10:08:03Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Shuowei Cai</name>\n    </author>\n    <author>\n      <name>Yansong Ning</name>\n    </author>\n    <author>\n      <name>Hao Liu</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=AgentBalance%3A+Backbone-then-Topology+Design+for+Cost-Effective+Multi-Agent+Systems+under+Budget+Constraints&query.author=Shuowei+Cai&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 38988,
+   "items": [
+    {
+     "DOI": "10.1016/j.jfranklin.2021.07.008",
+     "title": [
+      "Network topology identification under the multi-agent agreement protocol"
+     ],
+     "author": [
+      {
+       "given": "Xiufeng",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Gang",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Tao",
+       "family": "Cai",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jian",
+       "family": "Sun",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of the Franklin Institute"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     },
+     "DOI": "10.33969/ais.2019.11002",
+     "type": "journal-article",
+     "title": [
+      "Full-order observer-based output regulation for linear heterogeneous multi-agent systems under switching topology"
+     ],
+     "author": [
+      {
+       "given": "Yuliang",
+       "family": "Cai",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Qiang",
+       "family": "He",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jie",
+       "family": "Duan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhiyun",
+       "family": "Gao",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Artificial Intelligence and Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1177/01423312221127146",
+     "type": "journal-article",
+     "title": [
+      "Fast finite-time consensus protocol of multi-agent systems with nonholonomic constraints"
+     ],
+     "author": [
+      {
+       "given": "Fei",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8803-8043",
+       "authenticated-orcid": false,
+       "given": "Mingjie",
+       "family": "Cai",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7385-2162",
+       "authenticated-orcid": false,
+       "given": "Baofang",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        10,
+        18
+       ]
+      ]
+     },
+     "container-title": [
+      "Transactions of the Institute of Measurement and Control"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        10,
+        18
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.neucom.2018.09.068",
+     "title": [
+      "Distributed leader-following consensus of heterogeneous second-order time-varying nonlinear multi-agent systems under directed switching topology"
+     ],
+     "author": [
+      {
+       "given": "Yuliang",
+       "family": "Cai",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8022-907X",
+       "authenticated-orcid": false,
+       "given": "Huaguang",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4527-6847",
+       "authenticated-orcid": false,
+       "given": "Kun",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9256-2005",
+       "authenticated-orcid": false,
+       "given": "Yuling",
+       "family": "Liang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Neurocomputing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        6,
+        30
+       ]
+      ]
+     },
+     "DOI": "10.1145/3447268",
+     "type": "journal-article",
+     "title": [
+      "A Q-values Sharing Framework for Multi-agent Reinforcement Learning under Budget Constraint"
+     ],
+     "author": [
+      {
+       "given": "Changxi",
+       "family": "Zhu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ho-Fung",
+       "family": "Leung",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shuyue",
+       "family": "Hu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yi",
+       "family": "Cai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        4,
+        19
+       ]
+      ]
+     },
+     "container-title": [
+      "ACM Transactions on Autonomous and Adaptive Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        6,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.amc.2020.125162",
+     "title": [
+      "Distributed bipartite finite-time event-triggered output consensus for heterogeneous linear multi-agent systems under directed signed communication topology"
+     ],
+     "author": [
+      {
+       "given": "Yuliang",
+       "family": "Cai",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Huaguang",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yang",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qiang",
+       "family": "He",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Applied Mathematics and Computation"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        8
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

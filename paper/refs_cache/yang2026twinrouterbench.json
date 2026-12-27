@@ -1,0 +1,599 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2605.18859": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2605.18859v6</id>\n    <title>TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing</title>\n    <updated>2026-12-18T16:30:25Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.18859v6\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2605.18859v6\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>An agent's choice of model for one call can change the evidence available at the next. This makes it expensive to collect training labels for a router and difficult to assess a policy from recorded calls alone. We present TwinRouterBench. To generate training data, we start from a successful run, try cheaper models one call at a time, and keep a change if the task still succeeds within the previous step count. For M models and N calls, this greedy procedure requires at most MN verification trials. Exhaustive search would test M^N joint assignments. We release 970 labeled calls from 520 tasks across five workloads. To evaluate a trained router, we provide an integration skill that routes calls inside a benchmark chosen for the intended deployment. We measure the benchmark's official score and the API cost of all attempts. On 100 held-out SWE-bench Verified issues from two repositories, a logistic router trained on our labels resolved 75 issues for $25.66. The same agent using Claude Opus 4.6 throughout resolved 74 for $54.73.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-05-14T08:58:59Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Pei Yang</name>\n    </author>\n    <author>\n      <name>Wanyi Chen</name>\n    </author>\n    <author>\n      <name>Tongyun Yang</name>\n    </author>\n    <author>\n      <name>Pengbin Feng</name>\n    </author>\n    <author>\n      <name>Jiarong Xing</name>\n    </author>\n    <author>\n      <name>Wentao Guo</name>\n    </author>\n    <author>\n      <name>Yuhang Yao</name>\n    </author>\n    <author>\n      <name>Yuhang Han</name>\n    </author>\n    <author>\n      <name>Hanchen Li</name>\n    </author>\n    <author>\n      <name>Xu Wang</name>\n    </author>\n    <author>\n      <name>Yuan Gao</name>\n    </author>\n    <author>\n      <name>Zeyu Wang</name>\n    </author>\n    <author>\n      <name>Jie Xiao</name>\n    </author>\n    <author>\n      <name>Anjie Yang</name>\n    </author>\n    <author>\n      <name>Liang Tian</name>\n    </author>\n    <author>\n      <name>Lynn Ai</name>\n    </author>\n    <author>\n      <name>Eric Yang</name>\n    </author>\n    <author>\n      <name>Tianyu Shi</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=TwinRouterBench%3A+Fast+Static+and+Live+Dynamic+Evaluation+for+Realistic+Agentic+LLM+Routing&query.author=Pei+Yang&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 117440,
+   "items": [
+    {
+     "DOI": "10.1016/j.ipm.2026.105065",
+     "title": [
+      "Stage-aware LLM-SLM collaboration for agentic tasks via joint routing and verification"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0004-3875-7321",
+       "authenticated-orcid": false,
+       "given": "Qingwen",
+       "family": "Yang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0000-0165-4709",
+       "authenticated-orcid": false,
+       "given": "Jiawei",
+       "family": "Tang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xuejing",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tiezheng",
+       "family": "Guo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6123-9328",
+       "authenticated-orcid": false,
+       "given": "Yanyi",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5954-9597",
+       "authenticated-orcid": false,
+       "given": "Feiyu",
+       "family": "Qu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6659-1785",
+       "authenticated-orcid": false,
+       "given": "Yingyou",
+       "family": "Wen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Information Processing &amp; Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2027,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2027,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.52202/087202-0824",
+     "title": [
+      "How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings"
+     ],
+     "author": [
+      {
+       "given": "Yujian",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiabao",
+       "family": "Ji",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Li",
+       "family": "An",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tommi",
+       "family": "Jaakkola",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yang",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shiyu",
+       "family": "Chang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Third Annual Conference on Language Modeling (COLM 2026)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.physa.2013.03.059",
+     "title": [
+      "Robustness analysis of static routing on networks"
+     ],
+     "author": [
+      {
+       "given": "Cun-Lai",
+       "family": "Pu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jian",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Wen-Jiang",
+       "family": "Pei",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yu-Ting",
+       "family": "Tao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shao-Hua",
+       "family": "Lan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Physica A: Statistical Mechanics and its Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2013,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2013,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1038/srep20674",
+     "title": [
+      "Dynamic Myofibrillar Remodeling in Live Cardiomyocytes under Static Stretch"
+     ],
+     "author": [
+      {
+       "given": "Huaxiao",
+       "family": "Yang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lucas P.",
+       "family": "Schmidt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhonghai",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaoqi",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yonghong",
+       "family": "Shao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Thomas K.",
+       "family": "Borg",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Roger",
+       "family": "Markwald",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Raymond",
+       "family": "Runyan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bruce Z.",
+       "family": "Gao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Scientific Reports"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        2,
+        10
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2016,
+        2,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.6891200",
+     "title": [
+      "A Dynamic Patching LLM Framework for Adaptive Yield Prediction"
+     ],
+     "author": [
+      {
+       "given": "Yang",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jinglei",
+       "family": "Pei",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3904-5129",
+       "authenticated-orcid": true,
+       "given": "Kang",
+       "family": "Qin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ting",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jingbin",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qinghua",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1103/physreve.74.016101",
+     "title": [
+      "Integrating local static and dynamic information for routing traffic"
+     ],
+     "author": [
+      {
+       "given": "Wen-Xu",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chuan-Yang",
+       "family": "Yin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gang",
+       "family": "Yan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bing-Hong",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Physical Review E"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2006,
+        7,
+        5
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2006,
+        7,
+        5
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

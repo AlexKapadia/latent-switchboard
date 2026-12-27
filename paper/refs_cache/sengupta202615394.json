@@ -1,0 +1,447 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2605.15394": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2605.15394v1</id>\n    <title>Representation Without Reward: A JEPA Audit for LLM Fine-Tuning</title>\n    <updated>2026-05-14T20:27:32Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.15394v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2605.15394v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Joint-embedding predictive architectures (JEPAs) propose that a model should learn more useful abstractions when trained to predict latent representations rather than observed outputs. For autoregressive language-model fine-tuning the principle entails a stricter requirement: the induced hidden-state geometry must reach the language-model head \\emph{and} improve the decoded task metric. We test that requirement under a fixed Llama-3.2-1B-Instruct LoRA harness on natural-language-to-regex generation, comparing twenty-two training-time auxiliaries across trajectory-shape regularisation, distributional constraints, predictor/target asymmetry, Fisher-metric Jacobi residuals, and a decoder-visible JEPA objective constructed to lie in cross-entropy's positive cone. The empirical answer is a structured null: several auxiliaries clear single-cell paired $α= 0.10$ without correction (T3-Local at $Δ= +2.53$~pp, $p = 0.003$ being the strongest), but none survives Bonferroni or Holm--Bonferroni at the relevant family-wise threshold, even though many change curvature, anisotropy, variance, and gradient direction. Decoder-visible JEPA yields the first positive auxiliary--cross-entropy gradient cosine in the study, yet exact match remains inside seed noise; a full-fine-tuning replication of the same auxiliary at $n = 5$ seeds reproduces the null on both benchmarks (TURK: $Δ= +0.04$~pp, $p_{\\text{paired}} = 0.96$; SYNTH: $Δ= +0.52$~pp, $p_{\\text{paired}} = 0.28$), so the null is robust across LoRA and full fine-tuning for the decoder-visible construction. Hidden-state representation work and decoded-task accuracy are therefore weakly coupled in this regime; we accordingly reframe LLM-domain JEPA evaluation as a coupling problem, in which the operative question is under which metrics useful hidden geometry becomes decoder-visible task signal.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"stat.ML\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-05-14T20:27:32Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Biswa Sengupta</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Representation+Without+Reward%3A+A+JEPA+Audit+for+LLM+Fine-Tuning&query.author=Biswa+Sengupta&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 273,
+   "items": [
+    {
+     "DOI": "10.1109/icssas64001.2024.10760685",
+     "title": [
+      "RetailGPT: A Fine-Tuned LLM Architecture for Customer Experience and Sales Optimization"
+     ],
+     "author": [
+      {
+       "given": "Farooq",
+       "family": "Shareef",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rishi",
+       "family": "Ajith",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Parth",
+       "family": "Kaushal",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Karthik",
+       "family": "Sengupta",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2024 2nd International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        23
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        10,
+        23
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.dnarep.2020.102931",
+     "title": [
+      "Fine-tuning of DNA base excision/strand break repair via acetylation"
+     ],
+     "author": [
+      {
+       "given": "Kishor K.",
+       "family": "Bhakat",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shiladitya",
+       "family": "Sengupta",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sankar",
+       "family": "Mitra",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "DNA Repair"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-18470-2_3",
+     "type": "book-chapter",
+     "title": [
+      "Enhancing JavaScript Code Autocompletion by Fine-Tuning StarCoder"
+     ],
+     "author": [
+      {
+       "given": "Indranil",
+       "family": "Saha",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Susnato",
+       "family": "Dhar",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Subhranil",
+       "family": "Samanta",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Astik",
+       "family": "Mondal",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Snahel",
+       "family": "Patra",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Anasuya",
+       "family": "Sengupta",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Electrical Engineering",
+      "Proceedings of the 5th International Conference on Communication, Devices and Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/b978-0-32-399022-6.00016-3",
+     "title": [
+      "Intrinsic structural tuning"
+     ],
+     "author": [
+      {
+       "given": "Gautam",
+       "family": "SenGupta",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Vibration of Periodic Structures"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1162/tacl.a.59",
+     "type": "journal-article",
+     "title": [
+      "Step-by-Step Unmasking for Parameter-Efficient Fine-Tuning of Large Language Models"
+     ],
+     "author": [
+      {
+       "given": "Aradhye",
+       "family": "Agarwal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Suhas Kamasetty",
+       "family": "Ramesh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ayan",
+       "family": "Sengupta",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tanmoy",
+       "family": "Chakraborty",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        4
+       ]
+      ]
+     },
+     "container-title": [
+      "Transactions of the Association for Computational Linguistics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/2026.nllp-1.12",
+     "title": [
+      "Verdict Without the Rule: Diagnosing and Auditing Regulatory Rule Sensitivity in LLM Compliance Systems"
+     ],
+     "author": [
+      {
+       "given": "Saisab",
+       "family": "Sadhu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Aadit",
+       "family": "Sengupta",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vinay kumar",
+       "family": "Sankarapu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Pratinav",
+       "family": "Seth",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the Natural Legal Language Processing Workshop 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

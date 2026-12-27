@@ -1,0 +1,72 @@
+{
+ "https://huggingface.co/api/datasets/mcemri/MAST-Data": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "_id": "6826d4dd682e62074d0c80de",
+   "id": "mcemri/MAST-Data",
+   "author": "mcemri",
+   "sha": "95118ac951421753cf1deb87ddea3b01e693c41b",
+   "lastModified": "2026-08-13T19:46:12.000Z",
+   "private": false,
+   "gated": false,
+   "disabled": false,
+   "tags": [
+    "license:cc-by-4.0",
+    "size_categories:1K<n<10K",
+    "format:json",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us",
+    "code",
+    "agents",
+    "multi-agent-systems",
+    "mast",
+    "mad",
+    "llm"
+   ],
+   "description": "\n\t\n\t\t\n\t\n\t\n\t\tMAD: Multi-Agent System Traces Dataset\n\t\n\nExecution traces from multi-agent systems (MAS), annotated with the Multi-Agent Systems\nFailure Taxonomy (MAST). Each record gives the MAS, the LLM behind it, the benchmark task,\nthe full trace, and binary annotations for the 14 MAST failure modes.\nCode: https://github.com/multi-agent-systems-failure-taxonomy/MAST\n1642 traces · 7 MAS frameworks · 8 benchmarks · 5 LLMs.\n\n\t\n\t\t\n\t\n\t\n\t\tFiles\n\t\n\n\n\t\n\t\t\nfile\nrows\n\n\n\n\t\t\nMAD_full_dataset.json\n1642… See the full description on the dataset page: https://huggingface.co/datasets/mcemri/MAST-Data.",
+   "downloads": 2343,
+   "likes": 24,
+   "cardData": {
+    "license": "cc-by-4.0",
+    "tags": [
+     "code",
+     "agents",
+     "multi-agent-systems",
+     "mast",
+     "mad",
+     "llm"
+    ],
+    "pretty_name": "MAD: Multi-Agent System Traces Dataset",
+    "configs": [
+     {
+      "config_name": "default",
+      "data_files": [
+       {
+        "split": "train",
+        "path": "MAD_full_dataset.json"
+       }
+      ]
+     },
+     {
+      "config_name": "human_labelled",
+      "data_files": [
+       {
+        "split": "train",
+        "path": "MAD_human_labelled_dataset.json"
+       }
+      ]
+     }
+    ]
+   },
+   "createdAt": "2025-05-16T06:02:05.000Z",
+   "usedStorage": 833249667,
+   "hashAlgorithm": "sha1",
+   "storageVersion": 1
+  }
+ }
+}

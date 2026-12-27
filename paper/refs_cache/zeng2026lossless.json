@@ -1,0 +1,464 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.28783": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.28783v1</id>\n    <title>Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs</title>\n    <updated>2026-12-17T14:29:36Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.28783v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.28783v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agents. The case rests on a \"lossless\" intuition: passing continuous state preserves information that text serialization discards, so it should escape the information bottleneck of language. We ask whether, under matched configurations, latent communication actually buys accuracy. We answer with a reusable diagnostic, Latent Channel Utility (LCU), which reads three probes (causal ablation, decodability, and attention utilization) through a $\\mathcal{V}$-usable-information lens, together with a short principle that makes the intuition precise: Shannon-losslessness does not imply usable information. Across four channel types, two model families, and seven tasks, LCU reveals two regimes. Training-free channels are inert: ablating or shuffling them leaves accuracy unchanged, their contents decode to question-independent placeholders, and the receiver barely attends to them, so latent collaboration reduces to an expensive single agent. The only channel that carries decodable information is a trained one, and even it is fragile: within a single model pair its effect flips sign across tasks, it never beats simply using the stronger model, and its apparent gains vanish once the baseline is allowed a chain of thought. A single predictive law explains both regimes: latent communication helps only when the channel is trained to be decodable in the receiver's space and the donor supplies the information the receiver lacks. Lossless transmission of activations is not transmission of meaning.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-12-17T14:29:36Z</published>\n    <ns1:comment>Accepted at AAAI 2027</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Qinglin Zeng</name>\n    </author>\n    <author>\n      <name>Jusheng Zhang</name>\n    </author>\n    <author>\n      <name>Luozhang Xu</name>\n    </author>\n    <author>\n      <name>Jiangqi Huang</name>\n    </author>\n    <author>\n      <name>Ningyuan Liu</name>\n    </author>\n    <author>\n      <name>Jin Jiang</name>\n    </author>\n    <author>\n      <name>Wenhao Wang</name>\n    </author>\n    <author>\n      <name>Keze Wang</name>\n    </author>\n  </entry>\n</feed>"
+ },
+ "https://api.crossref.org/works?query.title=Lossless+but+Meaningless%3A+A+Diagnostic+for+Latent+Communication+in+Multi-Agent+LLMs&query.author=Qinglin+Zeng&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 15065,
+   "items": [
+    {
+     "DOI": "10.18653/v1/2026.findings-acl.418",
+     "title": [
+      "Mitigating Cultural Bias in LLMs via Multi-Agent Cultural Debate"
+     ],
+     "author": [
+      {
+       "given": "Qian",
+       "family": "Tan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lei",
+       "family": "Jiang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuting",
+       "family": "Zeng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shuoyang",
+       "family": "Ding",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaohua",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: ACL 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1200/jco.2026.44.16_suppl.10501",
+     "title": [
+      "Predicting multi-cancer risk from EHR data using multi-agent LLMs."
+     ],
+     "author": [
+      {
+       "given": "Sihang",
+       "family": "Zeng",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Youngwon",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Wilson",
+       "family": "Lau",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ehsan",
+       "family": "Alipour",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ruth Douglas",
+       "family": "Etzioni",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Meliha",
+       "family": "Yetisgen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Anand",
+       "family": "Oka",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jay",
+       "family": "Nanduri",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of Clinical Oncology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/wgec.2008.78",
+     "title": [
+      "XML-Based Multi-agent Communication System Architecture"
+     ],
+     "author": [
+      {
+       "given": "Longzhen",
+       "family": "Duan",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Guang",
+       "family": "Zeng",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Longjun",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yuhua",
+       "family": "Feng",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2008 Second International Conference on Genetic and Evolutionary Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2008,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2026.acl-long.1272",
+     "title": [
+      "Hetero-Designer: Automated Design of Multi-Agent Systems with Heterogeneous LLMs"
+     ],
+     "author": [
+      {
+       "given": "Zhiheng",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yuanzhe",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bohan",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daojian",
+       "family": "Zeng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kang",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jun",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tmc.2026.3755564/mm1",
+     "title": [
+      "SemFedVAE: A Communication-Efficient Federated Learning Framework for Variational Autoencoder With Semantic Latent Space Alignment_supp1-3755564.pdf"
+     ],
+     "author": [
+      {
+       "given": "Qinglin",
+       "family": "Zhao",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "component",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1080/03081079.2025.2503785",
+     "title": [
+      "Enhancing multi-agent communication through credibility and reward-based optimisation"
+     ],
+     "author": [
+      {
+       "given": "Yi-Yu",
+       "family": "Lin",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Xiao-Jun",
+       "family": "Zeng",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal of General Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        5,
+        14
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        5,
+        14
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

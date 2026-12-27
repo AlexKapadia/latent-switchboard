@@ -1,0 +1,452 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2105.04906": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2105.04906v3</id>\n    <title>VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning</title>\n    <updated>2022-01-28T12:23:37Z</updated>\n    <link href=\"https://arxiv.org/abs/2105.04906v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2105.04906v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Recent self-supervised methods for image representation learning are based on maximizing the agreement between embedding vectors from different views of the same image. A trivial solution is obtained when the encoder outputs constant vectors. This collapse problem is often avoided through implicit biases in the learning architecture, that often lack a clear justification or interpretation. In this paper, we introduce VICReg (Variance-Invariance-Covariance Regularization), a method that explicitly avoids the collapse problem with a simple regularization term on the variance of the embeddings along each dimension individually. VICReg combines the variance term with a decorrelation mechanism based on redundancy reduction and covariance regularization, and achieves results on par with the state of the art on several downstream tasks. In addition, we show that incorporating our new variance term into other methods helps stabilize the training and leads to performance improvements.</summary>\n    <category term=\"cs.CV\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2021-05-11T09:53:21Z</published>\n    <ns1:comment>Accepted at ICLR 2022</ns1:comment>\n    <ns1:primary_category term=\"cs.CV\" />\n    <author>\n      <name>Adrien Bardes</name>\n    </author>\n    <author>\n      <name>Jean Ponce</name>\n    </author>\n    <author>\n      <name>Yann LeCun</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=VICReg%3A+Variance-Invariance-Covariance+Regularization+for+Self-Supervised+Learning&query.author=Adrien+Bardes&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 662,
+   "items": [
+    {
+     "DOI": "10.70675/43cd66b6z6cf0z410cza1cez2336c84ab02d",
+     "title": [
+      "Self-supervised learning with joint-embedding predictive architectures"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-8186-9108",
+       "authenticated-orcid": false,
+       "given": "Adrien",
+       "family": "Bardes",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "dissertation",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.52202/068431-0640",
+     "title": [
+      "VICRegL: Self-Supervised Learning of Local Visual Features"
+     ],
+     "author": [
+      {
+       "given": "Adrien",
+       "family": "Bardes",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jean",
+       "family": "Ponce",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yann",
+       "family": "Lecun",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Advances in Neural Information Processing Systems 35"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "DOI": "10.1017/s2633903x2400014x",
+     "type": "journal-article",
+     "title": [
+      "Exploring self-supervised learning biases for microscopy image representation"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-8080-4521",
+       "authenticated-orcid": false,
+       "given": "Ihab",
+       "family": "Bendidi",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Adrien",
+       "family": "Bardes",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ethan",
+       "family": "Cohen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Alexis",
+       "family": "Lamiable",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Guillaume",
+       "family": "Bollot",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-1877-5595",
+       "authenticated-orcid": false,
+       "given": "Auguste",
+       "family": "Genovesio",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        11,
+        14
+       ]
+      ]
+     },
+     "container-title": [
+      "Biological Imaging"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/s12021-025-09755-0",
+     "title": [
+      "Towards Multi-Brain Decoding in Autism: A Self-Supervised Learning Approach"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-1922-603X",
+       "authenticated-orcid": false,
+       "given": "Ghazaleh",
+       "family": "Ranjbaran",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2824-3373",
+       "authenticated-orcid": false,
+       "given": "Quentin",
+       "family": "Moreau",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9896-3013",
+       "authenticated-orcid": false,
+       "given": "Adrien",
+       "family": "Dubois",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2253-1844",
+       "authenticated-orcid": false,
+       "given": "Guillaume",
+       "family": "Dumas",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Neuroinformatics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        13
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        13
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1101/2025.01.28.635297",
+     "title": [
+      "Towards Multi-Brain Decoding in Autism: A Self-Supervised Learning Approach"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-1922-603X",
+       "authenticated-orcid": false,
+       "given": "Ghazaleh",
+       "family": "Ranjabaran",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2824-3373",
+       "authenticated-orcid": false,
+       "given": "Quentin",
+       "family": "Moreau",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9896-3013",
+       "authenticated-orcid": false,
+       "given": "Adrien",
+       "family": "Dubois",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2253-1844",
+       "authenticated-orcid": false,
+       "given": "Guillaume",
+       "family": "Dumas",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        1,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/iros55552.2023.10341367",
+     "title": [
+      "Robust Self-Supervised Extrinsic Self-Calibration"
+     ],
+     "author": [
+      {
+       "given": "Takayuki",
+       "family": "Kanai",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Igor",
+       "family": "Vasiljevic",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vitor",
+       "family": "Guizilini",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Adrien",
+       "family": "Gaidon",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rares",
+       "family": "Ambrus",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        10,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        10,
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

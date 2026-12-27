@@ -1,0 +1,367 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.15580": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.15580v1</id>\n    <title>Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows</title>\n    <updated>2026-11-25T21:04:56Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.15580v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.15580v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Multi-agent workflows such as debate often beat a single LLM call but spend several times the tokens. At the same budget, does coordinating calls beat sampling repeatedly with a majority vote (self-consistency, SC)? For a small language model (Qwen2.5-3B-Instruct, 4-bit, run locally) on GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval, it did not: at equal or lower total-token cost, no debate, generator-evaluator or planner-executor workflow was detectably more accurate than the best SC or single-call configuration on any task, and on GSM8K and MATH debate used 3.1 times the tokens of the cheapest SC configuration at least as accurate. On the hardest MATH problems (levels 4 and 5), under a protocol fixed before any SC or coordination accuracy was computed, every workflow scored 5 to 8 points below SC of no greater cost. Four more models on GSM8K and MATH (two Qwen3 thinking models, Phi-4-mini, and Qwen2.5-3B unquantized) gave the same verdict under total and output tokens; the thinking models' long private reasoning made debate cheaper than eight SC samples, though four stayed cheaper. A generated token used 29 to 39 times the measured GPU energy of a prompt token (code, GSM8K), so token totals overstate the energy of workflows that resend transcripts. We release a cost-matched dominance test for any cost unit, give the price ratio at which SC stops being cheaper than debate, and show that identical reruns can move beyond their within-run intervals. Code and logs: https://github.com/Abelo9996/sampling-or-coordination.</summary>\n    <category term=\"cs.DC\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-11-25T21:04:56Z</published>\n    <ns1:comment>58 pages, 12 figures, 36 tables. Extended version of a non-archival poster at AAI-BD, Cross-AI Symposium 2026. Code and logs: https://github.com/Abelo9996/sampling-or-coordination</ns1:comment>\n    <ns1:primary_category term=\"cs.DC\" />\n    <author>\n      <name>Abel Yagubyan</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Sampling+or+Coordination%3F+Cost-Accuracy+Frontiers+for+Homogeneous+Small-Model+LLM+Agent+Workflows&query.author=Abel+Yagubyan&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 2050,
+   "items": [
+    {
+     "DOI": "10.18653/2026.groundlm-1.64",
+     "title": [
+      "The Coin Flip Judge? Reliability and Bias in LLM-as-a-Judge Evaluation"
+     ],
+     "author": [
+      {
+       "given": "Abel",
+       "family": "Yagubyan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-97177-8_10",
+     "type": "book-chapter",
+     "title": [
+      "APOLLO: An Open Platform for LLM-Based Multi-agent Interaction Research"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-9293-0185",
+       "authenticated-orcid": false,
+       "given": "Abel",
+       "family": "Johny",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8372-1684",
+       "authenticated-orcid": false,
+       "given": "Eike",
+       "family": "Schneiders",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4280-5993",
+       "authenticated-orcid": false,
+       "given": "Jeremie",
+       "family": "Clos",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        17
+       ]
+      ]
+     },
+     "container-title": [
+      "Communications in Computer and Information Science",
+      "Persuasive Technology. PERSUASIVE 2025 Satellite Events"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        17
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        1966,
+        5,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1021/ac60238a043",
+     "type": "journal-article",
+     "title": [
+      "Gas Sampling Valve for Closed System Sampling."
+     ],
+     "author": [
+      {
+       "given": "Kenneth.",
+       "family": "Abel",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2002,
+        5,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Analytical Chemistry"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1966,
+        5,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.psyneuen.2023.106073",
+     "title": [
+      "CARWatch – A smartphone application for improving the accuracy of cortisol awakening response sampling"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-0272-5403",
+       "authenticated-orcid": false,
+       "given": "Robert",
+       "family": "Richer",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Luca",
+       "family": "Abel",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Arne",
+       "family": "Küderle",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bjoern M.",
+       "family": "Eskofier",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nicolas",
+       "family": "Rohleder",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Psychoneuroendocrinology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        5
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1504/ijltm.2014.059265",
+     "title": [
+      "Small restaurant businesses and the importance of knowledge of cost management: an exploratory study"
+     ],
+     "author": [
+      {
+       "given": "Abel Duarte",
+       "family": "Alonso",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vlad",
+       "family": "Krajsic",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal of Leisure and Tourism Marketing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1504/ijrm.2014.067331",
+     "title": [
+      "Cost management and small restaurant businesses: a complex balance and the role of management"
+     ],
+     "author": [
+      {
+       "given": "Abel Duarte",
+       "family": "Alonso",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Vlad",
+       "family": "Krajsic",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal of Revenue Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

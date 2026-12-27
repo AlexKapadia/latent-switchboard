@@ -1,0 +1,532 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2611.31582": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2611.31582v1</id>\n    <title>LatentLens: Rethinking Latent Interface in Multi-Agent Systems</title>\n    <updated>2026-11-23T21:26:38Z</updated>\n    <link href=\"https://arxiv.org/abs/2611.31582v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2611.31582v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Latent interfaces let agents in a multi-agent system communicate through continuous representations rather than decoded text. Prior work reports performance and efficiency gains, but neither separates latent communication from the agent harness nor examines its internal components, leaving its actual contribution unclear. We propose LatentLens, a framework that decouples the latent interface at two levels: externally from the agent harness, to measure its contribution to overall performance (RQ1), and internally into realignment compatibility, information accessibility, and propagation dynamics, to identify the benefits and limitations of each (RQ2). Across seven benchmarks with Qwen3 models, adding the latent interface to the same harness does not improve and can even substantially degrade accuracy. Internally, latent representations retain some domain information, but incompatible realignment can substantially degrade performance, and repeated latent steps can amplify representation-level failures. Thus, while latent representations may preserve information, they do not necessarily ensure effective communication, which also requires compatible realignment, information accessibility, and stable propagation.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-11-23T21:26:38Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Ziqing Yang</name>\n    </author>\n    <author>\n      <name>Kewei Cheng</name>\n    </author>\n    <author>\n      <name>Mingjie Li</name>\n    </author>\n    <author>\n      <name>Yang Zhang</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=LatentLens%3A+Rethinking+Latent+Interface+in+Multi-Agent+Systems&query.author=Ziqing+Yang&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 144778,
+   "items": [
+    {
+     "DOI": "10.18653/2026.emnlp-main.457",
+     "title": [
+      "LatentMem: Customizing Latent Memory for Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Muxin",
+       "family": "Fu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiangyuan",
+       "family": "Xue",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yafu",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zefeng",
+       "family": "He",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Siyuan",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaoye",
+       "family": "Qu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yu",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yang",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1142/9789812704313_0009",
+     "type": "proceedings-article",
+     "title": [
+      "CREATING A NATURAL LANGUAGE INTERFACE FOR MULTI-AGENT SYSTEMS"
+     ],
+     "author": [
+      {
+       "given": "F.",
+       "family": "WANG",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "S. X.",
+       "family": "YANG",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "S.",
+       "family": "JUSOH",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2011,
+        10,
+        24
+       ]
+      ]
+     },
+     "container-title": [
+      "Active Media Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2003,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tsp.2025.3644869",
+     "title": [
+      "Camouflage Adversarial Attacks on Multi-Agent Reinforcement Learning Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0001-7274-5541",
+       "authenticated-orcid": false,
+       "given": "Ziqing",
+       "family": "Lu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0595-9398",
+       "authenticated-orcid": false,
+       "given": "Guanlin",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9493-8248",
+       "authenticated-orcid": false,
+       "given": "Lifeng",
+       "family": "Lai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4256-6072",
+       "authenticated-orcid": false,
+       "given": "Weiyu",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Signal Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tkde.2026.3658366",
+     "title": [
+      "Communication Learning in Multi-Agent Systems From Graph Modeling Perspective"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-6860-2222",
+       "authenticated-orcid": false,
+       "given": "Shengchao",
+       "family": "Hu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0009-1459-3250",
+       "authenticated-orcid": false,
+       "given": "Ziqing",
+       "family": "Fan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5659-3464",
+       "authenticated-orcid": false,
+       "given": "Li",
+       "family": "Shen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5390-9053",
+       "authenticated-orcid": false,
+       "given": "Ya",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7225-5449",
+       "authenticated-orcid": false,
+       "given": "Dacheng",
+       "family": "Tao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Knowledge and Data Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2002,
+        8,
+        29
+       ]
+      ]
+     },
+     "DOI": "10.1201/9781420040814.ch7a",
+     "type": "book-chapter",
+     "title": [
+      "Architecting Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Chunyan",
+       "family": "Miao",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Robert",
+       "family": "Gay",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhonghua",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2009,
+        12,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "Intelligent Systems"
+     ],
+     "subtitle": [
+      "A Middleware Perspective"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2002,
+        8,
+        29
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-981-97-8658-9_4",
+     "type": "book-chapter",
+     "title": [
+      "Adaptive Output Feedback Containment Control for Stochastic Multi-agent Systems with Input Saturation"
+     ],
+     "author": [
+      {
+       "given": "Hailin",
+       "family": "Tang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tianping",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ziqing",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yibo",
+       "family": "Qin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        11,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Electrical Engineering",
+      "Proceedings of 2024 Chinese Intelligent Systems Conference"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

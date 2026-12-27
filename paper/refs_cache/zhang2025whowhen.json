@@ -1,0 +1,675 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2505.00212": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2505.00212v3</id>\n    <title>Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems</title>\n    <updated>2025-06-02T03:25:55Z</updated>\n    <link href=\"https://arxiv.org/abs/2505.00212v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2505.00212v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Failure attribution in LLM multi-agent systems-identifying the agent and step responsible for task failures-provides crucial clues for systems debugging but remains underexplored and labor-intensive. In this paper, we propose and formulate a new research area: automated failure attribution for LLM multi-agent systems. To support this initiative, we introduce the Who&amp;When dataset, comprising extensive failure logs from 127 LLM multi-agent systems with fine-grained annotations linking failures to specific agents and decisive error steps. Using the Who&amp;When, we develop and evaluate three automated failure attribution methods, summarizing their corresponding pros and cons. The best method achieves 53.5% accuracy in identifying failure-responsible agents but only 14.2% in pinpointing failure steps, with some methods performing below random. Even SOTA reasoning models, such as OpenAI o1 and DeepSeek R1, fail to achieve practical usability. These results highlight the task's complexity and the need for further research in this area. Code and dataset are available at https://github.com/mingyin1/Agents_Failure_Attribution</summary>\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-04-30T23:09:44Z</published>\n    <ns1:comment>camera-ready</ns1:comment>\n    <ns1:primary_category term=\"cs.MA\" />\n    <author>\n      <name>Shaokun Zhang</name>\n    </author>\n    <author>\n      <name>Ming Yin</name>\n    </author>\n    <author>\n      <name>Jieyu Zhang</name>\n    </author>\n    <author>\n      <name>Jiale Liu</name>\n    </author>\n    <author>\n      <name>Zhiguang Han</name>\n    </author>\n    <author>\n      <name>Jingyang Zhang</name>\n    </author>\n    <author>\n      <name>Beibin Li</name>\n    </author>\n    <author>\n      <name>Chi Wang</name>\n    </author>\n    <author>\n      <name>Huazheng Wang</name>\n    </author>\n    <author>\n      <name>Yiran Chen</name>\n    </author>\n    <author>\n      <name>Qingyun Wu</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Which+Agent+Causes+Task+Failures+and+When%3F+On+Automated+Failure+Attribution+of+LLM+Multi-Agent+Systems&query.author=Shaokun+Zhang&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 271493,
+   "items": [
+    {
+     "DOI": "10.1016/j.eswa.2026.133044",
+     "title": [
+      "Intention-behavior consistency-based automated failure attribution for LLM-driven multi-agent systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-5687-7800",
+       "authenticated-orcid": false,
+       "given": "Hua",
+       "family": "Wu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0003-3361-210X",
+       "authenticated-orcid": false,
+       "given": "Wanhao",
+       "family": "Zheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-9770-7235",
+       "authenticated-orcid": false,
+       "given": "Minghao",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9883-397X",
+       "authenticated-orcid": false,
+       "given": "Xiaojing",
+       "family": "Bai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4159-9043",
+       "authenticated-orcid": false,
+       "given": "Mengyang",
+       "family": "Pu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4562-2279",
+       "authenticated-orcid": false,
+       "given": "Li",
+       "family": "Sun",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0004-1877-0422",
+       "authenticated-orcid": false,
+       "given": "Junchen",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7070-0721",
+       "authenticated-orcid": false,
+       "given": "Yuhan",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Expert Systems with Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        15
+       ]
+      ]
+     },
+     "DOI": "10.1145/3828523.3857043",
+     "type": "proceedings-article",
+     "title": [
+      "TraJudger: Structure-Guided Failure Attribution for LLM-Powered Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0005-6603-3539",
+       "authenticated-orcid": false,
+       "given": "Yongxin",
+       "family": "Zhao",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0330-0028",
+       "authenticated-orcid": false,
+       "given": "Shenglin",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-1096-2732",
+       "authenticated-orcid": false,
+       "given": "Wenwei",
+       "family": "Gu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-5403-2688",
+       "authenticated-orcid": false,
+       "given": "Zijing",
+       "family": "Que",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0009-0616-398X",
+       "authenticated-orcid": false,
+       "given": "Weiwen",
+       "family": "Qian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0266-7899",
+       "authenticated-orcid": false,
+       "given": "Yongqian",
+       "family": "Sun",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-0609-6038",
+       "authenticated-orcid": false,
+       "given": "Li",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0006-3270-6114",
+       "authenticated-orcid": false,
+       "given": "Wei",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2334-3471",
+       "authenticated-orcid": false,
+       "given": "Liping",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5113-838X",
+       "authenticated-orcid": false,
+       "given": "Dan",
+       "family": "Pei",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        14
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        30
+       ]
+      ]
+     },
+     "DOI": "10.1145/3797113",
+     "type": "journal-article",
+     "title": [
+      "Spectrum-Based Failure Attribution for Multi-agent Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0003-0487-5138",
+       "authenticated-orcid": false,
+       "given": "Yu",
+       "family": "Ge",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4163-8994",
+       "authenticated-orcid": false,
+       "given": "Linna",
+       "family": "Xie",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-3849-3416",
+       "authenticated-orcid": false,
+       "given": "Zhong",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6065-6958",
+       "authenticated-orcid": false,
+       "given": "Yu",
+       "family": "Pei",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0104-2731",
+       "authenticated-orcid": false,
+       "given": "Tian",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        30
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the ACM on Software Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3390/electronics15040720",
+     "title": [
+      "STAR: Steelmaking Task-Aware Routing for Multi-Agent LLM Expert Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-8728-2703",
+       "authenticated-orcid": false,
+       "given": "Wenyuan",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Chengyan",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0000-6917-6475",
+       "authenticated-orcid": false,
+       "given": "Songlei",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7691-4672",
+       "authenticated-orcid": false,
+       "given": "Lin",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Fanjie",
+       "family": "Meng",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Minghui",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Haoning",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Qiang",
+       "family": "Zheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Electronics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        7
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2025.emnlp-demos.44",
+     "title": [
+      "MASA: LLM-Driven Multi-Agent Systems for Autoformalization"
+     ],
+     "author": [
+      {
+       "given": "Lan",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marco",
+       "family": "Valentino",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Andre",
+       "family": "Freitas",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-981-92-6843-6_5",
+     "type": "book-chapter",
+     "title": [
+      "VulnPilot: A Multi-agent LLM Framework for Automated Penetration Testing"
+     ],
+     "author": [
+      {
+       "given": "Xi",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bailin",
+       "family": "Xie",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        23
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Information and Communications Security"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        23
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://proceedings.mlr.press/v267/zhang25cq.html": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<meta charset=\"utf-8\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems</title>\n<meta name=\"description\" content=\"Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent SystemsShaokun Zhang,&nbsp;Ming Yin,&nbsp;Jieyu Zhang,&nbsp;Ji...\">\n<meta name=\"citation_publisher\" content=\"PMLR\"/>\n<meta name=\"citation_title\" content=\"Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems\"/>\n<meta name=\"citation_language\" content=\"en\"/>\n<meta name=\"citation_abstract_html_url\" content=\"https://proceedings.mlr.press/v267/zhang25cq.html\"/>\n<meta name=\"citation_pdf_url\" content=\"https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25cq/zhang25cq.pdf\">\n<meta name=\"citation_firstpage\" content=\"76583\">\n<meta name=\"citation_lastpage\" content=\"76599\">\n<meta name=\"citation_author\" content=\"Shaokun Zhang\">\n<meta name=\"citation_author\" content=\"Ming Yin\">\n<meta name=\"citation_author\" content=\"Jieyu Zhang\">\n<meta name=\"citation_author\" content=\"Jiale Liu\">\n<meta name=\"citation_author\" content=\"Zhiguang Han\">\n<meta name=\"citation_author\" content=\"Jingyang Zhang\">\n<meta name=\"citation_author\" content=\"Beibin Li\">\n<meta name=\"citation_author\" content=\"Chi Wang\">\n<meta name=\"citation_author\" content=\"Huazheng Wang\">\n<meta name=\"citation_author\" content=\"Yiran Chen\">\n<meta name=\"citation_author\" content=\"Qingyun Wu\">\n<meta name=\"citation_publication_date\" content=\"2025/10/06\">\n<meta name=\"citation_inbook_title\" content=\"International Conference on Machine Learning\"/>\n<meta name=\"citation_conference_title\" content=\"International Conference on Machine Learning\"/>\n<meta name=\"citation_issn\" content=\"2640-3498\">\n<meta name=\"twitter:card\" content=\"summary\"/>\n<meta name=\"twitter:title\" content=\"Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems\"/>\n<meta name=\"twitter:site\" content=\"@MLResearchPress\" />\n<meta name=\"twitter:description\" content=\"Failure attribution in LLM multi-agent systems—identifying the agent and step responsible for task failures—provides crucial clues for systems debugging but ...\"/>\n<meta name=\"twitter:image\" content=\"https://proceedings.mlr.press/v267/assets/images/logo-pmlr.png\"/>\n<meta name=\"twitter:image:alt\" content=\"PMLR Logo\"/>\n<meta property=\"og:title\" content=\"Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems\"/>\n<meta property=\"og:description\" content=\"Failure attribution in LLM multi-agent systems—identifying the agent and step responsible for task failures—provides crucial clues for systems debugging but remains underexplored and labor-intensiv...\"/>\n<meta property=\"og:type\" content=\"article\"/>\n<meta property=\"article:published_time\" content=\"2025-10-06T00:00:00+00:00\">\n<meta property=\"og:url\" content=\"https://proceedings.mlr.press/v267/zhang25cq.html\"/>\n<meta property=\"og:image\" content=\"https://proceedings.mlr.press/v267/assets/images/logo-pmlr.png\"/>\n<meta property=\"og:site_name\" content=\"PMLR\"/>\n<h1>Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems</h1>"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2607.03436": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2607.03436v4</id>\n    <title>What Does a Routing Oracle Measure Under Stochastic Decoding? Coupling, Scorer Choice, and Single-Commit Ceilings</title>\n    <updated>2026-12-14T22:04:33Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.03436v4\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2607.03436v4\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Benchmarks for large language model (LLM) routing often compare a router, which sends each query to one model, with a hindsight oracle that counts a query as solved if any model in the pool answered it correctly. When models sample their answers at random, this comparison mixes two things: choosing the right model, which is what a router tries to do, and taking several attempts at the same query, which a one-model router never gets. This paper separates the two. The best a one-model router can expect on a query is the success rate of the strongest model for that query. The extra credit from several attempts also depends on how often the models fail together; their individual success rates alone need not determine it, and it can be zero. On archived answers from 11 open models on GSM8K, MATH-500, and GPQA-Diamond, and assuming the models answer independently, this extra credit averages about 0.4, 3.5, and 5.1 percentage points, respectively, and it shifts with the answer checker and the model pool. These figures describe a fixed archive, not the gain of a deployed router. With the released code and a reporting recipe, a router-to-oracle gap can be separated into the distance to the one-model ceiling and the extra credit from several attempts.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-07-03T15:49:40Z</published>\n    <ns1:comment>Published in Transactions on Machine Learning Research (12/2026); this version is the TMLR camera-ready. OpenReview: https://openreview.net/forum?id=4AcZwTNDJq. 28 pages, 8 figures. Code: https://github.com/luka-krixvon/routing-oracle-experiment</ns1:comment>\n    <ns1:primary_category term=\"cs.LG\" />\n    <ns1:journal_ref>Transactions on Machine Learning Research, 2026</ns1:journal_ref>\n    <author>\n      <name>Teng-Ruei Chen</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=What+Does+a+Routing+Oracle+Measure+Under+Stochastic+Decoding%3F+Coupling%2C+Scorer+Choice%2C+and+Single-Commit+Ceilings&query.author=Teng-Ruei+Chen&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 192319,
+   "items": [
+    {
+     "DOI": "10.26434/chemrxiv.15013902/v1",
+     "title": [
+      "Ligand-blind ceilings and input-layer blind spots in integrin selectivity benchmarks"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-8995-334X",
+       "authenticated-orcid": true,
+       "given": "Teng-Ruei",
+       "family": "Chen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.66977/xsci.2611.003m",
+     "title": [
+      "When Strong Reasoners Join the Pool: Small Union Premiums and Costly Runaway Generations in LLM Routing"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-8995-334X",
+       "authenticated-orcid": true,
+       "given": "Teng-Ruei",
+       "family": "Chen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.66977/xsci.2612.0003",
+     "title": [
+      "From Motif to Interface: What Can and Cannot Be Predicted About ECM-Mimetic Peptides on Biomaterials"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-8995-334X",
+       "authenticated-orcid": true,
+       "given": "Teng-Ruei",
+       "family": "Chen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.66977/xsci.2611.0042",
+     "title": [
+      "Auditing Stability Controls in Home-Healthcare Rescheduling: An Inert Weight under Full-Service Assignment-Only Recovery, an NP-Complete Decision under Displacement"
+     ],
+     "author": [
+      {
+       "given": "Teng-Ruei",
+       "family": "Chen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chun-Cheng",
+       "family": "Lin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        23
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2012,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1145/2390176.2390180",
+     "type": "journal-article",
+     "title": [
+      "A compact routing scheme and approximate distance oracle for power-law graphs"
+     ],
+     "author": [
+      {
+       "given": "Wei",
+       "family": "Chen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christian",
+       "family": "Sommer",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shang-Hua",
+       "family": "Teng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yajun",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2012,
+        12,
+        26
+       ]
+      ]
+     },
+     "container-title": [
+      "ACM Transactions on Algorithms"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3390/su14095389",
+     "title": [
+      "Supplementation of Manure Compost with Trichoderma asperellum Improves the Nutrient Uptake and Yield of Edible Amaranth under Field Conditions"
+     ],
+     "author": [
+      {
+       "given": "Ruei-Teng",
+       "family": "Lyu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6034-7407",
+       "authenticated-orcid": false,
+       "given": "Cheng-Hua",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Sustainability"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        4,
+        29
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        4,
+        29
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

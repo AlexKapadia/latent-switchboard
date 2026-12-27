@@ -1,0 +1,907 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2509.03161": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2509.03161v1</id>\n    <title>Domain Adaptation of LLMs for Process Data</title>\n    <updated>2025-09-03T09:21:35Z</updated>\n    <link href=\"https://arxiv.org/abs/2509.03161v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2509.03161v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>In recent years, Large Language Models (LLMs) have emerged as a prominent area of interest across various research domains, including Process Mining (PM). Current applications in PM have predominantly centered on prompt engineering strategies or the transformation of event logs into narrative-style datasets, thereby exploiting the semantic capabilities of LLMs to address diverse tasks. In contrast, this study investigates the direct adaptation of pretrained LLMs to process data without natural language reformulation, motivated by the fact that these models excel in generating sequences of tokens, similar to the objective in PM. More specifically, we focus on parameter-efficient fine-tuning techniques to mitigate the computational overhead typically associated with such models. Our experimental setup focuses on Predictive Process Monitoring (PPM), and considers both single- and multi-task predictions. The results demonstrate a potential improvement in predictive performance over state-of-the-art recurrent neural network (RNN) approaches and recent narrative-style-based solutions, particularly in the multi-task setting. Additionally, our fine-tuned models exhibit faster convergence and require significantly less hyperparameter optimization.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-09-03T09:21:35Z</published>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Rafael Seidi Oyamada</name>\n    </author>\n    <author>\n      <name>Jari Peeperkorn</name>\n    </author>\n    <author>\n      <name>Jochen De Weerdt</name>\n    </author>\n    <author>\n      <name>Johannes De Smedt</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Domain+Adaptation+of+LLMs+for+Process+Data&query.author=Rafael+Seidi+Oyamada&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 7266,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-18408-5_25",
+     "type": "book-chapter",
+     "title": [
+      "Domain Adaptation of LLMs for Process Data"
+     ],
+     "author": [
+      {
+       "given": "Rafael Seidi",
+       "family": "Oyamada",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        },
+        {
+         "role": "corresponding-author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jari",
+       "family": "Peeperkorn",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jochen",
+       "family": "De Weerdt",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Johannes",
+       "family": "De Smedt",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        2
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Process Mining Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-37877-4_14",
+     "type": "book-chapter",
+     "title": [
+      "Feature Attribution-Based Explainability Analysis of Deep Learning Models in Predictive Process Monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0001-0301-6361",
+       "authenticated-orcid": false,
+       "given": "Kseniya",
+       "family": "Sahatova",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4408-9575",
+       "authenticated-orcid": false,
+       "given": "Rafael Seidi",
+       "family": "Oyamada",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2103-6478",
+       "authenticated-orcid": false,
+       "given": "Xuefei",
+       "family": "Lu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0389-0275",
+       "authenticated-orcid": false,
+       "given": "Johannes",
+       "family": "De Smedt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Forum"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-70396-6_19",
+     "type": "book-chapter",
+     "title": [
+      "CoSMo: A Framework to Instantiate Conditioned Process Simulation Models"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-4408-9575",
+       "authenticated-orcid": false,
+       "given": "Rafael Seidi",
+       "family": "Oyamada",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2601-8108",
+       "authenticated-orcid": false,
+       "given": "Gabriel",
+       "family": "Marques Tavares",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4988-0702",
+       "authenticated-orcid": false,
+       "given": "Sylvio",
+       "family": "Barbon Junior",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4519-0173",
+       "authenticated-orcid": false,
+       "given": "Paolo",
+       "family": "Ceravolo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        9,
+        2
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Business Process Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-05497-5_7",
+     "type": "book-chapter",
+     "title": [
+      "Encoding Techniques for Digital Trace Data"
+     ],
+     "author": [
+      {
+       "given": "Sylvio Barbon",
+       "family": "Junior",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gabriel Marques",
+       "family": "Tavares",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rafael Seidi",
+       "family": "Oyamada",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Paolo",
+       "family": "Ceravolo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        6
+       ]
+      ]
+     },
+     "container-title": [
+      "Progress in IS",
+      "Digital Trace Data Research in Information Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-61057-8_5",
+     "type": "book-chapter",
+     "title": [
+      "Enhancing Predictive Process Monitoring with Time-Related Feature Engineering"
+     ],
+     "author": [
+      {
+       "given": "Rafael Seidi",
+       "family": "Oyamada",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gabriel Marques",
+       "family": "Tavares",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sylvio Barbon",
+       "family": "Junior",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Paolo",
+       "family": "Ceravolo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        6,
+        3
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Advanced Information Systems Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-18408-5_24",
+     "type": "book-chapter",
+     "title": [
+      "Actor-Enriched Time Series Forecasting of Process Performance"
+     ],
+     "author": [
+      {
+       "given": "Aurélie",
+       "family": "Leribaux",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        },
+        {
+         "role": "corresponding-author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Rafael Seidi",
+       "family": "Oyamada",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Johannes",
+       "family": "De Smedt",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zahra Dasht",
+       "family": "Bozorgi",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Artem",
+       "family": "Polyvyanyy",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jochen",
+       "family": "De Weerdt",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        2
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Process Mining Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        2
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.1007/978-3-032-18408-5_25": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      12
+     ]
+    ],
+    "date-time": "2026-11-12T17:23:58Z",
+    "timestamp": 1794504238541,
+    "version": "4.9.1"
+   },
+   "publisher-location": "Cham",
+   "reference-count": 18,
+   "publisher": "Springer Nature Switzerland",
+   "isbn-type": [
+    {
+     "value": "9783032184078",
+     "type": "print"
+    },
+    {
+     "value": "9783032184085",
+     "type": "electronic"
+    }
+   ],
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        2
+       ]
+      ],
+      "date-time": "2026-08-02T00:00:00Z",
+      "timestamp": 1785628800000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        2
+       ]
+      ],
+      "date-time": "2026-08-02T00:00:00Z",
+      "timestamp": 1785628800000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "link.springer.com"
+    ],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2027
+     ]
+    ]
+   },
+   "DOI": "10.1007/978-3-032-18408-5_25",
+   "type": "book-chapter",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      12
+     ]
+    ],
+    "date-time": "2026-11-12T16:54:28Z",
+    "timestamp": 1794502468000
+   },
+   "page": "334-345",
+   "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 0,
+   "title": [
+    "Domain Adaptation of LLMs for Process Data"
+   ],
+   "prefix": "10.1007",
+   "author": [
+    {
+     "given": "Rafael Seidi",
+     "family": "Oyamada",
+     "sequence": "first",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      },
+      {
+       "role": "corresponding-author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Jari",
+     "family": "Peeperkorn",
+     "sequence": "additional",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Jochen",
+     "family": "De Weerdt",
+     "sequence": "additional",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Johannes",
+     "family": "De Smedt",
+     "sequence": "additional",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "member": "297",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      2
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Business Information Processing",
+    "Process Mining Workshops"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://link.springer.com/content/pdf/10.1007/978-3-032-18408-5_25",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      12
+     ]
+    ],
+    "date-time": "2026-11-12T16:54:31Z",
+    "timestamp": 1794502471000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://link.springer.com/chapter/10.1007/978-3-032-18408-5_25"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      2
+     ]
+    ]
+   },
+   "ISBN": [
+    "9783032184078",
+    "9783032184085"
+   ],
+   "references-count": 18,
+   "URL": "https://doi.org/10.1007/978-3-032-18408-5_25",
+   "relation": {
+    "is-part-of": [
+     {
+      "id-type": "doi",
+      "id": "https://doi.org/10.1007/978-3-032-18408-5",
+      "asserted-by": "object"
+     }
+    ]
+   },
+   "ISSN": [
+    "1865-1348",
+    "1865-1356"
+   ],
+   "issn-type": [
+    {
+     "value": "1865-1348",
+     "type": "print"
+    },
+    {
+     "value": "1865-1356",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      2
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "2 August 2026",
+     "order": 1,
+     "name": "first_online",
+     "label": "First Online",
+     "group": {
+      "name": "ChapterHistory",
+      "label": "Chapter History"
+     }
+    },
+    {
+     "value": "ICPM",
+     "order": 1,
+     "name": "conference_acronym",
+     "label": "Conference Acronym",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "International Conference on Process Mining",
+     "order": 2,
+     "name": "conference_name",
+     "label": "Conference Name",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Montevideo",
+     "order": 3,
+     "name": "conference_city",
+     "label": "Conference City",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Uruguay",
+     "order": 4,
+     "name": "conference_country",
+     "label": "Conference Country",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "2025",
+     "order": 5,
+     "name": "conference_year",
+     "label": "Conference Year",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "20 October 2025",
+     "order": 7,
+     "name": "conference_start_date",
+     "label": "Conference Start Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "24 October 2025",
+     "order": 8,
+     "name": "conference_end_date",
+     "label": "Conference End Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "7",
+     "order": 9,
+     "name": "conference_number",
+     "label": "Conference Number",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "icpm2025",
+     "order": 10,
+     "name": "conference_id",
+     "label": "Conference ID",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "https://icpmconference.org/2025/",
+     "order": 11,
+     "name": "conference_url",
+     "label": "Conference URL",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    }
+   ]
+  }
+ }
+}

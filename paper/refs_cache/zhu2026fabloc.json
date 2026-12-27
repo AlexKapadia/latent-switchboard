@@ -1,0 +1,475 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.17924": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.17924v1</id>\n    <title>FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems</title>\n    <updated>2026-12-11T03:29:53Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.17924v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.17924v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Multi-agent systems solve complex tasks through sustained interaction, yet local errors can propagate through execution and ultimately cause task failure. Most prior work relies on post-hoc failure attribution using complete trajectories, thereby preventing failures from being detected during execution. Recent studies have begun to audit trajectories online during execution. With only a growing prefix available, evidence revealing a decisive error may not emerge until later steps. Existing online approaches to general task failures either identify the alarmed step as the error or return alarm and localization in a single prediction, leaving their temporal gap implicit. To address this gap, we propose FABLoc, a coupled two-stage framework that decomposes online auditing into forward alarm triggering and backward error localization. Based on step representations from a frozen text encoder, the forward stage compares each observed state with its normal prediction and models the first alarm from the increase in evidence over its preceding maximum. The backward stage matches observed deviations to candidate states in the prefix and selectively aggregates their support to localize the decisive error. Selective gradient coupling allows localization supervision to refine the representations used for alarm triggering. On AFTraj-2K, FABLoc improves Exact-F1 by 7.89 points and reduces ASS by about 51% over AgentForesight-7B, while achieving an auditing latency of 0.0147 s/step. It also achieves the best performance on Who&amp;When.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-12-11T03:29:53Z</published>\n    <ns1:comment>20 pages, 7 figures. Accepted by AAAI-27</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Taiyu Zhu</name>\n    </author>\n    <author>\n      <name>Yifan Wu</name>\n    </author>\n    <author>\n      <name>Weilin Jin</name>\n    </author>\n    <author>\n      <name>Ying Li</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=FABLoc%3A+Forward+Alarm+Triggering+and+Backward+Error+Localization+for+Online+Auditing+of+Multi-Agent+Systems&query.author=Taiyu+Zhu&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 63091,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1145/3770855.3817991",
+     "type": "proceedings-article",
+     "title": [
+      "StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0003-9747-7314",
+       "authenticated-orcid": false,
+       "given": "Taiyu",
+       "family": "Zhu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5847-3132",
+       "authenticated-orcid": false,
+       "given": "Yifan",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0006-9609-1796",
+       "authenticated-orcid": false,
+       "given": "Weilin",
+       "family": "Jin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6278-2357",
+       "authenticated-orcid": false,
+       "given": "Ying",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4686-3181",
+       "authenticated-orcid": false,
+       "given": "Gang",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        8
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/cac48633.2019.8996497",
+     "title": [
+      "Online Learning Cooperative Control for Heterogeneous Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Xiaoxia",
+       "family": "Zhu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Lu",
+       "family": "Dong",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2019 Chinese Automation Congress (CAC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        11
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tac.2014.2365073",
+     "title": [
+      "Event-Triggering Sampling Based Leader-Following Consensus in Second-Order Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Huaqing",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaofeng",
+       "family": "Liao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tingwen",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Wei",
+       "family": "Zhu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Automatic Control"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.ins.2026.123996",
+     "title": [
+      "Resilient synchronization control for multi-agent systems under stochastic sampling-based triggering algorithm"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-2871-9238",
+       "authenticated-orcid": false,
+       "given": "Lu",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-0393-9394",
+       "authenticated-orcid": false,
+       "given": "Ming",
+       "family": "Zhu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9863-9229",
+       "authenticated-orcid": false,
+       "given": "Kaibo",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0004-6317-1023",
+       "authenticated-orcid": false,
+       "given": "Ke",
+       "family": "Tang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-4811-6041",
+       "authenticated-orcid": false,
+       "given": "Ying",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Information Sciences"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2027,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2027,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2013,
+        7
+       ]
+      ]
+     },
+     "DOI": "10.1051/cocv/2012035",
+     "type": "journal-article",
+     "title": [
+      "Partially observed optimal controls of forward-backward doubly stochastic systems"
+     ],
+     "author": [
+      {
+       "given": "Yufeng",
+       "family": "Shi",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qingfeng",
+       "family": "Zhu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2013,
+        6,
+        3
+       ]
+      ]
+     },
+     "container-title": [
+      "ESAIM: Control, Optimisation and Calculus of Variations"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2013,
+        6,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.sysconle.2021.104991",
+     "title": [
+      "Minimum-time and minimum-triggering impulsive stabilization for multi-agent systems over finite fields"
+     ],
+     "author": [
+      {
+       "given": "Lin",
+       "family": "Lin",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jinde",
+       "family": "Cao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8452-6389",
+       "authenticated-orcid": false,
+       "given": "Shiyong",
+       "family": "Zhu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Peng",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Systems &amp; Control Letters"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        9
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

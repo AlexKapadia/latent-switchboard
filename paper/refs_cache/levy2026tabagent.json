@@ -1,0 +1,390 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2602.16429": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2602.16429v3</id>\n    <title>TabAgent: Distilling LLM Agent Components into Cheap Classifiers</title>\n    <updated>2026-10-22T17:39:20Z</updated>\n    <link href=\"https://arxiv.org/abs/2602.16429v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2602.16429v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Agentic systems, AI architectures that autonomously execute multi-step workflows to achieve complex goals, are often built using repeated large language model (LLM) calls for closed-set decision tasks such as routing, shortlisting, gating, and verification. While convenient, this design makes deployments slow and expensive due to cumulative latency and token usage. We propose TabAgent, a framework for replacing generative decision components in closed-set selection tasks with a compact textual-tabular classifier trained on execution traces. TabAgent (i) extracts structured schema, state, and dependency features from trajectories (TabSchema), (ii) augments coverage with schema-aligned synthetic supervision (TabSynth), and (iii) scores candidates with a lightweight classifier (TabHead). On the long-horizon AppWorld benchmark, TabAgent maintains task-level success while eliminating shortlist-time LLM calls, reducing latency by approximately 95% and inference cost by 85-91%. Beyond tool shortlisting, TabAgent generalizes to other agentic decision heads, establishing a paradigm for learned discriminative replacements of generative bottlenecks in production agent architectures.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-02-18T13:01:17Z</published>\n    <ns1:comment>67 pages, 14 figures, 26 tables. v2 is a substantial revision with a new title and two added authors. The evaluation is extended from AppWorld to seven agent benchmarks across three decision families (set retrieval, classification, policy and reward), and TabHead is now a CatBoost classifier with an ablation over classical and neural heads</ns1:comment>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Ido Levy</name>\n    </author>\n    <author>\n      <name>Segev Shlomov</name>\n    </author>\n    <author>\n      <name>Avi Yaeli</name>\n    </author>\n    <author>\n      <name>Nir Mashkif</name>\n    </author>\n    <author>\n      <name>Asaf Adi</name>\n    </author>\n    <author>\n      <name>Yinon Goldshtein</name>\n    </author>\n    <author>\n      <name>Eilam Shapira</name>\n    </author>\n    <author>\n      <name>Leshem Choshen</name>\n    </author>\n  </entry>\n</feed>"
+ },
+ "https://api.crossref.org/works?query.title=TabAgent%3A+Distilling+LLM+Agent+Components+into+Cheap+Classifiers&query.author=Ido+Levy&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 362,
+   "items": [
+    {
+     "DOI": "10.1016/j.procs.2017.05.417",
+     "title": [
+      "An Agent-Based Model of a System-Optimal ATIS"
+     ],
+     "author": [
+      {
+       "given": "Ido",
+       "family": "Klein",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Nadav",
+       "family": "Levy",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Eran",
+       "family": "Ben-Elia",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Procedia Computer Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3389/fpsyg.2022.1041737",
+     "title": [
+      "Humans as intuitive classifiers"
+     ],
+     "author": [
+      {
+       "given": "Ido",
+       "family": "Erev",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ailie",
+       "family": "Marx",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Frontiers in Psychology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        1,
+        12
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        1,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.retrec.2017.09.010",
+     "title": [
+      "Emergence of cooperation and a fair system optimum in road networks: A game-theoretic and agent-based modelling approach"
+     ],
+     "author": [
+      {
+       "given": "Nadav",
+       "family": "Levy",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ido",
+       "family": "Klein",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4169-7129",
+       "authenticated-orcid": false,
+       "given": "Eran",
+       "family": "Ben-Elia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Research in Transportation Economics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.trc.2017.11.007",
+     "title": [
+      "An agent-based model of the emergence of cooperation and a fair and stable system optimum using ATIS on a simple road network"
+     ],
+     "author": [
+      {
+       "given": "Ido",
+       "family": "Klein",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nadav",
+       "family": "Levy",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4169-7129",
+       "authenticated-orcid": false,
+       "given": "Eran",
+       "family": "Ben-Elia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Transportation Research Part C: Emerging Technologies"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.jebo.2010.02.018",
+     "title": [
+      "Leadership, cheap talk and really cheap talk"
+     ],
+     "author": [
+      {
+       "given": "David M.",
+       "family": "Levy",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kail",
+       "family": "Padgitt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sandra J.",
+       "family": "Peart",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniel",
+       "family": "Houser",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Erte",
+       "family": "Xiao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of Economic Behavior &amp; Organization"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2011,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2011,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/b978-1-55860-377-6.50027-x",
+     "title": [
+      "Committee-Based Sampling For Training Probabilistic Classifiers"
+     ],
+     "author": [
+      {
+       "given": "Ido",
+       "family": "Dagan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sean P.",
+       "family": "Engelson",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Machine Learning Proceedings 1995"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1995
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        1995
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

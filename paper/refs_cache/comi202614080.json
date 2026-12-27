@@ -1,0 +1,391 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.14080": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.14080v2</id>\n    <title>GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests</title>\n    <updated>2026-12-10T05:44:18Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.14080v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.14080v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. The same model scores each move under every objective the declaration allows and, by inverse planning, under candidate alternatives; their likelihood ratio accumulates in an anytime-valid e-process, so the false-alarm probability is bounded over the whole session by Ville's inequality. Undeclared private preferences are profiled under the null, so concealment cannot register as deception. When evidence crosses the threshold the next action is blocked and the incident names the objective that best explains the conduct. On simulated tool-using agents GAIT keeps false alarms at 0.3% while catching 71% of misuse carried out through permitted calls, 100% of unrequested changes and 94% of misuse on unseen task types, where task-specific detectors miss it or exceed their budget; such detectors win in-distribution, and mid-session hijacks remain the weakest case (43%). In simulated negotiation GAIT comes within 1.4 points of a supervised classifier trained on labelled lies, without seeing any, and generalises to unseen lie types. Code, models and benchmarks are released.</summary>\n    <category term=\"cs.CR\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-12-08T23:20:11Z</published>\n    <ns1:comment>14 pages, 4 figures, 3 tables. Code, pretrained models and benchmarks: https://github.com/comidan/agent-gait</ns1:comment>\n    <ns1:primary_category term=\"cs.CR\" />\n    <author>\n      <name>Daniele Comi</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=GAIT%3A+Verifying+AI+Agents%27+Conduct+Against+Their+Declared+Intent+with+Goal-Conditioned+World+Models+and+Anytime-Valid+Tests&query.author=Daniele+Comi&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 4219,
+   "items": [
+    {
+     "DOI": "10.18653/v1/2023.findings-emnlp.47",
+     "title": [
+      "Zero-Shot-BERT-Adapters: a Zero-Shot Pipeline for Unknown Intent Detection"
+     ],
+     "author": [
+      {
+       "given": "Daniele",
+       "family": "Comi",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dimitrios",
+       "family": "Christofidellis",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Pier",
+       "family": "Piazza",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Matteo",
+       "family": "Manica",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: EMNLP 2023"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1609/aies.v9i4.43358",
+     "title": [
+      "Small-world Networks of Agents Brainstorm AI Risks to Support Ideation"
+     ],
+     "author": [
+      {
+       "given": "Ke",
+       "family": "Zhou",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Edyta",
+       "family": "Bogucka",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniele",
+       "family": "Quercia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        11
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3844/ajessp.2010.365.370",
+     "title": [
+      "Study of the Permeability of Foam Conditioned Soils with Laboratory Tests"
+     ],
+     "author": [
+      {
+       "given": "Luca",
+       "family": "Borio",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniele",
+       "family": "Peila",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "American Journal of Environmental Sciences"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2010,
+        4,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2010,
+        4,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/mlsp62443.2025.11204255",
+     "title": [
+      "Input Conditioned Layer Dropping in Speech Foundation Models"
+     ],
+     "author": [
+      {
+       "given": "Abdul",
+       "family": "Hannan",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Daniele",
+       "family": "Falavigna",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Alessio",
+       "family": "Brutti",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 IEEE 35th International Workshop on Machine Learning for Signal Processing (MLSP)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        31
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        31
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.jlamp.2022.100799",
+     "title": [
+      "Processes against tests: On defining contextual equivalences"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-6346-3043",
+       "authenticated-orcid": false,
+       "given": "Clément",
+       "family": "Aubert",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniele",
+       "family": "Varacca",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of Logical and Algebraic Methods in Programming"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        11
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3390/ijerph191610032",
+     "title": [
+      "SANE (Easy Gait Analysis System): Towards an AI-Assisted Automatic Gait-Analysis"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-9319-7540",
+       "authenticated-orcid": false,
+       "given": "Dario",
+       "family": "Sipari",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6874-2508",
+       "authenticated-orcid": false,
+       "given": "Betsy D. M.",
+       "family": "Chaparro-Rico",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5602-1519",
+       "authenticated-orcid": false,
+       "given": "Daniele",
+       "family": "Cafolla",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal of Environmental Research and Public Health"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        8,
+        14
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        8,
+        14
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2510.26585": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2510.26585v2</id>\n    <title>Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems</title>\n    <updated>2026-03-02T05:41:00Z</updated>\n    <link href=\"https://arxiv.org/abs/2510.26585v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2510.26585v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>While Multi-Agent Systems (MAS) excel at complex tasks, their growing autonomy with operational complexity often leads to critical inefficiencies, such as excessive token consumption and failures arising from misinformation. Existing methods primarily focus on post-hoc failure attribution, lacking proactive, real-time interventions to enhance robustness and efficiency. To this end, we introduce SupervisorAgent, a lightweight and modular framework for runtime, adaptive supervision that operates without altering the base agent's architecture. Triggered by an LLM-free adaptive filter, SupervisorAgent intervenes at critical junctures to proactively correct errors, guide inefficient behaviors, and purify observations. On the challenging GAIA benchmark, SupervisorAgent reduces the token consumption of the Smolagent framework by an average of 29.68% without compromising its success rate. Extensive experiments across five additional benchmarks (math reasoning, code generation, and question answering) and various SoTA foundation models validate the broad applicability and robustness of our approach.</summary>\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-10-30T15:12:59Z</published>\n    <ns1:comment>Accepted to ICLR 2026. The code is available at https://github.com/LINs-lab/SupervisorAgent</ns1:comment>\n    <ns1:primary_category term=\"cs.MA\" />\n    <ns1:journal_ref>International Conference on Learning Representations (ICLR), 2026</ns1:journal_ref>\n    <author>\n      <name>Fulin Lin</name>\n    </author>\n    <author>\n      <name>Shaowen Chen</name>\n    </author>\n    <author>\n      <name>Ruishan Fang</name>\n    </author>\n    <author>\n      <name>Hongwei Wang</name>\n    </author>\n    <author>\n      <name>Tao Lin</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Stop+Wasting+Your+Tokens%3A+Towards+Efficient+Runtime+Multi-Agent+Systems&query.author=Fulin+Lin&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 85782,
+   "items": [
+    {
+     "DOI": "10.1109/cise.2009.5363101",
+     "title": [
+      "Coordination Decision System Based on Multi-Agent"
+     ],
+     "author": [
+      {
+       "given": "Shaohua",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Fulin",
+       "family": "Bian",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2009 International Conference on Computational Intelligence and Software Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2009,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2009,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/acc.2009.5160170",
+     "title": [
+      "Structural controllability of multi-agent systems"
+     ],
+     "author": [
+      {
+       "given": "Mohsen",
+       "family": "Zamani",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hai",
+       "family": "Lin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2009 American Control Conference"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2009
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2009
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1007/s13042-025-02816-5",
+     "type": "journal-article",
+     "title": [
+      "Towards efficient optimization of multi-agent social simulation via large language models"
+     ],
+     "author": [
+      {
+       "given": "Kun",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaoyan",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hao",
+       "family": "Peng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhe",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ye",
+       "family": "Tian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hao",
+       "family": "Jin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tuoyu",
+       "family": "Feng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hui",
+       "family": "Lin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        12
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Machine Learning and Cybernetics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4018/978-1-60566-144-5.ch001",
+     "title": [
+      "Designing Multi-Agent Systems from Logic Specifications"
+     ],
+     "subtitle": [
+      "A Case Study"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-1827-5507",
+       "authenticated-orcid": true,
+       "given": "Hong",
+       "family": "Lin",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Advances in Intelligent Information Technologies",
+      "Distributed Artificial Intelligence, Agent Technology, and Collaborative Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2009
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2009
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2011,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.2501/jar-51-3-484-498",
+     "type": "journal-article",
+     "title": [
+      "Stop Playing with Your Food"
+     ],
+     "author": [
+      {
+       "given": "Vincent",
+       "family": "Cicchirillo",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jhih-Syuan",
+       "family": "Lin",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2011,
+        9
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Advertising Research"
+     ],
+     "subtitle": [
+      "A Comparison of for-Profit and Non-Profit Food-Related Advergames"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2011,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/978-3-540-70945-9_6",
+     "title": [
+      "Designing Institutional Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Carles",
+       "family": "Sierra",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "John",
+       "family": "Thangarajah",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lin",
+       "family": "Padgham",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Michael",
+       "family": "Winikoff",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Agent-Oriented Software Engineering VII"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b86a195e70f27017c514fa0e5f80595f-Abstract-Conference.html": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n<title>Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems</title>\n<meta name=\"citation_title\" content=\"Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems\">\n<meta name=\"citation_author\" content=\"Lin, Fulin\">\n<meta name=\"citation_author\" content=\"chen, shaowen\">\n<meta name=\"citation_author\" content=\"Fang, Ruishan\">\n<meta name=\"citation_author\" content=\"Wang, Hongwei\">\n<meta name=\"citation_author\" content=\"Lin, Tao\">\n<meta name=\"citation_journal_title\" content=\"International Conference on Learning Representations\">\n<meta name=\"citation_volume\" content=\"2026\">\n<meta name=\"citation_firstpage\" content=\"113497\">\n<meta name=\"citation_lastpage\" content=\"113528\">\n<meta name=\"citation_pdf_url\" content=\"https://proceedings.iclr.cc/paper_files/paper/2026/file/b86a195e70f27017c514fa0e5f80595f-Paper-Conference.pdf\">\n<meta name=\"citation_publication_date\" content=\"2026-04-20\">\n<h1 class=\"paper-title\">Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems</h1>"
+ }
+}

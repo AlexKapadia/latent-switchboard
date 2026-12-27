@@ -1,0 +1,487 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2608.23023": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2608.23023v2</id>\n    <title>Most of the LLM Routing Gap Is Task Type</title>\n    <updated>2026-08-25T02:36:52Z</updated>\n    <link href=\"https://arxiv.org/abs/2608.23023v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2608.23023v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>An LLM router picks which model should answer each query. The appeal is that models fail on different questions. Whatever single model is best overall still gets some wrong, and another model in the pool gets many of those right. Getting that choice right every time is the ceiling, and a router is an attempt to approach it. However, recent work reports that routers do not get close. Across 21 routing methods on five benchmarks, sharply different designs land within a fraction of a point of each other, and all of them stay far below that ceiling. Learned routers often fail to beat simply always calling the strongest model. We ask what those missed questions have in common. We set fourteen models to answer all 294 questions, with 7 task types across 3 languages: Korean, English and Hindi. We ran the whole matrix twice, changing nothing, but 5.37% of the 4,116 model-question pairs came out scored differently anyway. Run-to-run movement like that is normal, and we argue that a small win does not show that routing did anything, ours or anyone else's. Counting an answer correct only when the model got it right in both runs, 29 questions on this matrix can be improved with routing. Every correct-answer count here is on that rule. Task type accounts for most of them: assigning each task type one model in advance, chosen once and never updated, improves 21 of the 29. Splitting each task type by language improves 2 more and leaves 6 of 294 unoptimized. That handful is what a learned router would have been built for, and it is smaller than the run-to-run movement above, which is a share of pairs rather than of questions. The static table we adopted answers 262 of 294 questions at \\$3.33 per run, against the best single model's 245 at \\$7.69. All of this is fitted and scored on the same 294 questions with no holdout.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-08-24T09:28:35Z</published>\n    <ns1:comment>21 pages, 2 figures, 12 tables</ns1:comment>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Janghoon Lee</name>\n      <ns1:affiliation>Redrob</ns1:affiliation>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Most+of+the+LLM+Routing+Gap+Is+Task+Type&query.author=Janghoon+Lee&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 42741,
+   "items": [
+    {
+     "DOI": "10.1109/access.2026.3755284",
+     "title": [
+      "LLM-Flax: LLM-Generated Rules and Object Guidance for Neuro-Symbolic Task Planning"
+     ],
+     "author": [
+      {
+       "given": "Seongmin",
+       "family": "Kim",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9336-5759",
+       "authenticated-orcid": false,
+       "given": "Daegyu",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Access"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tpami.2023.3261387",
+     "title": [
+      "Learning to Learn Task-Adaptive Hyperparameters for Few-Shot Learning"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-5702-4618",
+       "authenticated-orcid": false,
+       "given": "Sungyong",
+       "family": "Baik",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4731-3074",
+       "authenticated-orcid": false,
+       "given": "Myungsub",
+       "family": "Choi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0932-6213",
+       "authenticated-orcid": false,
+       "given": "Janghoon",
+       "family": "Choi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7777-9823",
+       "authenticated-orcid": false,
+       "given": "Heewon",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7210-1036",
+       "authenticated-orcid": false,
+       "given": "Kyoung Mu",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        3
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/2026.findings-emnlp.698",
+     "title": [
+      "InterventionBench: Can LLM Agents Adapt to Mid-task User Interventions?"
+     ],
+     "author": [
+      {
+       "given": "Jaehoon",
+       "family": "Lee",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Suyoung",
+       "family": "Bae",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jin-Seop",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "YunSeok",
+       "family": "Choi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jee-Hyong",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: EMNLP 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2024.emnlp-main.1036",
+     "title": [
+      "Instruction Matters: A Simple yet Effective Task Selection for Optimized Instruction Tuning of Specific Tasks"
+     ],
+     "author": [
+      {
+       "given": "Changho",
+       "family": "Lee",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Janghoon",
+       "family": "Han",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Seonghyeon",
+       "family": "Ye",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Stanley Jungkyu",
+       "family": "Choi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Honglak",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kyunghoon",
+       "family": "Bae",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/iccv48922.2021.00933",
+     "title": [
+      "Meta-Learning with Task-Adaptive Loss Function for Few-Shot Learning"
+     ],
+     "author": [
+      {
+       "given": "Sungyong",
+       "family": "Baik",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Janghoon",
+       "family": "Choi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Heewon",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dohee",
+       "family": "Cho",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jaesik",
+       "family": "Min",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kyoung Mu",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2021 IEEE/CVF International Conference on Computer Vision (ICCV)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        10
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.26434/chemrxiv-2025-zkn81",
+     "title": [
+      "Modular Large Language Model Agents for Multi-Task Computational Materials Science"
+     ],
+     "author": [
+      {
+       "given": "Akshat",
+       "family": "Chaudhari",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0000-0370-4212",
+       "authenticated-orcid": false,
+       "given": "Janghoon",
+       "family": "Ock",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2952-8576",
+       "authenticated-orcid": false,
+       "given": "Amir",
+       "family": "Barati Farimani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        29
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

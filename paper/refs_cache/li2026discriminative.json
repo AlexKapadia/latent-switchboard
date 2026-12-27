@@ -1,0 +1,775 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2609.02885": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2609.02885v1</id>\n    <title>Discriminative World Models for Web Agents</title>\n    <updated>2026-09-02T17:59:40Z</updated>\n    <link href=\"https://arxiv.org/abs/2609.02885v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2609.02885v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Recent web agents use world models for test-time action selection by sampling candidate actions, predicting the resulting web states, and ranking them with a ranker model or a Process Reward Model (PRM). These world models are typically trained via supervised next-state prediction to generate fixed representations like HTML or AXTree snapshots. However, this objective is misaligned with the downstream ranker, which relies on predicted states being discriminative across candidates to accurately score them. To address this, we introduce predicted-state matching, a training objective where the predicted representation must distinguish the true resulting state from those reached by alternative actions. We train these models using a branching web-agent dataset derived from WebArena Go-Browse trajectories, where every decision point contains multiple alternative actions and their resulting states. Experiments on our held-out predicted-state matching benchmark show that our approach outperforms world models trained with supervised next-state prediction. We further show that our approach improves PRM-style action ranking on WebPRMBench compared with action-only PRMs and PRMs augmented with supervised-next-state world models. Finally, on WebArena-Lite, using our world model for test-time action selection improves end-to-end task success. Our project page is available at: https://dhruvpendharkar.github.io/dwm/.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-09-02T17:59:40Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Kelvin Li</name>\n    </author>\n    <author>\n      <name>Dhruv Pendharkar</name>\n    </author>\n    <author>\n      <name>Anish Pahilajani</name>\n    </author>\n    <author>\n      <name>Chuyi Shang</name>\n    </author>\n    <author>\n      <name>Leon Oks</name>\n    </author>\n    <author>\n      <name>Leonid Karlinsky</name>\n    </author>\n    <author>\n      <name>Rogerio Feris</name>\n    </author>\n    <author>\n      <name>Trevor Darrell</name>\n    </author>\n    <author>\n      <name>Roei Herzig</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Discriminative+World+Models+for+Web+Agents&query.author=Kelvin+Li&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 77164,
+   "items": [
+    {
+     "DOI": "10.18653/2026.findings-emnlp.2401",
+     "title": [
+      "Discriminative World Models for Web Agents"
+     ],
+     "author": [
+      {
+       "given": "Kelvin",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dhruv",
+       "family": "Pendharkar",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Anish",
+       "family": "Pahilajani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chuyi",
+       "family": "Shang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Leon",
+       "family": "Oks",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Leonid",
+       "family": "Karlinsky",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rogerio",
+       "family": "Feris",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Trevor",
+       "family": "Darrell",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Roei",
+       "family": "Herzig",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: EMNLP 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        4,
+        25
+       ]
+      ]
+     },
+     "DOI": "10.1145/2876034.2893394",
+     "type": "proceedings-article",
+     "title": [
+      "Optimally Discriminative Choice Sets in Discrete Choice Models"
+     ],
+     "author": [
+      {
+       "given": "Igor",
+       "family": "Labutov",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Kelvin",
+       "family": "Luu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hod",
+       "family": "Lipson",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Christoph",
+       "family": "Studer",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2016,
+        4,
+        25
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the Third (2016) ACM Conference on Learning @ Scale"
+     ],
+     "subtitle": [
+      "Application to Data-Driven Test Design"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        4,
+        25
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        22
+       ]
+      ]
+     },
+     "DOI": "10.1145/3696410.3714842",
+     "type": "proceedings-article",
+     "title": [
+      "Large Language Models Empowered Personalized Web Agents"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0007-9857-6639",
+       "authenticated-orcid": false,
+       "given": "Hongru",
+       "family": "Cai",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-6932-4228",
+       "authenticated-orcid": false,
+       "given": "Yongqi",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5199-1428",
+       "authenticated-orcid": false,
+       "given": "Wenjie",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6776-2040",
+       "authenticated-orcid": false,
+       "given": "Fengbin",
+       "family": "Zhu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0217-2469",
+       "authenticated-orcid": false,
+       "given": "Xiaoyu",
+       "family": "Shen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7360-8864",
+       "authenticated-orcid": false,
+       "given": "Wenjie",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6097-7807",
+       "authenticated-orcid": false,
+       "given": "Tat-Seng",
+       "family": "Chua",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        22
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the ACM on Web Conference 2025"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        22
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        8,
+        13
+       ]
+      ]
+     },
+     "DOI": "10.1145/2939672.2939879",
+     "type": "proceedings-article",
+     "title": [
+      "Optimally Discriminative Choice Sets in Discrete Choice Models"
+     ],
+     "author": [
+      {
+       "given": "Igor",
+       "family": "Labutov",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Frans",
+       "family": "Schalekamp",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Kelvin",
+       "family": "Luu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hod",
+       "family": "Lipson",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Christoph",
+       "family": "Studer",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2016,
+        8,
+        13
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
+     ],
+     "subtitle": [
+      "Application to Data-Driven Test Design"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        8,
+        13
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.70539/jti.v3i1.71",
+     "title": [
+      "Sistem Absensi Berbasis Web dengan Swafoto Pada PT Gunung Selatan"
+     ],
+     "author": [
+      {
+       "family": "Kelvin Kelvin",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "family": "Kristia yuliawan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Jurnal Teknologi dan Informatika"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        28
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        8,
+        28
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/978-3-319-03731-8_56",
+     "title": [
+      "Auditory Context Recognition Combining Discriminative and Generative Models"
+     ],
+     "author": [
+      {
+       "given": "Feng",
+       "family": "Su",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Li",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Advances in Multimedia Information Processing – PCM 2013"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.18653/2026.findings-emnlp.2401": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      29
+     ]
+    ],
+    "date-time": "2026-10-29T17:34:00Z",
+    "timestamp": 1793295240560,
+    "version": "4.5.0"
+   },
+   "publisher-location": "Stroudsburg, PA, USA",
+   "reference-count": 0,
+   "publisher": "Association for Computational Linguistics",
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "DOI": "10.18653/2026.findings-emnlp.2401",
+   "type": "proceedings-article",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      29
+     ]
+    ],
+    "date-time": "2026-10-29T16:16:22Z",
+    "timestamp": 1793290582000
+   },
+   "page": "51596-51611",
+   "source": "Crossref",
+   "is-referenced-by-count": 0,
+   "title": [
+    "Discriminative World Models for Web Agents"
+   ],
+   "prefix": "10.18653",
+   "author": [
+    {
+     "given": "Kelvin",
+     "family": "Li",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Dhruv",
+     "family": "Pendharkar",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Anish",
+     "family": "Pahilajani",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Chuyi",
+     "family": "Shang",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Leon",
+     "family": "Oks",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Leonid",
+     "family": "Karlinsky",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Rogerio",
+     "family": "Feris",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Trevor",
+     "family": "Darrell",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Roei",
+     "family": "Herzig",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "1643",
+   "event": {
+    "name": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+    "location": "Budapest, Hungary",
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       10
+      ]
+     ]
+    },
+    "end": {
+     "date-parts": [
+      [
+       2026,
+       10
+      ]
+     ]
+    }
+   },
+   "container-title": [
+    "Findings of the Association for Computational Linguistics: EMNLP 2026"
+   ],
+   "original-title": [],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      29
+     ]
+    ],
+    "date-time": "2026-10-29T16:42:30Z",
+    "timestamp": 1793292150000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://aclanthology.org/2026.findings-emnlp.2401"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "references-count": 0,
+   "URL": "https://doi.org/10.18653/2026.findings-emnlp.2401",
+   "relation": {},
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "https://api.crossref.org/works/10.4121/uuid%3A270fd440-1057-4fb9-89a9-b699b47990f5": {
+  "status": "404",
+  "accessed": "2026-12-27",
+  "body": null
+ },
+ "https://api.datacite.org/dois/10.4121/uuid%3A270fd440-1057-4fb9-89a9-b699b47990f5": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "doi": "10.4121/uuid:270fd440-1057-4fb9-89a9-b699b47990f5",
+   "prefix": "10.4121",
+   "suffix": "uuid:270fd440-1057-4fb9-89a9-b699b47990f5",
+   "identifiers": [],
+   "alternateIdentifiers": [],
+   "creators": [
+    {
+     "name": "de Leoni, M. (Massimiliano)",
+     "nameType": "Personal",
+     "givenName": "M. (Massimiliano)",
+     "familyName": "de Leoni",
+     "nameIdentifiers": [
+      {
+       "nameIdentifier": "0000-0002-8447-5374",
+       "nameIdentifierScheme": "https://orcid.org/"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Mannhardt, Felix",
+     "nameType": "Personal",
+     "givenName": "Felix",
+     "familyName": "Mannhardt",
+     "nameIdentifiers": [
+      {
+       "nameIdentifier": "0000-0003-1733-777X",
+       "nameIdentifierScheme": "https://orcid.org/"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "Road Traffic Fine Management Process"
+    }
+   ],
+   "publisher": "Eindhoven University of Technology",
+   "container": {},
+   "publicationYear": 2015,
+   "subjects": [
+    {
+     "subject": "Transportation and Freight Services",
+     "subjectScheme": "Australian and New Zealand Standard Research Classification (ANZSRC), 2008",
+     "classificationCode": "1507"
+    },
+    {
+     "subject": "FOS: Economics and business",
+     "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+     "subjectScheme": "Fields of Science and Technology (FOS)"
+    },
+    {
+     "subject": "Business and Management",
+     "subjectScheme": "Australian and New Zealand Standard Research Classification (ANZSRC), 2008",
+     "classificationCode": "1503"
+    },
+    {
+     "subject": "000 Computer science, knowledge &amp; systems"
+    },
+    {
+     "subject": "IEEE Task Force on Process Mining"
+    },
+    {
+     "subject": "real life event logs"
+    },
+    {
+     "subject": "traffic enforcement"
+    },
+    {
+     "subject": "Time: 2000-01-01T00:00:00+01:00 to 2013-06-18T00:00:00+02:00"
+    }
+   ],
+   "contributors": [],
+   "dates": [
+    {
+     "date": "2015-02-10",
+     "dateType": "Issued"
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [
+    {
+     "relationType": "References",
+     "relatedIdentifier": "https://doi.org/10.1007/s00607-015-0441-1",
+     "relatedIdentifierType": "URL"
+    }
+   ],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [
+    "media types: application/x-gzip, application/zip, text/xml"
+   ],
+   "version": "1",
+   "rightsList": [
+    {
+     "rights": "4TU General Terms of Use",
+     "rightsUri": "https://doi.org/10.4121/resource:terms_of_use"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "Real-life event log of an information system managing road traffic fines.",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjQvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40MTIxL1VVSUQ6MjcwRkQ0NDAtMTA1Ny00RkI5LTg5QTktQjY5OUI0Nzk5MEY1PC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5NLiAoTWFzc2ltaWxpYW5vKSBkZSBMZW9uaTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+TS4gKE1hc3NpbWlsaWFubyk8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+ZGUgTGVvbmk8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDItODQ0Ny01Mzc0PC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5GZWxpeCBNYW5uaGFyZHQ8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkZlbGl4PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPk1hbm5oYXJkdDwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMy0xNzMzLTc3N1g8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5Sb2FkIFRyYWZmaWMgRmluZSBNYW5hZ2VtZW50IFByb2Nlc3M8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+RWluZGhvdmVuIFVuaXZlcnNpdHkgb2YgVGVjaG5vbG9neTwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAxNTwvcHVibGljYXRpb25ZZWFyPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iRGF0YXNldCI+RGF0YXNldDwvcmVzb3VyY2VUeXBlPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkF1c3RyYWxpYW4gYW5kIE5ldyBaZWFsYW5kIFN0YW5kYXJkIFJlc2VhcmNoIENsYXNzaWZpY2F0aW9uIChBTlpTUkMpLCAyMDA4IiBjbGFzc2lmaWNhdGlvbkNvZGU9IjE1MDciPlRyYW5zcG9ydGF0aW9uIGFuZCBGcmVpZ2h0IFNlcnZpY2VzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iQXVzdHJhbGlhbiBhbmQgTmV3IFplYWxhbmQgU3RhbmRhcmQgUmVzZWFyY2ggQ2xhc3NpZmljYXRpb24gKEFOWlNSQyksIDIwMDgiIGNsYXNzaWZpY2F0aW9uQ29kZT0iMTUwMyI+QnVzaW5lc3MgYW5kIE1hbmFnZW1lbnQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdD4wMDAgQ29tcHV0ZXIgc2NpZW5jZSwga25vd2xlZGdlICZhbXA7IHN5c3RlbXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5JRUVFIFRhc2sgRm9yY2Ugb24gUHJvY2VzcyBNaW5pbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5yZWFsIGxpZmUgZXZlbnQgbG9nczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnRyYWZmaWMgZW5mb3JjZW1lbnQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5UaW1lOiAyMDAwLTAxLTAxVDAwOjAwOjAwKzAxOjAwIHRvIDIwMTMtMDYtMThUMDA6MDA6MDArMDI6MDA8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iSXNzdWVkIj4yMDE1LTAyLTEwPC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IlVSTCIgcmVsYXRpb25UeXBlPSJSZWZlcmVuY2VzIj5odHRwczovL2RvaS5vcmcvMTAuMTAwNy9zMDA2MDctMDE1LTA0NDEtMTwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPGZvcm1hdHM+CiAgICA8Zm9ybWF0Pm1lZGlhIHR5cGVzOiBhcHBsaWNhdGlvbi94LWd6aXAsIGFwcGxpY2F0aW9uL3ppcCwgdGV4dC94bWw8L2Zvcm1hdD4KICA8L2Zvcm1hdHM+CiAgPHZlcnNpb24+MTwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2RvaS5vcmcvMTAuNDEyMS9yZXNvdXJjZTp0ZXJtc19vZl91c2UiPjRUVSBHZW5lcmFsIFRlcm1zIG9mIFVzZTwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPlJlYWwtbGlmZSBldmVudCBsb2cgb2YgYW4gaW5mb3JtYXRpb24gc3lzdGVtIG1hbmFnaW5nIHJvYWQgdHJhZmZpYyBmaW5lcy48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPg==",
+   "url": "https://data.4tu.nl/articles/_/12683249/1",
+   "contentUrl": null,
+   "metadataVersion": 11,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "mds",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 69,
+   "viewsOverTime": [
+    {
+     "yearMonth": "2025-03",
+     "total": 9
+    },
+    {
+     "yearMonth": "2025-03",
+     "total": 9
+    },
+    {
+     "yearMonth": "2025-05",
+     "total": 9
+    },
+    {
+     "yearMonth": "2025-07",
+     "total": 5
+    },
+    {
+     "yearMonth": "2025-09",
+     "total": 14
+    },
+    {
+     "yearMonth": "2025-10",
+     "total": 11
+    },
+    {
+     "yearMonth": "2026-01",
+     "total": 3
+    },
+    {
+     "yearMonth": "2026-05",
+     "total": 3
+    },
+    {
+     "yearMonth": "2026-07",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 2
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 3
+    }
+   ],
+   "downloadCount": 14,
+   "downloadsOverTime": [
+    {
+     "yearMonth": "2025-03",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-03",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-05",
+     "total": 1
+    },
+    {
+     "yearMonth": "2025-07",
+     "total": 0
+    },
+    {
+     "yearMonth": "2025-09",
+     "total": 6
+    },
+    {
+     "yearMonth": "2025-10",
+     "total": 4
+    },
+    {
+     "yearMonth": "2026-01",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-05",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-07",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 0
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 0
+    }
+   ],
+   "referenceCount": 1,
+   "citationCount": 20,
+   "citationsOverTime": [
+    {
+     "year": "2022",
+     "total": 5
+    },
+    {
+     "year": "2025",
+     "total": 2
+    },
+    {
+     "year": "2026",
+     "total": 13
+    }
+   ],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2015-02-13T09:51:32.000Z",
+   "registered": "2015-02-13T09:51:33.000Z",
+   "published": "2015",
+   "updated": "2025-06-01T01:38:22.000Z"
+  }
+ }
+}

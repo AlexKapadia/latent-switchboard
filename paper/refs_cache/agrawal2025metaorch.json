@@ -1,0 +1,806 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2505.02861": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2505.02861v2</id>\n    <title>Neural Orchestration for Multi-Agent Systems: A Deep Learning Framework for Optimal Agent Selection in Multi-Domain Task Environments</title>\n    <updated>2025-09-26T10:28:11Z</updated>\n    <link href=\"https://arxiv.org/abs/2505.02861v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2505.02861v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Multi-agent systems (MAS) are foundational in simulating complex real-world scenarios involving autonomous, interacting entities. However, traditional MAS architectures often suffer from rigid coordination mechanisms and difficulty adapting to dynamic tasks. We propose MetaOrch, a neural orchestration framework for optimal agent selection in multi-domain task environments. Our system implements a supervised learning approach that models task context, agent histories, and expected response quality to select the most appropriate agent for each task. A novel fuzzy evaluation module scores agent responses along completeness, relevance, and confidence dimensions, generating soft supervision labels for training the orchestrator. Unlike previous methods that hard-code agent-task mappings, MetaOrch dynamically predicts the most suitable agent while estimating selection confidence. Experiments in simulated environments with heterogeneous agents demonstrate that our approach achieves 86.3% selection accuracy, significantly outperforming baseline strategies including random selection and round-robin scheduling. The modular architecture emphasizes extensibility, allowing agents to be registered, updated, and queried independently. Results suggest that neural orchestration offers a powerful approach to enhancing the autonomy, interpretability, and adaptability of multi-agent systems across diverse task domains.</summary>\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.NE\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-05-03T02:58:25Z</published>\n    <ns1:comment>Accepted for Publication at PReMI 2025 - 11th International Conference on Pattern Recognition and Machine Intelligence</ns1:comment>\n    <ns1:primary_category term=\"cs.MA\" />\n    <ns1:journal_ref>In: Proceedings of the International Conference on Pattern Recognition and Machine Intelligence (PReMI), Springer-LNCS, 2025</ns1:journal_ref>\n    <author>\n      <name>Kushagra Agrawal</name>\n    </author>\n    <author>\n      <name>Nisharg Nargund</name>\n    </author>\n    <ns1:doi>10.1007/978-3-032-18477-1_55</ns1:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.1007/978-3-032-18477-1_55\" title=\"doi\" />\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Neural+Orchestration+for+Multi-Agent+Systems%3A+A+Deep+Learning+Framework+for+Optimal+Agent+Selection+in+Multi-Domain+Task+Environments&query.author=Kushagra+Agrawal&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 7011,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-18477-1_55",
+     "type": "book-chapter",
+     "title": [
+      "Neural Orchestration for Multi-agent Systems: A Deep Learning Framework for Optimal Agent Selection in Multi-domain Task Environments"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-7753-175X",
+       "authenticated-orcid": false,
+       "given": "Kushagra",
+       "family": "Agrawal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0007-2046-4864",
+       "authenticated-orcid": false,
+       "given": "Nisharg",
+       "family": "Nargund",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        17
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Pattern Recognition and Machine Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.65109/kpir5937",
+     "title": [
+      "Risk Averse Reinforcement Learning for Mixed Multi-agent Environments"
+     ],
+     "author": [
+      {
+       "given": "D. Sai Koti",
+       "family": "Reddy",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Amrita",
+       "family": "Saha",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Srikanth G.",
+       "family": "Tamilselvam",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Priyanka",
+       "family": "Agrawal",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Pankaj",
+       "family": "Dayama",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "International Joint Conference on Autonomous Agents and Multiagent Systems",
+      "Proceedings of the Third International Joint Conference on Autonomous Agents and Multiagent Systems - Volume 1"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        5,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        5,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2026.acl-industry.29",
+     "title": [
+      "Agent-Ops: A Multi-Agent Orchestration Framework for End-to-End SOP Automation in E-Commerce Operations"
+     ],
+     "author": [
+      {
+       "given": "Apoorva",
+       "family": "Singh",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sanjay",
+       "family": "Agrawal",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sayanta",
+       "family": "Adhikari",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vinayak S",
+       "family": "Puranik",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shivam",
+       "family": "Tiwari",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dheeraj",
+       "family": "Assudani",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 6: Industry Track)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-981-16-3675-2_12",
+     "type": "book-chapter",
+     "title": [
+      "Advancements in Healthcare: Multi-Agent Based Intelligent Sensor Approach"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-0950-6043",
+       "authenticated-orcid": false,
+       "given": "Kushagra Singh",
+       "family": "Bisen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        10,
+        9
+       ]
+      ]
+     },
+     "container-title": [
+      "Smart Innovation, Systems and Technologies",
+      "Ubiquitous Intelligent Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        10,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.58532/nbennurv6b3568c13",
+     "type": "book-chapter",
+     "title": [
+      "TWINAGENTBENCH: MULTI-AGENT INTELLIGENCE FOR ENERGY SYSTEMS"
+     ],
+     "author": [
+      {
+       "given": "Rakesh Kumar",
+       "family": "Agrawal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Wasim Mohammed Amin",
+       "family": "Tambe",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nihar",
+       "family": "Karra",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "IIP Series",
+      "ENERGY INTELLIGENCE WITH AI BUILDING REPRODUCIBLE, SECURE, AND AUTONOMOUS ENERGY SYSTEMS"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        8
+       ]
+      ]
+     },
+     "DOI": "10.1017/pds.2021.17",
+     "type": "journal-article",
+     "title": [
+      "A MULTI-AGENT REINFORCEMENT LEARNING FRAMEWORK FOR INTELLIGENT MANUFACTURING WITH AUTONOMOUS MOBILE ROBOTS"
+     ],
+     "author": [
+      {
+       "given": "Akash",
+       "family": "Agrawal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sung Jun",
+       "family": "Won",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tushar",
+       "family": "Sharma",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mayuri",
+       "family": "Deshpande",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christopher",
+       "family": "McComb",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        7,
+        27
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the Design Society"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        7,
+        27
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.1007/978-3-032-18477-1_55": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      16
+     ]
+    ],
+    "date-time": "2026-11-16T14:13:27Z",
+    "timestamp": 1794838407859,
+    "version": "4.9.1"
+   },
+   "publisher-location": "Cham",
+   "reference-count": 16,
+   "publisher": "Springer Nature Switzerland",
+   "isbn-type": [
+    {
+     "value": "9783032184764",
+     "type": "print"
+    },
+    {
+     "value": "9783032184771",
+     "type": "electronic"
+    }
+   ],
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        1
+       ]
+      ],
+      "date-time": "2026-01-01T00:00:00Z",
+      "timestamp": 1767225600000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        1
+       ]
+      ],
+      "date-time": "2026-01-01T00:00:00Z",
+      "timestamp": 1767225600000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "link.springer.com"
+    ],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "DOI": "10.1007/978-3-032-18477-1_55",
+   "type": "book-chapter",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      4,
+      16
+     ]
+    ],
+    "date-time": "2026-04-16T17:11:23Z",
+    "timestamp": 1776359483000
+   },
+   "page": "513-521",
+   "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 1,
+   "title": [
+    "Neural Orchestration for Multi-agent Systems: A Deep Learning Framework for Optimal Agent Selection in Multi-domain Task Environments"
+   ],
+   "prefix": "10.1007",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0006-7753-175X",
+     "authenticated-orcid": false,
+     "given": "Kushagra",
+     "family": "Agrawal",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0007-2046-4864",
+     "authenticated-orcid": false,
+     "given": "Nisharg",
+     "family": "Nargund",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "297",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      4,
+      17
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Pattern Recognition and Machine Intelligence"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://link.springer.com/content/pdf/10.1007/978-3-032-18477-1_55",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      4,
+      16
+     ]
+    ],
+    "date-time": "2026-04-16T17:11:27Z",
+    "timestamp": 1776359487000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://link.springer.com/10.1007/978-3-032-18477-1_55"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "ISBN": [
+    "9783032184764",
+    "9783032184771"
+   ],
+   "references-count": 16,
+   "URL": "https://doi.org/10.1007/978-3-032-18477-1_55",
+   "relation": {
+    "is-part-of": [
+     {
+      "id-type": "doi",
+      "id": "https://doi.org/10.1007/978-3-032-18477-1",
+      "asserted-by": "object"
+     }
+    ]
+   },
+   "ISSN": [
+    "0302-9743",
+    "1611-3349"
+   ],
+   "issn-type": [
+    {
+     "value": "0302-9743",
+     "type": "print"
+    },
+    {
+     "value": "1611-3349",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "17 April 2026",
+     "order": 1,
+     "name": "first_online",
+     "label": "First Online",
+     "group": {
+      "name": "ChapterHistory",
+      "label": "Chapter History"
+     }
+    },
+    {
+     "value": "PReMI",
+     "order": 1,
+     "name": "conference_acronym",
+     "label": "Conference Acronym",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "International Conference on Pattern Recognition and Machine Intelligence",
+     "order": 2,
+     "name": "conference_name",
+     "label": "Conference Name",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Delhi",
+     "order": 3,
+     "name": "conference_city",
+     "label": "Conference City",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "India",
+     "order": 4,
+     "name": "conference_country",
+     "label": "Conference Country",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "2025",
+     "order": 5,
+     "name": "conference_year",
+     "label": "Conference Year",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "11 December 2025",
+     "order": 7,
+     "name": "conference_start_date",
+     "label": "Conference Start Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "14 December 2025",
+     "order": 8,
+     "name": "conference_end_date",
+     "label": "Conference End Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "11",
+     "order": 9,
+     "name": "conference_number",
+     "label": "Conference Number",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "premi2025",
+     "order": 10,
+     "name": "conference_id",
+     "label": "Conference ID",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "https://premi25-git-dev-ashirbad97s-projects.vercel.app/",
+     "order": 11,
+     "name": "conference_url",
+     "label": "Conference URL",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    }
+   ]
+  }
+ }
+}

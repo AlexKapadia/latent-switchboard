@@ -1,0 +1,488 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2608.00030": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2608.00030v1</id>\n    <title>SLMs as Multi-Agent Routers: A Progressive SFT and Reinforcement Learning Approach</title>\n    <updated>2026-07-15T11:11:39Z</updated>\n    <link href=\"https://arxiv.org/abs/2608.00030v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2608.00030v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Specialised retrieval agents typically surface higher quality results than general-purpose search, but selecting the optimal agent for a given query remains an open problem. Current approaches route queries based on inferred topic or intent, however intent-based selection is fundamentally limited: it does not incorporate signal from retrieved content, and cannot detect when a topically aligned agent produces low-relevance results. We address this by training a small language model via supervised fine-tuning followed by reinforcement learning to jointly perform agent selection and structured parameter generation for downstream tool calls, using a hierarchical reward function grounded in retrieval relevance along with query-agent topic alignment. This enables the model to learn task-dependent agent suitability from retrieval performance: which agents reliably yield high-relevance results for which query distributions, and when to redirect queries away from specialised agents despite surface-level topical overlap. On a targeted subset of such agent-query mismatches, the trained model achieves an NDCG@10 of 0.918 compared to 0.539 and 0.490 for two LLM baselines (Amazon Nova Lite and Claude Haiku 4.5) that route on intent alone. Overall, it achieves a mean NDCG@10 of 0.771 (+0.177 over Nova Lite, +0.219 over Haiku) with a mean selection latency of 120.1ms, an 82.4% reduction over Nova Lite.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-07-15T11:11:39Z</published>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Gayathri V Kondapalli</name>\n    </author>\n    <author>\n      <name>Alexander Ng</name>\n    </author>\n    <author>\n      <name>Hirsh Pithadia</name>\n    </author>\n    <author>\n      <name>Rahul Monish</name>\n    </author>\n    <author>\n      <name>Harvey Yorke</name>\n    </author>\n    <author>\n      <name>Amir Kayhani</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=SLMs+as+Multi-Agent+Routers%3A+A+Progressive+SFT+and+Reinforcement+Learning+Approach&query.author=Gayathri+V+Kondapalli&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 1561,
+   "items": [
+    {
+     "DOI": "10.1201/9781003675242-13",
+     "title": [
+      "Wind turbine control using multi-agent reinforcement learning"
+     ],
+     "author": [
+      {
+       "given": "S.",
+       "family": "Srilatha",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vamsika",
+       "family": "Gayathri",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sankala",
+       "family": "Varalakshmi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Karisha",
+       "family": "Mounikai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "V.",
+       "family": "Kavitha",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Multi-Disciplinary Research and Sustainable Development"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1049/icp.2025.2728",
+     "title": [
+      "UAV-assisted beamforming optimization through multi-agent reinforcement learning"
+     ],
+     "author": [
+      {
+       "given": "V. V. Jaya Rama",
+       "family": "Krishnaiah",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Kondapalli",
+       "family": "Tejaswi",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jidugu",
+       "family": "Mounika",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Manikonda Srinivasa Sesha",
+       "family": "Sai",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sarala",
+       "family": "Patchala",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Guru Kesava Dasu",
+       "family": "Gopisetty",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IET Conference Proceedings"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1007/s10579-025-09830-7",
+     "type": "journal-article",
+     "title": [
+      "Detoxifying language model outputs: combining multi-agent debates and reinforcement learning for improved summarization"
+     ],
+     "author": [
+      {
+       "given": "G. Bharathi",
+       "family": "Mohan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "M.",
+       "family": "Gayathri",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "R. Prasanna",
+       "family": "Kumar",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        29
+       ]
+      ]
+     },
+     "container-title": [
+      "Language Resources and Evaluation"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        29
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/icc59461.2026.11587414",
+     "title": [
+      "Multi-Agent Hierarchical Reinforcement Learning for Remote IoT in the Space-Edge Cloud"
+     ],
+     "author": [
+      {
+       "given": "Swapnil Sadashiv",
+       "family": "Shinde",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniele",
+       "family": "Tarchi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gayathri",
+       "family": "Guruvayoorappan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tomaso",
+       "family": "De Cola",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "ICC 2026 - IEEE International Conference on Communications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        24
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        24
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        7,
+        5
+       ]
+      ]
+     },
+     "DOI": "10.1145/3610419.3610499",
+     "type": "proceedings-article",
+     "title": [
+      "On Mobile-Agent-based Swarm Reinforcement Learning in a Heterogeneous Robotic Network"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0001-3237-3878",
+       "authenticated-orcid": false,
+       "given": "Gayathri",
+       "family": "Rangu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5246-286X",
+       "authenticated-orcid": false,
+       "given": "Shivashankar B.",
+       "family": "Nair",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        11,
+        2
+       ]
+      ]
+     },
+     "container-title": [
+      "Advances In Robotics - 6th International Conference of The Robotics Society"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        7,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.32604/iasc.2026.090681",
+     "type": "journal-article",
+     "title": [
+      "Vector-Constrained Multi-Agent Reinforcement Learning for String-Stable and Energy-Aware Vehicle Platooning in Connected Traffic"
+     ],
+     "author": [
+      {
+       "given": "P. V.",
+       "family": "Ganesan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "S.",
+       "family": "Hemanth",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gayathri",
+       "family": "M",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Muthulakshmi",
+       "family": "M",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "container-title": [
+      "Intelligent Automation &amp; Soft Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

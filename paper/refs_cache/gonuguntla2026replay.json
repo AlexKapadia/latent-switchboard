@@ -1,0 +1,292 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2608.08239": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2608.08239v1</id>\n    <title>The Replay Gap: Static Evaluation of Model Switching in LLM Agents Scores the Wrong World</title>\n    <updated>2026-08-08T17:07:11Z</updated>\n    <link href=\"https://arxiv.org/abs/2608.08239v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2608.08239v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>LLM routers promise efficiency by matching each request to the cheapest adequate model, and are increasingly applied per step inside multi-step agents. Yet agentic routers are evaluated like single-turn routers: by replaying logged trajectories and substituting another model's recorded outputs, assuming the rest of the trajectory is unaffected. We test this assumption with branching rollouts: we fork live SWE-bench agent trajectories at controlled points, rebuild the environment, continue each fork with a different model, and compare against same-model control forks that isolate sampling and replay noise. Across six paired runs (~900 rollouts), swaps exceed their matched control floors by +0.25 to +0.66 normalized edit distance (multiplicity-corrected CIs exclude zero), rewriting 61-94% of post-fork actions; 74-77% of early swaps diverge at the first post-fork action, versus 6-35% of controls, leaving only 3% of replayed states valid. Divergence decreases with fork depth in both directions. All five outcome flips we observe occur in swap arms, upgrades rescuing unsolved instances and a downgrade losing the sole solve, and zero occur across 359 control forks. Scoring these same swaps with a log-stitching replay evaluator, replay mispredicts every success-relevant outcome call and predicts patches with 0.00-0.11 similarity to reality. Auditing the noise floor, temperature-0 \"determinism\" is configuration-dependent: FP8-served controls diverge on over 90% of forks while AWQ-served ones remain near-identical; and under tight budgets the stronger model more often exhausts its steps without submitting. Replay-based benchmarks score the wrong world for agentic routing; we release our harness and all trajectories.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-08-08T17:07:11Z</published>\n    <ns1:comment>8 pages, 3 figures. Accepted at the Conference on Language Modeling 2026. Code: https://github.com/AshrithaG/replay-gap Data: https://huggingface.co/datasets/ashritha0907/replay-gap-trajectories</ns1:comment>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Ashritha Gonuguntla</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=The+Replay+Gap%3A+Static+Evaluation+of+Model+Switching+in+LLM+Agents+Scores+the+Wrong+World&query.author=Ashritha+Gonuguntla&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 53,
+   "items": [
+    {
+     "DOI": "10.26634/jce.7.1.10375",
+     "title": [
+      "Modeling Of Pedestrian Gap In Perspective Of Land Use Pattern At Midblock Location In Urban Cities"
+     ],
+     "author": [
+      {
+       "given": "K.",
+       "family": "Ashritha",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "i-manager's Journal on Civil Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1007/s40030-018-0277-8",
+     "type": "journal-article",
+     "title": [
+      "Development of Model for Pedestrian Gap Based on Land Use Pattern at Midblock Location and Estimation of Delay at Intersections"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-6909-1823",
+       "authenticated-orcid": false,
+       "given": "Adepu",
+       "family": "Ramesh",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Kilari",
+       "family": "Ashritha",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Molugaram",
+       "family": "Kumar",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2018,
+        4,
+        20
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of The Institution of Engineers (India): Series A"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        4,
+        20
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.20849/abr.v2i2.161",
+     "title": [
+      "Evaluation of New Zealand’s Trade and Direct Investment Intensities with Major Trading Partners"
+     ],
+     "author": [
+      {
+       "family": "Satya Gonuguntla",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Asian Business Research"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        6,
+        23
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2017,
+        6,
+        23
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/emcsi.2018.8495332",
+     "title": [
+      "Mitigation of High-Frequency CM Conducted EMI in Offline Switching Power Supplies"
+     ],
+     "author": [
+      {
+       "given": "M",
+       "family": "Ashritha",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "M L",
+       "family": "Sudheer",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2018 IEEE Symposium on Electromagnetic Compatibility, Signal Integrity and Power Integrity (EMC, SI &amp; PI)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.22214/ijraset.2020.31165",
+     "title": [
+      "Model for Decipherment of Braille Script and Speech Generation"
+     ],
+     "author": [
+      {
+       "given": "Ashritha R",
+       "family": "Murthy",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal for Research in Applied Science and Engineering Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        8,
+        31
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        8,
+        31
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-9776033/v1",
+     "title": [
+      "A Strain-Activated Anisotropic Regularization Model for Incompressible Flow"
+     ],
+     "author": [
+      {
+       "given": "Srinivasa Rao",
+       "family": "Gonuguntla",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        22
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

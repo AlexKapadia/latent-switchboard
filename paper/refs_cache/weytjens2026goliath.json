@@ -1,0 +1,740 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2606.15868": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2606.15868v1</id>\n    <title>David vs. Goliath in Next Activity Prediction: Argmax vs. LSTM, Transformer, and LLM</title>\n    <updated>2026-06-14T15:40:21Z</updated>\n    <link href=\"https://arxiv.org/abs/2606.15868v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2606.15868v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Next activity prediction (NAP) is a cornerstone of predictive process monitoring (PPM), enabling organizations to move from retrospective analysis to proactive process steering. The PPM field has progressed from classical machine learning through deep learning architectures such as LSTMs and Transformers to large language models (LLMs). Despite growing model complexity, no benchmark jointly compares LLMs, Transformers, LSTMs, and simple baselines in a direct sequence modeling setting for NAP. In this paper, we fill this gap with a systematic benchmark. We compare vocabulary-adapted LLMs, Transformers trained from scratch, LLM-distilled Transformers, and LSTMs against a simple counting-based argmax baseline across seven real-life event logs. Our results tell a David vs. Goliath story: pretraining confers no consistent improvement over training from scratch, model size shows little effect on performance, and on most datasets the argmax baseline matches or approaches the performance of billion-parameter LLMs.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-06-14T15:40:21Z</published>\n    <ns1:comment>Accepted for 24th International Conference on Business Process Management (2026) Forum</ns1:comment>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Hans Weytjens</name>\n    </author>\n    <author>\n      <name>Ingo Weber</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=David+vs.+Goliath+in+Next+Activity+Prediction%3A+Argmax+vs.+LSTM%2C+Transformer%2C+and+LLM&query.author=Hans+Weytjens&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 8094,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-37877-4_19",
+     "type": "book-chapter",
+     "title": [
+      "David vs. Goliath in Next Activity Prediction: Argmax vs. LSTM, Transformer, and LLM"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-4985-0367",
+       "authenticated-orcid": false,
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4833-5921",
+       "authenticated-orcid": false,
+       "given": "Ingo",
+       "family": "Weber",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Forum"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2020
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-030-66498-5_24",
+     "type": "book-chapter",
+     "title": [
+      "Process Outcome Prediction: CNN vs. LSTM (with Attention)"
+     ],
+     "author": [
+      {
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jochen",
+       "family": "De Weerdt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        1,
+        19
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1007/s12496-014-0133-6",
+     "type": "journal-article",
+     "title": [
+      "David en goliath"
+     ],
+     "author": [
+      {
+       "given": "Hans",
+       "family": "van Pelt",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2014,
+        12,
+        23
+       ]
+      ]
+     },
+     "container-title": [
+      "Tandartspraktijk"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-50974-2_19",
+     "type": "book-chapter",
+     "title": [
+      "Timed Process Interventions: Causal Inference vs. Reinforcement Learning"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-4985-0367",
+       "authenticated-orcid": false,
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8438-0535",
+       "authenticated-orcid": false,
+       "given": "Wouter",
+       "family": "Verbeke",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6151-0504",
+       "authenticated-orcid": false,
+       "given": "Jochen",
+       "family": "De Weerdt",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        1,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        6
+       ]
+      ]
+     },
+     "DOI": "10.1007/s10660-019-09362-7",
+     "type": "journal-article",
+     "title": [
+      "Cash flow prediction: MLP and LSTM compared to ARIMA and Prophet"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-4985-0367",
+       "authenticated-orcid": false,
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Enrico",
+       "family": "Lohmann",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Martin",
+       "family": "Kleinsteuber",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        7,
+        19
+       ]
+      ]
+     },
+     "container-title": [
+      "Electronic Commerce Research"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        7,
+        19
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-13426-4_24",
+     "type": "book-chapter",
+     "title": [
+      "On LLM–Assisted Generation of Smart Contracts from Business Processes"
+     ],
+     "author": [
+      {
+       "given": "Fabian",
+       "family": "Stiehle",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hans",
+       "family": "Weytjens",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ingo",
+       "family": "Weber",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.1007/978-3-032-37877-4_19": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      16
+     ]
+    ],
+    "date-time": "2026-11-16T18:18:38Z",
+    "timestamp": 1794853118997,
+    "version": "4.9.1"
+   },
+   "publisher-location": "Cham",
+   "reference-count": 28,
+   "publisher": "Springer Nature Switzerland",
+   "isbn-type": [
+    {
+     "value": "9783032378767",
+     "type": "print"
+    },
+    {
+     "value": "9783032378774",
+     "type": "electronic"
+    }
+   ],
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        21
+       ]
+      ],
+      "date-time": "2026-09-21T00:00:00Z",
+      "timestamp": 1789948800000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        21
+       ]
+      ],
+      "date-time": "2026-09-21T00:00:00Z",
+      "timestamp": 1789948800000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "link.springer.com"
+    ],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2027
+     ]
+    ]
+   },
+   "DOI": "10.1007/978-3-032-37877-4_19",
+   "type": "book-chapter",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      20
+     ]
+    ],
+    "date-time": "2026-09-20T11:01:04Z",
+    "timestamp": 1789902064000
+   },
+   "page": "324-341",
+   "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 0,
+   "title": [
+    "David vs. Goliath in Next Activity Prediction: Argmax vs. LSTM, Transformer, and LLM"
+   ],
+   "prefix": "10.1007",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-4985-0367",
+     "authenticated-orcid": false,
+     "given": "Hans",
+     "family": "Weytjens",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4833-5921",
+     "authenticated-orcid": false,
+     "given": "Ingo",
+     "family": "Weber",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "297",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      21
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Business Information Processing",
+    "Business Process Management Forum"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://link.springer.com/content/pdf/10.1007/978-3-032-37877-4_19",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      20
+     ]
+    ],
+    "date-time": "2026-09-20T11:01:09Z",
+    "timestamp": 1789902069000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://link.springer.com/10.1007/978-3-032-37877-4_19"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      21
+     ]
+    ]
+   },
+   "ISBN": [
+    "9783032378767",
+    "9783032378774"
+   ],
+   "references-count": 28,
+   "URL": "https://doi.org/10.1007/978-3-032-37877-4_19",
+   "relation": {
+    "is-part-of": [
+     {
+      "id-type": "doi",
+      "id": "https://doi.org/10.1007/978-3-032-37877-4",
+      "asserted-by": "object"
+     }
+    ]
+   },
+   "ISSN": [
+    "1865-1348",
+    "1865-1356"
+   ],
+   "issn-type": [
+    {
+     "value": "1865-1348",
+     "type": "print"
+    },
+    {
+     "value": "1865-1356",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      21
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "21 September 2026",
+     "order": 1,
+     "name": "first_online",
+     "label": "First Online",
+     "group": {
+      "name": "ChapterHistory",
+      "label": "Chapter History"
+     }
+    },
+    {
+     "value": "BPM",
+     "order": 1,
+     "name": "conference_acronym",
+     "label": "Conference Acronym",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "International Conference on Business Process Management",
+     "order": 2,
+     "name": "conference_name",
+     "label": "Conference Name",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Toronto, ON",
+     "order": 3,
+     "name": "conference_city",
+     "label": "Conference City",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "Canada",
+     "order": 4,
+     "name": "conference_country",
+     "label": "Conference Country",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "2026",
+     "order": 5,
+     "name": "conference_year",
+     "label": "Conference Year",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "27 September 2026",
+     "order": 7,
+     "name": "conference_start_date",
+     "label": "Conference Start Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "2 October 2026",
+     "order": 8,
+     "name": "conference_end_date",
+     "label": "Conference End Date",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "24",
+     "order": 9,
+     "name": "conference_number",
+     "label": "Conference Number",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "bpm2026",
+     "order": 10,
+     "name": "conference_id",
+     "label": "Conference ID",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    },
+    {
+     "value": "https://www.yorku.ca/events/bpm2026/",
+     "order": 11,
+     "name": "conference_url",
+     "label": "Conference URL",
+     "group": {
+      "name": "ConferenceInfo",
+      "label": "Conference Information"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2605.07395": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2605.07395v2</id>\n    <title>Unsolvability Ceiling in Multi-LLM Routing: An Empirical Study of Evaluation Artifacts</title>\n    <updated>2026-11-22T20:34:10Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.07395v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2605.07395v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Efficient routing across multiple LLMs enables cost-quality tradeoffs by directing queries to the cheapest capable model. Prior work attributes routing headroom to an \"unsolvability ceiling\", queries no model in the pool can solve. We present a large-scale study of multi-tier LLM routing with 206,000 query-model pairs across six benchmarks (MMLU, MedQA, HumanEval, MBPP, Alpaca, ShareGPT) using the Gemma 4 and Llama 3.1 families. Evaluating with both LLM-as-a-judge and exact-match metrics, we show that a substantial portion of reported unsolvability stems from evaluation artifacts: (i) systematic judge biases favoring verbosity over correctness, (ii) truncation under fixed generation budgets, and (iii) output format mismatches. Through dual-judge validation and exact-match grounding, we reduce measured unsolvability across tasks. We introduce a decomposition framework attributing failures to these artifacts, revealing consistent patterns across domains and model families. These artifacts also distort router training signals: standard routers collapse to majority-class prediction (~79% smallest-tier optimal), confirmed via random-feature and shuffled-label controls, incurring a 13-17 percentage point opportunity cost. We provide actionable recommendations including dual-judge validation, exact-match anchoring, and cost-sensitive objectives. Our findings suggest existing routing headroom estimates are substantially inflated, underscoring the need for reliable evaluation protocols in multi-LLM systems.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-05-08T07:49:24Z</published>\n    <ns1:comment>12 pages, 14 tables</ns1:comment>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Saloni Garg</name>\n    </author>\n    <author>\n      <name>Amit Sagtani</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Unsolvability+Ceiling+in+Multi-LLM+Routing%3A+An+Empirical+Study+of+Evaluation+Artifacts&query.author=Saloni+Garg&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 9471,
+   "items": [
+    {
+     "DOI": "10.51976/jfsa.612307",
+     "title": [
+      "Routing Protocols in MANET: Comparative Analysis and Performance Evaluation"
+     ],
+     "author": [
+      {
+       "given": "Saloni",
+       "family": "Bansal",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of Futuristic Sciences and Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        7,
+        14
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        7,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        3,
+        31
+       ]
+      ]
+     },
+     "DOI": "10.52711/0974-360x.2024.00174",
+     "type": "journal-article",
+     "title": [
+      "Pharmacognostic and Antimicrobial Evaluation of leaves of Nyctanthes arbour-tristis"
+     ],
+     "author": [
+      {
+       "given": "Kiran, Saloni",
+       "family": "Kakkar",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Vandana",
+       "family": "Garg",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        3,
+        31
+       ]
+      ]
+     },
+     "container-title": [
+      "Research Journal of Pharmacy and Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        3,
+        31
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.5120/13035-0106",
+     "title": [
+      "A Comprehensive Study of DYMO Routing Protocol"
+     ],
+     "author": [
+      {
+       "given": "Saloni",
+       "family": "Sharma",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Anuj",
+       "family": "Kumar Gupta",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "International Journal of Computer Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2013,
+        7,
+        26
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2013,
+        7,
+        26
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-57978-3_18",
+     "type": "book-chapter",
+     "title": [
+      "Empirical Evaluation of Synthetic Data Created by Generative Models via Attribute Inference Attack"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-4896-7849",
+       "authenticated-orcid": false,
+       "given": "Saloni",
+       "family": "Kwatra",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0368-8037",
+       "authenticated-orcid": false,
+       "given": "Vicenç",
+       "family": "Torra",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        4,
+        23
+       ]
+      ]
+     },
+     "container-title": [
+      "IFIP Advances in Information and Communication Technology",
+      "Privacy and Identity Management. Sharing in a Digital World"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/mosicom59118.2023.10458838",
+     "title": [
+      "Performance Analysis of UAV Assisted Dual-Hop Multi-user Uplink NOMA System"
+     ],
+     "author": [
+      {
+       "given": "Prerna",
+       "family": "Sahariya",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Akash",
+       "family": "Gupta",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Parul",
+       "family": "Garg",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Saloni",
+       "family": "Das",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2023 International Conference on Modeling, Simulation &amp;amp; Intelligent Computing (MoSICom)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        12,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        12,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/2026.emnlp-industry.82",
+     "title": [
+      "HyDRA: Hybrid Dynamic Routing Architecture for Heterogeneous LLM Pools"
+     ],
+     "author": [
+      {
+       "given": "Aashna",
+       "family": "Garg",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Siddharth Singha",
+       "family": "Roy",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shengyu",
+       "family": "Fu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Federico",
+       "family": "Brancasi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jinu",
+       "family": "Jang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Giuseppe",
+       "family": "Cianci",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

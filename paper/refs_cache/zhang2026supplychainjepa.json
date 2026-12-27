@@ -1,0 +1,498 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2611.40608": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2611.40608v1</id>\n    <title>SupplyChain-JEPA: Pretraining a Predictive World Model for Supply Chain Operations</title>\n    <updated>2026-11-30T07:33:20Z</updated>\n    <link href=\"https://arxiv.org/abs/2611.40608v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2611.40608v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Supply chain decisions depend on operating conditions that records show in part. Stockouts censor demand, tracking reports arrive late, and order logs record the plan that was executed. Within a specific application, recovering the missing information is costly, and logs do not contain the outcomes of actions that were not taken. Other processes and simulators often record what a specific application hides. Combining these sources calls for one model. We propose SupplyChain-JEPA, a predictive world model pretrained on operational datasets and simulators. A common record format, which uses concepts from operations management, stores each value with its observation status and the time it became available. Following the joint-embedding predictive architecture, the State component learns to predict withheld current and future information under masks that follow real information gaps. The Dynamics component learns from paired simulator branches how the state changes under a candidate order. We apply our trained SupplyChain-JEPA model to three decisions: demand recovery under stockouts, early ranking of shipment risk, and replenishment-plan choice. Pretraining excludes the data of these decisions. On each decision, our system performs better than a conventional baseline.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"math.OC\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-11-30T07:33:20Z</published>\n    <ns1:comment>6 pages, 2 figures, 3 tables. Code: https://github.com/htizhang/SupplyChain-JEPA. Model weights: https://huggingface.co/htizhang/SupplyChain-JEPA</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Haoting Zhang</name>\n    </author>\n    <author>\n      <name>Yunduan Lin</name>\n    </author>\n    <author>\n      <name>Donglin Zhan</name>\n    </author>\n    <author>\n      <name>Tong Wang</name>\n    </author>\n    <author>\n      <name>Chung-Piaw Teo</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=SupplyChain-JEPA%3A+Pretraining+a+Predictive+World+Model+for+Supply+Chain+Operations&query.author=Haoting+Zhang&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 230722,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-37685-5_54",
+     "type": "book-chapter",
+     "title": [
+      "LLM-Assisted Logic Rule Learning: Scaling Human Expertise for Time Series Anomaly Detection in Supply Chain Management"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-0058-6788",
+       "authenticated-orcid": false,
+       "given": "Haoting",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shekhar",
+       "family": "Jain",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        8
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Machine Learning and Knowledge Discovery in Databases. Applied Data Science Track, Demo Track and Industrial Track"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-37196-6_26",
+     "type": "book-chapter",
+     "title": [
+      "VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-9860-8816",
+       "authenticated-orcid": false,
+       "given": "Jingwen",
+       "family": "Sun",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0006-3090-255X",
+       "authenticated-orcid": false,
+       "given": "Wenyao",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0001-2554-5141",
+       "authenticated-orcid": false,
+       "given": "Zekun",
+       "family": "Qi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0003-0477-9322",
+       "authenticated-orcid": false,
+       "given": "Shaojie",
+       "family": "Ren",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0000-2422-8497",
+       "authenticated-orcid": false,
+       "given": "Zezhi",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0006-3524-0364",
+       "authenticated-orcid": false,
+       "given": "Hanxin",
+       "family": "Zhu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-0794-7681",
+       "authenticated-orcid": false,
+       "given": "Guangzhong",
+       "family": "Sun",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-1820-8358",
+       "authenticated-orcid": false,
+       "given": "Xin",
+       "family": "Jin",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8525-5066",
+       "authenticated-orcid": false,
+       "given": "Zhibo",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Computer Vision – ECCV 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tsmc.2019.2930714",
+     "title": [
+      "A Cooperative Distributed Model Predictive Control Approach to Supply Chain Management"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-5375-7320",
+       "authenticated-orcid": false,
+       "given": "Dongfei",
+       "family": "Fu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8819-8829",
+       "authenticated-orcid": false,
+       "given": "Hai-Tao",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5145-098X",
+       "authenticated-orcid": false,
+       "given": "Abhishek",
+       "family": "Dutta",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-1381-7418",
+       "authenticated-orcid": false,
+       "given": "Guanrong",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Systems, Man, and Cybernetics: Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/b978-0-443-28993-4.00084-6",
+     "title": [
+      "Digital twins for supply chain operations: An introduction"
+     ],
+     "author": [
+      {
+       "given": "Jie",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Meng",
+       "family": "Meng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Encyclopedia in Operations Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        3,
+        31
+       ]
+      ]
+     },
+     "DOI": "10.1145/3144532",
+     "type": "journal-article",
+     "title": [
+      "Hardware-Enabled Pharmaceutical Supply Chain Security"
+     ],
+     "author": [
+      {
+       "given": "Kun",
+       "family": "Yang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Haoting",
+       "family": "Shen",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Domenic",
+       "family": "Forte",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Swarup",
+       "family": "Bhunia",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Mark",
+       "family": "Tehranipoor",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2017,
+        12,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "ACM Transactions on Design Automation of Electronic Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        12,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.omega.2004.11.001",
+     "title": [
+      "A network economic model for supply chain versus supply chain competition"
+     ],
+     "author": [
+      {
+       "given": "Ding",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Omega"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2006,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2006,
+        6
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

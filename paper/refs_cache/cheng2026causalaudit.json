@@ -1,0 +1,327 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2608.04893": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2608.04893v3</id>\n    <title>When Does Latent Communication Pay? A Causal Audit of Relayed KV Caches in Multi-Agent LLMs</title>\n    <updated>2026-12-17T14:25:41Z</updated>\n    <link href=\"https://arxiv.org/abs/2608.04893v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2608.04893v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Multi-agent LLM systems relay key-value caches instead of text and credit their gains to exchanged \"latent thoughts\". That credit is a claim about which example's cache is relayed, not merely that one is. We audit it causally in released systems, with LatentMAS as the primary audited system. The cache is replaced with deranged (mismatched-example), zeroed, and moment-matched random counterparts, under two regimes defined by whether the receiver needs the sender's private information. Where it does, the battery reads ceiling: 100% against 23-25% for answer-irrelevant relays on the primary backbone, a contrast replicated across three families, five checkpoints (aligned relay at 84-86% on Mistral-Nemo-12B), and a prose document-QA surface. Where it does not, a pre-registered five-seed protocol establishes equivalence within 2.8 points, a margin anchored to LatentMAS's reported gain, under Holm-corrected TOST on GSM8K and ARC-Challenge across three Qwen3 scales and on MedQA at 8B (one cell shows a small detected advantage inside the margin); Mistral-Nemo-12B shows no detected advantage, with equivalence also established on its ARC-Challenge cell. A large cache effect need not be a pairing effect. In one natural cell, zeroing the relay costs 14.7 points; a mismatched cache, 0.4. Nor is need sufficient: under the same test, delivered channels span ceiling (LatentMAS's native relay), partial (KVComm's layer subset), and no detected example-specific transfer (C2C's released projector). Benchmark deltas do not by themselves establish latent-thought transmission; establishing it takes a mismatched-cache audit, which we release.</summary>\n    <category term=\"cs.CR\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-08-05T14:18:42Z</published>\n    <ns1:comment>Extended version of the AAAI-27 paper of the same title. v3: body matches the camera-ready version; archived GSM8K and ARC-Challenge outputs rescored after two answer-parser fixes, one verdict changes (Mistral-Nemo-12B ARC-Challenge). 23 pages, 5 figures, 12 tables</ns1:comment>\n    <ns1:primary_category term=\"cs.CR\" />\n    <author>\n      <name>Jiaming Cheng</name>\n    </author>\n    <author>\n      <name>Subhransu Das</name>\n    </author>\n    <author>\n      <name>Rajiv Ramnath</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=When+Does+Latent+Communication+Pay%3F+A+Causal+Audit+of+Relayed+KV+Caches+in+Multi-Agent+LLMs&query.author=Jiaming+Cheng&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 38941,
+   "items": [
+    {
+     "DOI": "10.1109/jiot.2026.3760894",
+     "title": [
+      "Causal Communication Triggering for Communication-Efficient Multi-Agent Coordination in Autonomous IoT Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0003-5128-885X",
+       "authenticated-orcid": false,
+       "given": "Jiaming",
+       "family": "Pei",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Internet of Things Journal"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/jiot.2026.3760894/mm1",
+     "title": [
+      "Causal Communication Triggering for Communication-Efficient Multi-Agent Coordination in Autonomous IoT Systems_supp1-3760894.pdf"
+     ],
+     "author": [
+      {
+       "given": "Jiaming",
+       "family": "PEI",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "component",
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/caibda70336.2026.11621445",
+     "title": [
+      "Trust-Aware Communication Reliability Modulation for Robust Multi-Agent Reinforcement Learning"
+     ],
+     "author": [
+      {
+       "given": "Jiaming",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2026 6th International Conference on Artificial Intelligence, Big Data and Algorithms (CAIBDA)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.65109/csnk6237",
+     "title": [
+      "Multi-agent Adversarial Inverse Reinforcement Learning with Latent Variables"
+     ],
+     "author": [
+      {
+       "given": "Nate",
+       "family": "Gruver",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jiaming",
+       "family": "Song",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Mykel J.",
+       "family": "Kochenderfer",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Stefano",
+       "family": "Ermon",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "International Joint Conference on Autonomous Agents and Multiagent Systems",
+      "Proceedings of the Third International Joint Conference on Autonomous Agents and Multiagent Systems - Volume 1"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        5,
+        5
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        5,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tase.2025.3637862",
+     "title": [
+      "EALLMs: Environment-Aligned LLMs for Enhanced Exploration and Communication in Multi-Agent Reinforcement Learning"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0000-5040-9654",
+       "authenticated-orcid": false,
+       "given": "Zhuohui",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0281-4860",
+       "authenticated-orcid": false,
+       "given": "Bin",
+       "family": "Cheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3193-6269",
+       "authenticated-orcid": false,
+       "given": "Bin",
+       "family": "He",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Automation Science and Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.5074009",
+     "title": [
+      "Enhancing Multi-Agent Reinforcement Learning Via World Model Assisted Single-Agent Population Policies in Multi-Uav Cooperative-Competitive Scenario"
+     ],
+     "author": [
+      {
+       "given": "Jiaming",
+       "family": "Cheng",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Ni",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Changyin",
+       "family": "Dong",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Chong",
+       "family": "Tang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

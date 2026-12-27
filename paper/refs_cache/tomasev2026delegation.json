@@ -1,0 +1,406 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2602.11865": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2602.11865v1</id>\n    <title>Intelligent AI Delegation</title>\n    <updated>2026-02-12T12:11:42Z</updated>\n    <link href=\"https://arxiv.org/abs/2602.11865v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2602.11865v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>AI agents are able to tackle increasingly complex tasks. To achieve more ambitious goals, AI agents need to be able to meaningfully decompose problems into manageable sub-components, and safely delegate their completion across to other AI agents and humans alike. Yet, existing task decomposition and delegation methods rely on simple heuristics, and are not able to dynamically adapt to environmental changes and robustly handle unexpected failures. Here we propose an adaptive framework for intelligent AI delegation - a sequence of decisions involving task allocation, that also incorporates transfer of authority, responsibility, accountability, clear specifications regarding roles and boundaries, clarity of intent, and mechanisms for establishing trust between the two (or more) parties. The proposed framework is applicable to both human and AI delegators and delegatees in complex delegation networks, aiming to inform the development of protocols in the emerging agentic web.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-02-12T12:11:42Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Nenad Tomašev</name>\n    </author>\n    <author>\n      <name>Matija Franklin</name>\n    </author>\n    <author>\n      <name>Simon Osindero</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Intelligent+AI+Delegation&query.author=Nenad+Toma%C5%A1ev&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 96,
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.7578319",
+     "title": [
+      "Agentic AI in the Public Interest"
+     ],
+     "author": [
+      {
+       "given": "Nenad",
+       "family": "Tomašev",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Juan",
+       "family": "Mateos-Garcia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "William Samuel",
+       "family": "Isaac",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.6372438",
+     "title": [
+      "AI Agent Traps"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-1846-8907",
+       "authenticated-orcid": true,
+       "given": "Matija",
+       "family": "Franklin",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nenad",
+       "family": "Tomašev",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Julian",
+       "family": "Jacobs",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Joel Z.",
+       "family": "Leibo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Simon",
+       "family": "Osindero",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1073/pnas.2406675122",
+     "type": "journal-article",
+     "title": [
+      "Bridging the human–AI knowledge gap through concept discovery and transfer in AlphaZero"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0008-6760-5879",
+       "authenticated-orcid": false,
+       "given": "Lisa",
+       "family": "Schut",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nenad",
+       "family": "Tomašev",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4208-6888",
+       "authenticated-orcid": false,
+       "given": "Thomas",
+       "family": "McGrath",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Demis",
+       "family": "Hassabis",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ulrich",
+       "family": "Paquet",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9938-2915",
+       "authenticated-orcid": false,
+       "given": "Been",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        3,
+        26
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the National Academy of Sciences"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        3,
+        26
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.66233/innp-027-30328",
+     "title": [
+      "STRATIFYHF: AI-based risk stratification for early heart failure detection"
+     ],
+     "author": [
+      {
+       "given": "Nenad",
+       "family": "Filipović",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "The Innovation Platform"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        11
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        9,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-032-20948-1_13",
+     "type": "book-chapter",
+     "title": [
+      "Using AI in the Evaluation and Monitoring of the Scientific Proposals"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-9964-5615",
+       "authenticated-orcid": false,
+       "given": "Nenad",
+       "family": "Filipovic",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Advanced Sciences and Technologies for Security Applications",
+      "Critical Infrastructure: Risk and Crisis Management in the New Reality"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4018/978-1-59904-600-6.ch011",
+     "title": [
+      "Towards More Intelligent Assessment Systems"
+     ],
+     "subtitle": [
+      ""
+     ],
+     "author": [
+      {
+       "given": "Sonya",
+       "family": "Radenkovic",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nenad",
+       "family": "Krdžavac",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vladan",
+       "family": "Devedžic",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Technology Enhanced Learning"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2008
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2610.13912": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2610.13912v1</id>\n    <title>RSI-Anything: Unlocking Recursive Self-Improvement with World Models</title>\n    <updated>2026-10-09T17:50:30Z</updated>\n    <link href=\"https://arxiv.org/abs/2610.13912v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2610.13912v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Recursive self-improvement (RSI) aims to transform interaction experience into persistent improvements, yet external feedback is costly and world-model predictions may become unreliable as policies evolve. We introduce RSI-Anything, a domain-general framework built on JEPA-Anything that uses predictive world models to guide action and learning-data selection. Observed feedback drives policy or workflow improvement and conditional world-model adaptation, while component and compatibility checks govern the retention of updated policy-model pairs. Across diverse computational and scientific domains, RSI-Anything demonstrates substantial gains. In code repair, with the coder fixed, success increases from 26.3% with a static verifier to 29.2% through predictive selection and 31.2% after world-model adaptation, at comparable test usage. Graphical user interface (GUI) evaluations showed higher task completion, while average actions decrease by 39.4%. Across five successive policy versions, laboratory-planning scores more than double from 21.80% to 46.01%. In reaction optimization, RSI-Anything achieves 96.15% mean best observed yield versus 82.16% for Bayesian optimization under the same 40-experiment budget. An end-to-end immune-science application further connects workflow evolution and predictive modeling with therapeutic hypothesis generation. These results demonstrate how predictive world models and retained system updates enable recursive improvement across diverse environments.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-09T17:50:30Z</published>\n    <ns1:comment>Code: https://github.com/Gen-Verse/RSI-Anything</ns1:comment>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Taoyong Cui</name>\n    </author>\n    <author>\n      <name>Pinxian Zeng</name>\n    </author>\n    <author>\n      <name>Wanghan Xu</name>\n    </author>\n    <author>\n      <name>Hao Xiao</name>\n    </author>\n    <author>\n      <name>Shuhan Xue</name>\n    </author>\n    <author>\n      <name>Qiang Gao</name>\n    </author>\n    <author>\n      <name>Wanli Ouyang</name>\n    </author>\n    <author>\n      <name>Pheng Ann Heng</name>\n    </author>\n    <author>\n      <name>Zhenfei Yin</name>\n    </author>\n    <author>\n      <name>Yingcheng Wu</name>\n    </author>\n    <author>\n      <name>Ling Yang</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=RSI-Anything%3A+Unlocking+Recursive+Self-Improvement+with+World+Models&query.author=Taoyong+Cui&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 10510,
+   "items": [
+    {
+     "DOI": "10.18653/v1/2026.findings-eacl.190",
+     "title": [
+      "Unlocking Large Audio-Language Models for Interactive Language Learning"
+     ],
+     "author": [
+      {
+       "given": "Hongfu",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhouying",
+       "family": "Cui",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Xiangming",
+       "family": "Gu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Ye",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: EACL 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/bf02849318",
+     "title": [
+      "Wave recursive interpolation"
+     ],
+     "author": [
+      {
+       "given": "Cui",
+       "family": "Zhenwen",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Approximation Theory and its Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1996,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        1996,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1038/cr.2015.135",
+     "type": "journal-article",
+     "title": [
+      "RNA editing by ADAR1 marks dsRNA as “self”"
+     ],
+     "author": [
+      {
+       "given": "Zhou",
+       "family": "Yu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Taoyong",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Xuetao",
+       "family": "Cao",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2015,
+        11,
+        24
+       ]
+      ]
+     },
+     "container-title": [
+      "Cell Research"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        11,
+        24
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1186/s13059-026-04097-9",
+     "title": [
+      "EvoRMD: integrating biological context and evolutionary RNA language models for interpretable prediction of RNA modifications"
+     ],
+     "author": [
+      {
+       "given": "Bo",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hao",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Taoyong",
+       "family": "Cui",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaoyu",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jiangning",
+       "family": "Song",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hao",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Genome Biology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        2
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.64898/2026.03.22.713386",
+     "title": [
+      "EvoRMD: Integrating Biological Context and Evolutionary RNA Language Models for Interpretable Prediction of RNA Modifications"
+     ],
+     "author": [
+      {
+       "given": "Bo",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hao",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Taoyong",
+       "family": "Cui",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaoyu",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8031-9086",
+       "authenticated-orcid": false,
+       "given": "Jiangning",
+       "family": "Song",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hao",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        3,
+        25
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.21642/jgea.110202sm1f",
+     "title": [
+      "Consistent Capital and Wealth Dynamics in Multi-Annual Recursive CGE Models"
+     ],
+     "author": [
+      {
+       "given": "Hao David",
+       "family": "Cui",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zuzana",
+       "family": "Smeets Kristkova",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bartlomiej",
+       "family": "Rokicki",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Antti",
+       "family": "Simola",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Journal of Global Economic Analysis"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        24
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        24
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

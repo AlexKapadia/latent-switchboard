@@ -1,0 +1,493 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2610.17747": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2610.17747v1</id>\n    <title>Auditing Failure Attribution: Label Predictability and Judge Behavior</title>\n    <updated>2026-10-13T05:26:33Z</updated>\n    <link href=\"https://arxiv.org/abs/2610.17747v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2610.17747v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Failure-attribution benchmarks ask an LLM judge which step or agent caused a failure. A high score should mean the judge checked the faulty step against the run (a cross-step check). However, spurious signals (surface cues) that predict the annotation can produce a high score. In this paper, we propose four tests to separate checking from cue use. Input restriction asks whether partial input predicts the annotation. Cue following checks whether moved cues change answers. Residual accuracy scores judges where cue-only predictors fail. Aggregation asks whether the failure mix or metric changes rankings. Real observations motivate these tests: on three benchmarks, simple predictors match or beat GPT-4.1. In two Who&amp;When Pro systems, a classifier reading one step's reasoning finds 95-100% of faulty steps, motivating input restriction. In one of them, error injection leaves no reasoning after the faulty step; judges fine-tuned on its labels beat GPT-4.1 by 41 points. Adding task-related reasoning after that step moves this cue: fine-tuned judges lose 31-99 points, but zero-shot judges lose at most 9, motivating cue following. On Aegis, blaming every agent matches GPT-4.1 on micro-F1 but trails by 19 points in exact-set accuracy, motivating aggregation. We recommend reporting these tests when developing failure-attribution benchmarks.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-13T05:26:33Z</published>\n    <ns1:comment>26 pages</ns1:comment>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Tianyang Xu</name>\n    </author>\n    <author>\n      <name>Jing Gao</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Auditing+Failure+Attribution%3A+Label+Predictability+and+Judge+Behavior&query.author=Tianyang+Xu&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 35228,
+   "items": [
+    {
+     "DOI": "10.1109/hlm49214.2020.9307870",
+     "title": [
+      "Experimental Investigation of Alternating Current Arc Behavior and Associated Contact Welding Failure for General-purpose Relay"
+     ],
+     "author": [
+      {
+       "given": "Zhe",
+       "family": "Zheng",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tianyang",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xu",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Wanbin",
+       "family": "Ren",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2020 IEEE 66th Holm Conference on Electrical Contacts and Intensive Course (HLM)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        9,
+        30
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        9,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1002/fut.22471",
+     "type": "journal-article",
+     "title": [
+      "Predictability of commodity futures returns with machine learning models"
+     ],
+     "author": [
+      {
+       "given": "Shirui",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8601-3114",
+       "authenticated-orcid": false,
+       "given": "Tianyang",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        11,
+        8
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Futures Markets"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        11,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.eswa.2026.133044",
+     "title": [
+      "Intention-behavior consistency-based automated failure attribution for LLM-driven multi-agent systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-5687-7800",
+       "authenticated-orcid": false,
+       "given": "Hua",
+       "family": "Wu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0003-3361-210X",
+       "authenticated-orcid": false,
+       "given": "Wanhao",
+       "family": "Zheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-9770-7235",
+       "authenticated-orcid": false,
+       "given": "Minghao",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9883-397X",
+       "authenticated-orcid": false,
+       "given": "Xiaojing",
+       "family": "Bai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-4159-9043",
+       "authenticated-orcid": false,
+       "given": "Mengyang",
+       "family": "Pu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4562-2279",
+       "authenticated-orcid": false,
+       "given": "Li",
+       "family": "Sun",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0004-1877-0422",
+       "authenticated-orcid": false,
+       "given": "Junchen",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7070-0721",
+       "authenticated-orcid": false,
+       "given": "Yuhan",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Expert Systems with Applications"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/tifs.2025.3550067",
+     "title": [
+      "TLARDA: Threshold Label-Aggregating Remote Data Auditing in Decentralized Environment"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-5638-1545",
+       "authenticated-orcid": false,
+       "given": "Kuan",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7165-398X",
+       "authenticated-orcid": false,
+       "given": "Jianting",
+       "family": "Ning",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0896-9476",
+       "authenticated-orcid": false,
+       "given": "Pengfei",
+       "family": "Wu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9121-0171",
+       "authenticated-orcid": false,
+       "given": "Shengmin",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5113-387X",
+       "authenticated-orcid": false,
+       "given": "Rongmao",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Transactions on Information Forensics and Security"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.5102732",
+     "title": [
+      "Raising the Bar - Commodity Price Predictability via Iterated Combinations"
+     ],
+     "author": [
+      {
+       "given": "Yong",
+       "family": "Ma",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Mingtao",
+       "family": "Zhou",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Tianyang",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/cscwd61410.2024.10580170",
+     "title": [
+      "Decision Transformer based Target-aware Feature Selection Network for Behavior-oriented Recommendation"
+     ],
+     "author": [
+      {
+       "given": "Tianyang",
+       "family": "Li",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hongbin",
+       "family": "Yan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hanwen",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2024 27th International Conference on Computer Supported Cooperative Work in Design (CSCWD)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        5,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        5,
+        8
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

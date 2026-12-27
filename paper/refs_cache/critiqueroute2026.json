@@ -1,0 +1,472 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2605.08686": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2605.08686v1</id>\n    <title>Iterative Critique-and-Routing Controller for Multi-Agent Systems with Heterogeneous LLMs</title>\n    <updated>2026-05-09T04:51:42Z</updated>\n    <link href=\"https://arxiv.org/abs/2605.08686v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2605.08686v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Multi-agent large language model (LLM) systems often rely on a controller to coordinate a pool of heterogeneous models, yet existing controllers are typically limited to one-shot routing: they select a model once and return its output directly. Such routing-only designs provide no mechanism to critique intermediate drafts or support iterative refinement. To address this limitation, we propose a critique-and-routing controller that casts multi-agent coordination as a sequential decision problem. At each turn, the controller evaluates the current draft, decides whether to stop or continue, and, if needed, selects the next agent for further refinement. We formulate this process as a finite-horizon Markov Decision Process (MDP) with explicit agent-utilization constraints, design a composite reward for controller decisions across turns, and optimize the controller via policy gradients under a Lagrangian-relaxed objective. Extensive experiments across multiple heterogeneous multi-agent systems and seven reasoning benchmarks show that our method consistently outperforms state-of-the-art baselines and substantially narrows the gap to the strongest agent, while using it for fewer than 25% of total calls.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-05-09T04:51:42Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Wenzhi Fang</name>\n    </author>\n    <author>\n      <name>Liangqi Yuan</name>\n    </author>\n    <author>\n      <name>Guangchen Lan</name>\n    </author>\n    <author>\n      <name>Dong-Jun Han</name>\n    </author>\n    <author>\n      <name>Christopher G. Brinton</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Iterative+Critique-and-Routing+Controller+for+Multi-Agent+Systems+with+Heterogeneous+LLMs&query.author=Wenzhi+Fang&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 26997,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1007/s10994-025-06972-1",
+     "type": "journal-article",
+     "title": [
+      "RhoMARL: Robust Learning for Heterogeneous Multi-agent Systems in Dynamic Environments"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-1637-1511",
+       "authenticated-orcid": false,
+       "given": "Zaipeng",
+       "family": "Xie",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0009-1008-9268",
+       "authenticated-orcid": false,
+       "given": "Wenhao",
+       "family": "Fang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0003-9983-5736",
+       "authenticated-orcid": false,
+       "given": "Chentai",
+       "family": "Qiao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0004-6159-0435",
+       "authenticated-orcid": false,
+       "given": "Yiming",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8174-1772",
+       "authenticated-orcid": false,
+       "given": "WenZhan",
+       "family": "Song",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        26
+       ]
+      ]
+     },
+     "container-title": [
+      "Machine Learning"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        26
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/ccdc.2016.7532182",
+     "title": [
+      "Consensus tracking of multi-agent systems with constrained time-delay by iterative learning control"
+     ],
+     "author": [
+      {
+       "given": "Yongil",
+       "family": "Ri",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yong",
+       "family": "Fang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hongwen",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2016 Chinese Control and Decision Conference (CCDC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        5
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1201/9780429287770",
+     "title": [
+      "Multi-Agent Systems"
+     ],
+     "subtitle": [
+      "Platoon Control and Non-Fragile Quantized Consensus"
+     ],
+     "author": [
+      {
+       "given": "Xiang-Gui",
+       "family": "Guo",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jian-Liang",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fang",
+       "family": "Liao",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rodney",
+       "family": "Teo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "monograph",
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        25
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        25
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.trb.2022.03.004",
+     "title": [
+      "Heterogeneous multi-depot collaborative vehicle routing problem"
+     ],
+     "author": [
+      {
+       "given": "Qihuan",
+       "family": "Zhang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7763-8959",
+       "authenticated-orcid": false,
+       "given": "Ziteng",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Min",
+       "family": "Huang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yang",
+       "family": "Yu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5087-3262",
+       "authenticated-orcid": false,
+       "given": "Shu-Cherng",
+       "family": "Fang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Transportation Research Part B: Methodological"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/icit.2019.8755066",
+     "title": [
+      "Stability Analysis of Cooperative Control for Heterogeneous Multi-agent Systems with Nonlinear Dynamics"
+     ],
+     "author": [
+      {
+       "given": "Bohui",
+       "family": "Wang",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Xinpeng",
+       "family": "Fang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yu",
+       "family": "Zhao",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2019 IEEE International Conference on Industrial Technology (ICIT)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        2
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.36227/techrxiv.173687898.87382514/v1",
+     "title": [
+      "Resilient and Robust Controller Design in Large-scale Multi-agent Industrial Cyber-physical Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-7113-807X",
+       "authenticated-orcid": false,
+       "given": "Jiajun",
+       "family": "Shen",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fengjun",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Morteza",
+       "family": "Hashemi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Huazhen",
+       "family": "Fang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        1,
+        14
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

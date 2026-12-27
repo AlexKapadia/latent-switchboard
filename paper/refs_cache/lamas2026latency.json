@@ -1,0 +1,655 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2607.13359": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2607.13359v2</id>\n    <title>Learning Latency-Aware Orchestration for Multi-Agent Systems</title>\n    <updated>2026-07-21T21:03:38Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.13359v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2607.13359v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Multi-agent systems (MAS) coordinate multiple LLM-powered agents through structured workflows, gaining reasoning power but incurring high inference latency from multi-step execution and repeated model invocations. Existing orchestration methods primarily optimize task performance and inference cost, leaving latency largely unaddressed. In MAS, end-to-end latency is governed by the critical execution path, so reducing total cost alone does not reliably reduce latency. Moreover, optimizing latency while preserving accuracy remains non-trivial: naive latency optimization can misassign operator-level credit and degrade task accuracy. To address this gap, we propose Latency-Aware Multi-agent System (LAMaS), a latency-aware orchestration framework for learning-based multi-agent systems. LAMaS addresses this challenge at two levels: at training time, it learns latency-aware execution graphs through constrained optimization with critical-path-aware credit assignment; at inference time, since a graph committed at training time cannot exploit runtime evidence, it complements graph construction with a lightweight controller that adaptively eliminates redundant future agent interactions as execution unfolds. Experiments on four benchmarks show that LAMaS achieves the best latency among evaluated learning-based MAS baselines, reducing end-to-end latency by over 50\\% while maintaining competitive or better accuracy. LAMaS is also modular and transfers to other MAS with minimal changes, consistently yielding latency reductions.</summary>\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-07-15T00:49:50Z</published>\n    <ns1:comment>This submission was intended to be an updated version of arXiv:2601.10560. Any subsequent updates will appear there</ns1:comment>\n    <ns1:primary_category term=\"cs.MA\" />\n    <author>\n      <name>Xi Shi</name>\n    </author>\n    <author>\n      <name>Mengxin Zheng</name>\n    </author>\n    <author>\n      <name>Qian Lou</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Learning+Latency-Aware+Orchestration+for+Multi-Agent+Systems&query.author=Xi+Shi&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 71782,
+   "items": [
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        13
+       ]
+      ]
+     },
+     "DOI": "10.1145/3774904.3792240",
+     "type": "proceedings-article",
+     "title": [
+      "Difficulty-Aware Agentic Orchestration for Query-Specific Multi-Agent Workflows"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0001-9208-3354",
+       "authenticated-orcid": false,
+       "given": "Jinwei",
+       "family": "Su",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0496-5240",
+       "authenticated-orcid": false,
+       "given": "Qizhen",
+       "family": "Lan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0000-4494-6074",
+       "authenticated-orcid": false,
+       "given": "Yinghui",
+       "family": "Xia",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0007-3126-7196",
+       "authenticated-orcid": false,
+       "given": "Lifan",
+       "family": "Sun",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0004-4397-3897",
+       "authenticated-orcid": false,
+       "given": "Weiyou",
+       "family": "Tian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0001-9119-778X",
+       "authenticated-orcid": false,
+       "given": "Tianyu",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0003-0510-911X",
+       "authenticated-orcid": false,
+       "given": "Lewei",
+       "family": "He",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        12
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the ACM Web Conference 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/sisy60376.2023.10417742",
+     "title": [
+      "Distributed Coordination and Learning on Multi-Agent Systems"
+     ],
+     "author": [
+      {
+       "given": "Peng",
+       "family": "Shi",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2023 IEEE 21st Jubilee International Symposium on Intelligent Systems and Informatics (SISY)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        9,
+        21
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        9,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.23919/ccc55666.2022.9902130",
+     "title": [
+      "A Fairness-Aware Cooperation Strategy for Multi-Agent Systems Driven by Deep Reinforcement Learning"
+     ],
+     "author": [
+      {
+       "given": "Zhixiang",
+       "family": "Liu",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Huaguang",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Wenhao",
+       "family": "Yan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Zhanqi",
+       "family": "Jin",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Yi",
+       "family": "Zhou",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2022 41st Chinese Control Conference (CCC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        7,
+        25
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        7,
+        25
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-030-92638-0_22",
+     "type": "book-chapter",
+     "title": [
+      "Attention-Aware Actor for Cooperative Multi-agent Reinforcement Learning"
+     ],
+     "author": [
+      {
+       "given": "Chenran",
+       "family": "Zhao",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dianxi",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yaowen",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yaqianwen",
+       "family": "Su",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yongjun",
+       "family": "Zhang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shaowu",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        1,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+      "Collaborative Computing: Networking, Applications and Worksharing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.3390/electronics15215064",
+     "title": [
+      "CATT: Complexity-Aware Thinker–Talker Orchestration for Low-Latency Spoken Responses in Digital Humans"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0005-7475-9452",
+       "authenticated-orcid": false,
+       "given": "Xi",
+       "family": "Cheng",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0008-5482-4941",
+       "authenticated-orcid": false,
+       "given": "Zezhen",
+       "family": "Ding",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0001-0049-320X",
+       "authenticated-orcid": false,
+       "given": "Fengyu",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4437-0671",
+       "authenticated-orcid": false,
+       "given": "Kaidi",
+       "family": "Xu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7774-8197",
+       "authenticated-orcid": false,
+       "given": "Tianlong",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Electronics"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        1
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        11,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.52202/085713-5502",
+     "title": [
+      "Multi-Agent Collaboration via Evolving Orchestration"
+     ],
+     "author": [
+      {
+       "given": "Yufan",
+       "family": "Dang",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Chen",
+       "family": "Qian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xueheng",
+       "family": "Luo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jingru",
+       "family": "Fan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zihao",
+       "family": "Xie",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ruijie",
+       "family": "Shi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Weize",
+       "family": "Chen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Cheng",
+       "family": "Yang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaoyin",
+       "family": "Che",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ye",
+       "family": "Tian",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xuantang",
+       "family": "Xiong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lei",
+       "family": "Han",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zhiyuan",
+       "family": "Liu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Maosong",
+       "family": "Sun",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Advances in Neural Information Processing Systems 38"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

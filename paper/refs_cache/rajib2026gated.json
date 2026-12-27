@@ -1,0 +1,485 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2609.00237": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2609.00237v2</id>\n    <title>Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems</title>\n    <updated>2026-09-09T22:02:06Z</updated>\n    <link href=\"https://arxiv.org/abs/2609.00237v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2609.00237v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Large language model (LLM)-based multi-agent systems tackle complex reasoning by orchestrating how multiple agents are configured and how they collaborate. A central challenge is to adapt orchestration to the evolving collaboration state. Routing from the query alone cannot adapt to intermediate progress or errors, which hurts accuracy. Routing from the complete execution history supplies this missing context, but forces later decisions to process every prior step, including redundant or low-utility ones. This creates an execution-history overload that inflates cost. Effective orchestration instead requires a compact state that captures useful progress without accumulating redundant context. We propose Gated-Memory Routing, which conditions each decision on the query and a learned execution memory. A learned Memory Write Gate commits only non-redundant reasoning steps, and a learned Retrieval Gate supplies each agent a compact, relevant subset, so every decision conditions on a clean, informative state. At each step, the system selects the next role and backbone from this memory, while an Adaptive Halting Controller stops execution once the memory contains sufficient evidence for answering. Across five reasoning and code-generation benchmarks, our framework is both effective and efficient: it attains the best average accuracy, exceeding the strongest baseline by 2.44 points, while reducing HumanEval inference cost by 31.9% relative to that baseline. Code is available at https://github.com/rajibrhasan/gated-memory-routing</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-08-31T18:42:57Z</published>\n    <ns1:comment>Accepted to EMNLP 2026 (Main)</ns1:comment>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Rakibul Hasan Rajib</name>\n    </author>\n    <author>\n      <name>Mengxin Zheng</name>\n    </author>\n    <author>\n      <name>Qian Lou</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Learning+What+to+Retain%3A+Gated-Memory+Routing+for+Efficient+Collaboration+in+Multi-Agent+LLM+Systems&query.author=Rakibul+Hasan+Rajib&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 18156,
+   "items": [
+    {
+     "DOI": "10.18653/2026.emnlp-main.1735",
+     "title": [
+      "Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems"
+     ],
+     "author": [
+      {
+       "given": "Rakibul Hasan",
+       "family": "Rajib",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mengxin",
+       "family": "Zheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qian",
+       "family": "Lou",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/v1/2026.acl-long.1577",
+     "title": [
+      "Conjunctive Prompt Attacks in Multi-Agent LLM Systems"
+     ],
+     "author": [
+      {
+       "given": "Nokimul Hasan",
+       "family": "Arif",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Qian",
+       "family": "Lou",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mengxin",
+       "family": "Zheng",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2196/preprints.79166",
+     "title": [
+      "From Clinics to Wearables: Secure and Efficient Diabetes Prediction with Federated Ensemble Learning Across Heterogeneous Healthcare Systems (Preprint)"
+     ],
+     "author": [
+      {
+       "given": "Md Rakibul",
+       "family": "Hasan",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7668-5996",
+       "authenticated-orcid": false,
+       "given": "Juan",
+       "family": "Li",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        6,
+        16
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.18653/2026.findings-aacl.112",
+     "title": [
+      "NEXUS: Structured Runtime Safety for Tool-Using LLM Agent"
+     ],
+     "author": [
+      {
+       "given": "Elias",
+       "family": "Hossain",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Md Mehedi Hasan",
+       "family": "Nipu",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tasfia Nuzhat",
+       "family": "Ornee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rajib",
+       "family": "Rana",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Niloofar",
+       "family": "Yousefi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.58812/esiscs.v2i02.1385",
+     "title": [
+      "Beyond AUC: Calibration, Thresholds and Validation in Clinical Machine Learning"
+     ],
+     "author": [
+      {
+       "given": "Rakibul",
+       "family": "Hasan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "The Eastasouth Journal of Information System and Computer Science"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        30
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.20944/preprints202612.1990.v1",
+     "title": [
+      "Digital Communication Workflow Optimization and Performance Analytics for E-Commerce Order Fulfillment Systems"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0001-6696-4078",
+       "authenticated-orcid": false,
+       "given": "Rakibul",
+       "family": "Hasan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12,
+        18
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.18653/2026.emnlp-main.1735": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      29
+     ]
+    ],
+    "date-time": "2026-10-29T16:37:51Z",
+    "timestamp": 1793291871630,
+    "version": "4.5.0"
+   },
+   "publisher-location": "Stroudsburg, PA, USA",
+   "reference-count": 0,
+   "publisher": "Association for Computational Linguistics",
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "DOI": "10.18653/2026.emnlp-main.1735",
+   "type": "proceedings-article",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      29
+     ]
+    ],
+    "date-time": "2026-10-29T16:16:22Z",
+    "timestamp": 1793290582000
+   },
+   "page": "39594-39611",
+   "source": "Crossref",
+   "is-referenced-by-count": 0,
+   "title": [
+    "Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems"
+   ],
+   "prefix": "10.18653",
+   "author": [
+    {
+     "given": "Rakibul Hasan",
+     "family": "Rajib",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Mengxin",
+     "family": "Zheng",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Qian",
+     "family": "Lou",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "1643",
+   "event": {
+    "name": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "location": "Budapest, Hungary",
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       10
+      ]
+     ]
+    },
+    "end": {
+     "date-parts": [
+      [
+       2026,
+       10
+      ]
+     ]
+    }
+   },
+   "container-title": [
+    "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+   ],
+   "original-title": [],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      29
+     ]
+    ],
+    "date-time": "2026-10-29T16:28:10Z",
+    "timestamp": 1793291290000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://aclanthology.org/2026.emnlp-main.1735"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "references-count": 0,
+   "URL": "https://doi.org/10.18653/2026.emnlp-main.1735",
+   "relation": {},
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  }
+ }
+}

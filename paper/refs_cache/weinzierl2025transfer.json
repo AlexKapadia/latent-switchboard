@@ -1,0 +1,927 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2508.08061": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2508.08061v2</id>\n    <title>From Source to Target: Leveraging Transfer Learning for Predictive Process Monitoring in Organizations</title>\n    <updated>2025-09-30T06:35:45Z</updated>\n    <link href=\"https://arxiv.org/abs/2508.08061v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2508.08061v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Event logs reflect the behavior of business processes that are mapped in organizational information systems. Predictive process monitoring (PPM) transforms these data into value by creating process-related predictions that provide the insights required for proactive interventions at process runtime. Existing PPM techniques require sufficient amounts of event data or other relevant resources that might not be readily available, which prevents some organizations from utilizing PPM. The transfer learning-based PPM technique presented in this paper allows organizations without suitable event data or other relevant resources to implement PPM for effective decision support. This technique is instantiated in both a real-life intra- and an inter-organizational use case, based on which numerical experiments are performed using event logs for IT service management processes. The results of the experiments suggest that knowledge of one business process can be transferred to a similar business process in the same or a different organization to enable effective PPM in the target context. The proposed technique allows organizations to benefit from transfer learning in intra- and inter-organizational settings by transferring resources such as pre-trained models within and across organizational boundaries.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.DB\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2025-08-11T15:03:50Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Sven Weinzierl</name>\n    </author>\n    <author>\n      <name>Sandra Zilker</name>\n    </author>\n    <author>\n      <name>Annina Liessmann</name>\n    </author>\n    <author>\n      <name>Martin Käppel</name>\n    </author>\n    <author>\n      <name>Weixin Wang</name>\n    </author>\n    <author>\n      <name>Martin Matzner</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=From+Source+to+Target%3A+Leveraging+Transfer+Learning+for+Predictive+Process+Monitoring+in+Organizations&query.author=Sven+Weinzierl&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 11963,
+   "items": [
+    {
+     "DOI": "10.1007/s12599-025-00969-9",
+     "title": [
+      "From Source to Target: Leveraging Transfer Learning for Predictive Process Monitoring in Organizations"
+     ],
+     "author": [
+      {
+       "given": "Sven",
+       "family": "Weinzierl",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sandra",
+       "family": "Zilker",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Annina",
+       "family": "Liessmann",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Martin",
+       "family": "Käppel",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Weixin",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Martin",
+       "family": "Matzner",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Business &amp; Information Systems Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        18
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        18
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/s12599-026-00988-0",
+     "title": [
+      "Correction: From Source to Target: Leveraging Transfer Learning for Predictive Process Monitoring in Organizations"
+     ],
+     "author": [
+      {
+       "given": "Sven",
+       "family": "Weinzierl",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sandra",
+       "family": "Zilker",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Annina",
+       "family": "Liessmann",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Martin",
+       "family": "Käppel",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Weixin",
+       "family": "Wang",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Martin",
+       "family": "Matzner",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Business &amp; Information Systems Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        18
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        18
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-34674-3_9",
+     "type": "book-chapter",
+     "title": [
+      "Predictive Recommining: Learning Relations Between Event Log Characteristics and Machine Learning Approaches for Supporting Predictive Process Monitoring"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-4682-8036",
+       "authenticated-orcid": false,
+       "given": "Christoph",
+       "family": "Drodt",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2268-7352",
+       "authenticated-orcid": false,
+       "given": "Sven",
+       "family": "Weinzierl",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5244-3928",
+       "authenticated-orcid": false,
+       "given": "Martin",
+       "family": "Matzner",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4441-0311",
+       "authenticated-orcid": false,
+       "given": "Patrick",
+       "family": "Delfmann",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        6,
+        8
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Intelligent Information Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-031-25383-6_22",
+     "type": "book-chapter",
+     "title": [
+      "Text-Aware Predictive Process Monitoring with Contextualized Word Embeddings"
+     ],
+     "author": [
+      {
+       "given": "Lena",
+       "family": "Cabrera",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sven",
+       "family": "Weinzierl",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sandra",
+       "family": "Zilker",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Martin",
+       "family": "Matzner",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        2,
+        9
+       ]
+      ]
+     },
+     "container-title": [
+      "Lecture Notes in Business Information Processing",
+      "Business Process Management Workshops"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        8,
+        18
+       ]
+      ]
+     },
+     "DOI": "10.1080/12460125.2020.1780780",
+     "type": "journal-article",
+     "title": [
+      "Explainable predictive business process monitoring using gated graph neural networks"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-7522-5296",
+       "authenticated-orcid": false,
+       "given": "Maximilian",
+       "family": "Harl",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2268-7352",
+       "authenticated-orcid": false,
+       "given": "Sven",
+       "family": "Weinzierl",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5938-1125",
+       "authenticated-orcid": false,
+       "given": "Mathias",
+       "family": "Stierle",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5244-3928",
+       "authenticated-orcid": false,
+       "given": "Martin",
+       "family": "Matzner",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        6,
+        23
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Decision Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        6,
+        23
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1007/s12599-022-00778-4",
+     "type": "journal-article",
+     "title": [
+      "Predictive End-to-End Enterprise Process Network Monitoring"
+     ],
+     "author": [
+      {
+       "given": "Felix",
+       "family": "Oberdorf",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Myriam",
+       "family": "Schaschek",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sven",
+       "family": "Weinzierl",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nikolai",
+       "family": "Stein",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Martin",
+       "family": "Matzner",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christoph M.",
+       "family": "Flath",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        12,
+        6
+       ]
+      ]
+     },
+     "container-title": [
+      "Business &amp; Information Systems Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        12,
+        6
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.1007/s12599-025-00969-9": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      18
+     ]
+    ],
+    "date-time": "2026-02-18T11:13:09Z",
+    "timestamp": 1771413189957,
+    "version": "3.50.1"
+   },
+   "reference-count": 62,
+   "publisher": "Springer Science and Business Media LLC",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        18
+       ]
+      ],
+      "date-time": "2025-12-18T00:00:00Z",
+      "timestamp": 1766016000000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2025,
+        12,
+        18
+       ]
+      ],
+      "date-time": "2025-12-18T00:00:00Z",
+      "timestamp": 1766016000000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://creativecommons.org/licenses/by/4.0"
+    }
+   ],
+   "funder": [
+    {
+     "DOI": "10.13039/501100001652",
+     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "doi-asserted-by": "crossref",
+     "id": [
+      {
+       "id": "10.13039/501100001652",
+       "id-type": "DOI",
+       "asserted-by": "crossref"
+      }
+     ]
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "link.springer.com"
+    ],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [
+    "Bus Inf Syst Eng"
+   ],
+   "DOI": "10.1007/s12599-025-00969-9",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      18
+     ]
+    ],
+    "date-time": "2025-12-18T13:34:50Z",
+    "timestamp": 1766064890000
+   },
+   "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 0,
+   "title": [
+    "From Source to Target: Leveraging Transfer Learning for Predictive Process Monitoring in Organizations"
+   ],
+   "prefix": "10.1007",
+   "author": [
+    {
+     "given": "Sven",
+     "family": "Weinzierl",
+     "sequence": "first",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Sandra",
+     "family": "Zilker",
+     "sequence": "additional",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Annina",
+     "family": "Liessmann",
+     "sequence": "additional",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Martin",
+     "family": "Käppel",
+     "sequence": "additional",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Weixin",
+     "family": "Wang",
+     "sequence": "additional",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Martin",
+     "family": "Matzner",
+     "sequence": "additional",
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ],
+   "member": "297",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      18
+     ]
+    ]
+   },
+   "updated-by": [
+    {
+     "DOI": "10.1007/s12599-026-00988-0",
+     "type": "correction",
+     "label": "Correction",
+     "source": "publisher",
+     "updated": {
+      "date-parts": [
+       [
+        2026,
+        2,
+        18
+       ]
+      ],
+      "date-time": "2026-02-18T00:00:00Z",
+      "timestamp": 1771372800000
+     }
+    }
+   ],
+   "container-title": [
+    "Business &amp; Information Systems Engineering"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://link.springer.com/content/pdf/10.1007/s12599-025-00969-9.pdf",
+     "content-type": "application/pdf",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://link.springer.com/article/10.1007/s12599-025-00969-9",
+     "content-type": "text/html",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://link.springer.com/content/pdf/10.1007/s12599-025-00969-9.pdf",
+     "content-type": "application/pdf",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      18
+     ]
+    ],
+    "date-time": "2026-02-18T10:33:30Z",
+    "timestamp": 1771410810000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://link.springer.com/10.1007/s12599-025-00969-9"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      18
+     ]
+    ]
+   },
+   "references-count": 62,
+   "alternative-id": [
+    "969"
+   ],
+   "URL": "https://doi.org/10.1007/s12599-025-00969-9",
+   "relation": {},
+   "ISSN": [
+    "2363-7005",
+    "1867-0202"
+   ],
+   "issn-type": [
+    {
+     "value": "2363-7005",
+     "type": "print"
+    },
+    {
+     "value": "1867-0202",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      18
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "3 February 2025",
+     "order": 1,
+     "name": "received",
+     "label": "Received",
+     "group": {
+      "name": "ArticleHistory",
+      "label": "Article History"
+     }
+    },
+    {
+     "value": "30 July 2025",
+     "order": 2,
+     "name": "accepted",
+     "label": "Accepted",
+     "group": {
+      "name": "ArticleHistory",
+      "label": "Article History"
+     }
+    },
+    {
+     "value": "18 December 2025",
+     "order": 3,
+     "name": "first_online",
+     "label": "First Online",
+     "group": {
+      "name": "ArticleHistory",
+      "label": "Article History"
+     }
+    },
+    {
+     "value": "18 February 2026",
+     "order": 5,
+     "name": "change_date",
+     "label": "Change Date",
+     "group": {
+      "name": "ArticleHistory",
+      "label": "Article History"
+     }
+    },
+    {
+     "value": "Correction",
+     "order": 6,
+     "name": "change_type",
+     "label": "Change Type",
+     "group": {
+      "name": "ArticleHistory",
+      "label": "Article History"
+     }
+    },
+    {
+     "value": "A Correction to this paper has been published:",
+     "order": 7,
+     "name": "change_details",
+     "label": "Change Details",
+     "group": {
+      "name": "ArticleHistory",
+      "label": "Article History"
+     }
+    },
+    {
+     "value": "https://doi.org/10.1007/s12599-026-00988-0",
+     "URL": "https://doi.org/10.1007/s12599-026-00988-0",
+     "order": 8,
+     "name": "change_details",
+     "label": "Change Details",
+     "group": {
+      "name": "ArticleHistory",
+      "label": "Article History"
+     }
+    }
+   ]
+  }
+ }
+}

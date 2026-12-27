@@ -1,0 +1,399 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2607.10836": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2607.10836v1</id>\n    <title>Route, Communicate, and Reason: Gated Routing and Adaptive Depth for Efficient Multi-Agent Reasoning</title>\n    <updated>2026-07-12T16:58:21Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.10836v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2607.10836v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Multi-agent ensembling multiplies active parameters and inference cost without answering three basic questions: which agents to consult, how deeply a query should traverse a hierarchy of agents, and when inter-agent communication is worth its cost. We present GRADE (Gated Routing and Adaptive Depth for Efficient Reasoning), a hierarchical multi-agent system in which four lightweight learned gates jointly govern agent selection, hierarchy depth, inter-agent communication, and branch pruning. Training uses CoGRPO (Collaborative Group-Relative Policy Optimization), a novel critic-free recipe that adapts GRPO to multi-agent hierarchies and assigns a shared advantage signal to every gate and agent that participated in a rollout. Agent models are drawn from a hot-swappable Expert Registry; per-agent calibration maps allow experts to be replaced at inference time without retraining. At $\\sim$17B average active parameters, GRADE outperforms all baselines on GSM8K, MMLUPro, and GPQA, surpassing the strongest baseline by 4.8 points on MMLUPro at half the active compute. On AIME-2025, where model depth dominates, GRADE remains competitive to existing frameworks. Ablations isolate the hierarchy and masked cross-attention as the largest contributors to accuracy, and show that per-agent calibration is necessary for safe hot-swapping.</summary>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-07-12T16:58:21Z</published>\n    <ns1:primary_category term=\"cs.AI\" />\n    <author>\n      <name>Sudipto Ghosh</name>\n    </author>\n    <author>\n      <name>Tanmoy Chakraborty</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Route%2C+Communicate%2C+and+Reason%3A+Gated+Routing+and+Adaptive+Depth+for+Efficient+Multi-Agent+Reasoning&query.author=Sudipto+Ghosh&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 5671,
+   "items": [
+    {
+     "DOI": "10.18653/2026.findings-emnlp.2077",
+     "title": [
+      "TRIPPULSE: Multi-Agent Travel Planning with Review-Grounded Reasoning"
+     ],
+     "author": [
+      {
+       "given": "Priyanshu",
+       "family": "Karmakar",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Borru Vijay",
+       "family": "Sai",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shubhojit",
+       "family": "Mallick",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Abhik",
+       "family": "Jana",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Shreya",
+       "family": "Ghosh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Manish",
+       "family": "Gupta",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Findings of the Association for Computational Linguistics: EMNLP 2026"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.6167431",
+     "title": [
+      "The Cognitive Settlement Layer (CSL): A Multi-Agent AI Framework for Dynamic Securities Settlement Routing"
+     ],
+     "author": [
+      {
+       "given": "Saumyajit",
+       "family": "Ghosh",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/rait65068.2025.11088893",
+     "title": [
+      "DR − CoT: A Multi-Agent Framework for Enhanced Reasoning in Large Language Models"
+     ],
+     "author": [
+      {
+       "given": "Hasim",
+       "family": "Ali",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Pamir",
+       "family": "Ghosh",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Abhijit",
+       "family": "Sharma",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2025 6th International Conference on Recent Advances in Information Technology (RAIT)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        3,
+        6
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        3,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/bs.pmbts.2026.03.010",
+     "title": [
+      "AI in multi-omics analysis in cancer"
+     ],
+     "author": [
+      {
+       "given": "Koushikee",
+       "family": "Ghosh",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Suditi",
+       "family": "Saha",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sudipto",
+       "family": "Saha",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Progress in Molecular Biology and Translational Science",
+      "Artificial Intelligence for Multi-omics Analysis Part B"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/syscon53073.2023.10131077",
+     "title": [
+      "A Gradient Descent Multi-Algorithm Grid Search Optimization of Deep Learning for Sensor Fusion"
+     ],
+     "author": [
+      {
+       "given": "Thomas M.",
+       "family": "Booth",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sudipto",
+       "family": "Ghosh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2023 IEEE International Systems Conference (SysCon)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        4,
+        17
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        4,
+        17
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.24963/ijcai.2026/799",
+     "title": [
+      "ArogyaSutra: A Multi-Agent Framework for Multimodal Medical Reasoning in Indic Languages"
+     ],
+     "author": [
+      {
+       "given": "Tanmoy Kanti",
+       "family": "Halder",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Akash",
+       "family": "Ghosh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Subhadip",
+       "family": "Baidya",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Arijit",
+       "family": "Roy",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sriparna",
+       "family": "Saha",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        9
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

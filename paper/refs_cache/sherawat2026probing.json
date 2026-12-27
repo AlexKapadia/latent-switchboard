@@ -1,0 +1,336 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2612.09388": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2612.09388v1</id>\n    <title>Do LLM Agents Know When They Will Fail? Probing Trajectory-Level Outcome Signals in Interactive Decision-Making</title>\n    <updated>2026-12-06T04:43:18Z</updated>\n    <link href=\"https://arxiv.org/abs/2612.09388v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2612.09388v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Large language models deployed as interactive agents make sequences of decisions in stateful environments. Whether they internally represent how a trajectory will end remains unknown. We show that they do. What is decodable depends on how success and failure are organized in activation space, not on model capability or scale. We probe the residual stream of five models from two families (7B to 72B) on WebShop and ALFWorld trajectories, selecting layers on held-out data and scoring outcomes per trajectory. A centroid-difference probe reaches AUROC 0.577 to 0.851 across all ten model-environment combinations. Layer-0 embeddings stay near chance, so the signal is computed by the model, not inherited from the prompt. A five-part confound protocol rules out prompt length, action identity, task memorization, and task difficulty; under an independent difficulty measure the signal survives stratification into easy, medium, and hard terciles. It emerges within the first three decision steps and follows a severity gradient that holds across models: exploration failures are easiest to detect, near-misses hardest. Activation patching then asks what this representation is for. Substituting a successful trajectory's hidden state into a failing episode and replaying it live in the environment never improves final reward, at either patching scale. The outcome representation behaves as a distributed summary of what the agent has done, not a control variable the agent can steer.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-12-06T04:43:18Z</published>\n    <ns1:comment>Includes supplementary material</ns1:comment>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Kamal Sherawat</name>\n    </author>\n    <author>\n      <name>Sheng Liu</name>\n    </author>\n    <author>\n      <name>Morteza Ziyadi</name>\n    </author>\n    <author>\n      <name>Ming Jin</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Do+LLM+Agents+Know+When+They+Will+Fail%3F+Probing+Trajectory-Level+Outcome+Signals+in+Interactive+Decision-Making&query.author=Kamal+Sherawat&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 3271,
+   "items": [
+    {
+     "DOI": "10.4018/978-1-7998-5820-1.ch002",
+     "title": [
+      "Strategic Decision Making"
+     ],
+     "subtitle": [
+      "The Innovation and Implementation of a New Sourcing Solution"
+     ],
+     "author": [
+      {
+       "given": "Anju",
+       "family": "Kamal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Advances in Human Resources Management and Organizational Development",
+      "Cases on Critical Practices for Modern and Future Human Resources Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        3,
+        26
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        3,
+        26
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4018/978-1-6684-4503-7.ch027",
+     "title": [
+      "Strategic Decision Making"
+     ],
+     "subtitle": [
+      "The Innovation and Implementation of a New Sourcing Solution"
+     ],
+     "author": [
+      {
+       "given": "Anju",
+       "family": "Kamal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Research Anthology on Business Continuity and Navigating Times of Crisis"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     },
+     "DOI": "10.13107/ti.2017.v03i01.036",
+     "type": "journal-article",
+     "title": [
+      "Decision Making in Acetabulum Fractures – When to Operate and When Not to?"
+     ],
+     "author": [
+      {
+       "given": "Raja Bhaskara",
+       "family": "Kanakeshwar",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Ramesh",
+       "family": "Perumal",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "C Arun",
+       "family": "Kamal",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "J",
+       "family": "Dheenadhayalan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     },
+     "container-title": [
+      "Trauma International"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1201/9781003497219-1",
+     "title": [
+      "Fuzzy decision-making"
+     ],
+     "author": [
+      {
+       "given": "Rishu",
+       "family": "Arora",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gagandeep",
+       "family": "Kaur",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kamal",
+       "family": "Kumar",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Strategic Fuzzy Extensions and Decision-making Techniques"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        6,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        6,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.63512/23k22-c6r4b",
+     "title": [
+      "Public Participation in Local Level Decision Making in Bangladesh: A Study of the Role of Ward-Sabha"
+     ],
+     "author": [
+      {
+       "given": "Muhammad Mustofa",
+       "family": "Kamal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "SUST Journal of Social Sciences"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1201/9781003598152-127",
+     "title": [
+      "Artificial intelligence and electoral decision-making"
+     ],
+     "author": [
+      {
+       "given": "Roop",
+       "family": "Kamal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jaspreet",
+       "family": "Kaur",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Recent Advances in Sciences, Engineering, Information Technology &amp; Management"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        24
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        24
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

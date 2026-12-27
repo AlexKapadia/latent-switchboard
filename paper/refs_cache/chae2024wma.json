@@ -1,0 +1,570 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2410.13232": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2410.13232v2</id>\n    <title>Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation</title>\n    <updated>2025-03-29T08:59:09Z</updated>\n    <link href=\"https://arxiv.org/abs/2410.13232v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2410.13232v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Large language models (LLMs) have recently gained much attention in building autonomous agents. However, the performance of current LLM-based web agents in long-horizon tasks is far from optimal, often yielding errors such as repeatedly buying a non-refundable flight ticket. By contrast, humans can avoid such an irreversible mistake, as we have an awareness of the potential outcomes (e.g., losing money) of our actions, also known as the \"world model\". Motivated by this, our study first starts with preliminary analyses, confirming the absence of world models in current LLMs (e.g., GPT-4o, Claude-3.5-Sonnet, etc.). Then, we present a World-model-augmented (WMA) web agent, which simulates the outcomes of its actions for better decision-making. To overcome the challenges in training LLMs as world models predicting next observations, such as repeated elements across observations and long HTML inputs, we propose a transition-focused observation abstraction, where the prediction objectives are free-form natural language descriptions exclusively highlighting important state differences between time steps. Experiments on WebArena and Mind2Web show that our world models improve agents' policy selection without training and demonstrate our agents' cost- and time-efficiency compared to recent tree-search-based agents.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2024-10-17T05:37:00Z</published>\n    <ns1:comment>ICLR 2025</ns1:comment>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Hyungjoo Chae</name>\n    </author>\n    <author>\n      <name>Namyoung Kim</name>\n    </author>\n    <author>\n      <name>Kai Tzu-iunn Ong</name>\n    </author>\n    <author>\n      <name>Minju Gwak</name>\n    </author>\n    <author>\n      <name>Gwanwoo Song</name>\n    </author>\n    <author>\n      <name>Jihoon Kim</name>\n    </author>\n    <author>\n      <name>Sunghwan Kim</name>\n    </author>\n    <author>\n      <name>Dongha Lee</name>\n    </author>\n    <author>\n      <name>Jinyoung Yeo</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Web+Agents+with+World+Models%3A+Learning+and+Leveraging+Environment+Dynamics+in+Web+Navigation&query.author=Hyungjoo+Chae&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 2094,
+   "items": [
+    {
+     "DOI": "10.52202/085713-2127",
+     "title": [
+      "Web-Shepherd: Advancing PRMs for Reinforcing Web Agents"
+     ],
+     "author": [
+      {
+       "given": "Hyungjoo",
+       "family": "Chae",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Seonghwan",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Junhee",
+       "family": "Cho",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Seungone",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Seungjun",
+       "family": "Moon",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gyeom",
+       "family": "Hwangbo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dongha",
+       "family": "Lim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Minjin",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yeonjun",
+       "family": "Hwang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Minju",
+       "family": "Gwak",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dongwook",
+       "family": "Choi",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Minseok",
+       "family": "Kang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gwanhoon",
+       "family": "Im",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "ByeongUng",
+       "family": "Cho",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hyojun",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jun",
+       "family": "Han",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Taeyoon",
+       "family": "Kwon",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Minju",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Beong-woo",
+       "family": "Kwak",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dongjin",
+       "family": "Kang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jinyoung",
+       "family": "Yeo",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Advances in Neural Information Processing Systems 38"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1300/j138v04n01_04",
+     "title": [
+      "Evaluating Sources of Drug Information on the World Wide Web"
+     ],
+     "author": [
+      {
+       "given": "Laura",
+       "family": "Kelley",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Susan",
+       "family": "Chae",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Health Care on the Internet"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2000,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2000,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.3938/jkps.74.731",
+     "type": "journal-article",
+     "title": [
+      "Analysis and Correction of Web Documents’ Non-Compliance with Web Standards"
+     ],
+     "author": [
+      {
+       "given": "So-Young",
+       "family": "Chae",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Chang-Yong",
+       "family": "Lee",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        4,
+        18
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of the Korean Physical Society"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1007/978-3-540-74484-9_79",
+     "title": [
+      "Building Web Application Fragments Using Presentation Framework"
+     ],
+     "author": [
+      {
+       "given": "Junghwa",
+       "family": "Chae",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Computational Science and Its Applications – ICCSA 2007"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/smc.2017.8122838",
+     "title": [
+      "Incremental maintenance of C-Rank scores in dynamic web environment"
+     ],
+     "author": [
+      {
+       "given": "Jangwan",
+       "family": "Koo",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Dong-Jin",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Dong-Kyu",
+       "family": "Chae",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sang-Wook",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2017 IEEE International Conference on Systems, Man, and Cybernetics (SMC)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        10
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2017,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.26700/shuri.2022.12.12.3.53",
+     "title": [
+      "Impact of Transportation Environment on Housing Prices with Lasso Algorithm"
+     ],
+     "author": [
+      {
+       "given": "Osung",
+       "family": "Chae",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jinwoo",
+       "family": "Park",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hyungjoo",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Junghwa",
+       "family": "Kim",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "SH Urban Research &amp; Insight"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        12,
+        31
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        12,
+        31
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a00548031e4647b13042c97c922fadf1-Abstract-Conference.html": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n<title>Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation</title>\n<meta name=\"citation_title\" content=\"Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation\">\n<meta name=\"citation_author\" content=\"Chae, Hyungjoo\">\n<meta name=\"citation_author\" content=\"Kim, Namyoung\">\n<meta name=\"citation_author\" content=\"Ong, Kai\">\n<meta name=\"citation_author\" content=\"Gwak, Minju\">\n<meta name=\"citation_author\" content=\"Song, Gwanwoo\">\n<meta name=\"citation_author\" content=\"Kim, Jihoon\">\n<meta name=\"citation_author\" content=\"Kim, Sunghwan\">\n<meta name=\"citation_author\" content=\"Lee, Dongha\">\n<meta name=\"citation_author\" content=\"Yeo, Jinyoung\">\n<meta name=\"citation_journal_title\" content=\"International Conference on Learning Representations\">\n<meta name=\"citation_volume\" content=\"2025\">\n<meta name=\"citation_firstpage\" content=\"63707\">\n<meta name=\"citation_lastpage\" content=\"63738\">\n<meta name=\"citation_pdf_url\" content=\"https://proceedings.iclr.cc/paper_files/paper/2025/file/a00548031e4647b13042c97c922fadf1-Paper-Conference.pdf\">\n<meta name=\"citation_publication_date\" content=\"2025-05-01\">\n<h1 class=\"paper-title\">Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation</h1>"
+ }
+}

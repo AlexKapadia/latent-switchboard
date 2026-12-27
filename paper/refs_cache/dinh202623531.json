@@ -1,0 +1,454 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2607.23531": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2607.23531v1</id>\n    <title>The JEPA Paradox in Language: The Geometry of Linguistic Alternatives</title>\n    <updated>2026-07-26T08:01:58Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.23531v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2607.23531v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Joint-Embedding Predictive Architectures (JEPAs) are effective for images, video, and audio, yet deterministic JEPA-style latent prediction has not become a standard objective for text encoders. We argue that this gap reflects a mismatch between squared-error latent prediction and the conditional structure of language. The key requirement is conditional concentration: given a context and target location, the target representation should lie near a single meaningful point. Local image prediction often satisfies this through spatial continuity, whereas masked text can admit multiple valid token or span completions whose representations need not share a coherent center. We formalize this mismatch through three conditions---predictability, non-collapse, and low conditional variance---and show how their failure creates centroid degeneracy and collapse pressure in text. Matched I-JEPA and T-JEPA experiments reveal the predicted sequence: mutual-information saturation and elevated target variance precede train--validation instability, effective-rank degeneration, cosine collapse, and poor downstream transfer. The same pattern appears across five independent data seeds, indicating that it is not a sampling artifact. These results do not rule out predictive learning for language; they show that text-compatible JEPA objectives must preserve multiple plausible completions rather than compress them into a single latent point.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-07-26T08:01:58Z</published>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Anh Trac Duc Dinh</name>\n    </author>\n    <author>\n      <name>Khang Nhat Hoang Vo</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=The+JEPA+Paradox+in+Language%3A+The+Geometry+of+Linguistic+Alternatives&query.author=Anh+Trac+Duc+Dinh&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 1493,
+   "items": [
+    {
+     "DOI": "10.18653/v1/2023.eacl-demo.16",
+     "title": [
+      "Linguistic Constructs Represent the Domain Model in Intelligent Language Tutoring"
+     ],
+     "author": [
+      {
+       "given": "Anisia",
+       "family": "Katinskaia",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jue",
+       "family": "Hou",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Anh-duc",
+       "family": "Vu",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Roman",
+       "family": "Yangarber",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/nics54270.2021.9701502",
+     "title": [
+      "An Approach to Evaluate Alternatives in Multi-Attribute Decision Making Problems based on Linguistic Many-Valued Logic"
+     ],
+     "author": [
+      {
+       "given": "Phuong Le",
+       "family": "Anh",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hoai Nhan",
+       "family": "Tran",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Dinh Khang",
+       "family": "Tran",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2021 8th NAFOSTED Conference on Information and Computer Science (NICS)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        21
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2027
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-981-92-2600-9_2",
+     "type": "book-chapter",
+     "title": [
+      "Self-supervised ViT for Endoscopy: I-JEPA Pretraining with Label-Free Diffusion Assessment"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0004-6329-7785",
+       "authenticated-orcid": false,
+       "given": "Nguyen Duong",
+       "family": "Hung",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0007-2202-6825",
+       "authenticated-orcid": false,
+       "given": "Hoang Danh",
+       "family": "Quan",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-6690-5222",
+       "authenticated-orcid": false,
+       "given": "Ho Viet Duc",
+       "family": "Luong",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0001-9975-3357",
+       "authenticated-orcid": false,
+       "given": "Lang Hong Nguyet",
+       "family": "Anh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9358-6201",
+       "authenticated-orcid": false,
+       "given": "Nguyen Thi",
+       "family": "Thuy",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9254-1327",
+       "authenticated-orcid": false,
+       "given": "Dinh Viet",
+       "family": "Sang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        12
+       ]
+      ]
+     },
+     "container-title": [
+      "Communications in Computer and Information Science",
+      "Information and Communication Technology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/ifuzzy.2012.6409680",
+     "title": [
+      "Linguistic reasoning based on generalized modus ponens with linguistic modifiers and hedge moving rules"
+     ],
+     "author": [
+      {
+       "given": "Le Anh",
+       "family": "Phuong",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tran",
+       "family": "Dinh Khang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2012 International conference on Fuzzy Theory and Its Applications (iFUZZY2012)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        11
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2012,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/urke.2012.6319528",
+     "title": [
+      "A deductive method in linguistic reasoning"
+     ],
+     "author": [
+      {
+       "family": "Le Anh Phuong",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "family": "Tran Dinh Khang",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2012 2nd International Conference on Uncertainty Reasoning and Knowledge Engineering"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2012,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/access.2026.3690126",
+     "title": [
+      "Hybrid Geometry- and Measurement-Based UWA-MIMO Channel Modeling"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-1414-4032",
+       "authenticated-orcid": false,
+       "given": "van Duc",
+       "family": "Nguyen",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0006-9907-4510",
+       "authenticated-orcid": false,
+       "given": "Dinh Khoa",
+       "family": "Phan",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Hoang Anh",
+       "family": "Nguyen",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Trinh van",
+       "family": "Chien",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Matthias",
+       "family": "Pätzold",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "IEEE Access"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

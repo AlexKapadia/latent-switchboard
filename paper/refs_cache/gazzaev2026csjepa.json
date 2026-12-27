@@ -1,0 +1,344 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2607.28443": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2607.28443v3</id>\n    <title>One Future, Every Robot: Label-Efficient Collective-State Prediction with Decentralized JEPA</title>\n    <updated>2026-08-06T17:23:43Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.28443v3\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2607.28443v3\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Decentralized robots often need a common view of what their team is becoming, even though each robot sees different evidence and cannot rely on a central estimate or output-level consensus. We ask whether compatible collective-state predictions can emerge under this constraint. Collective-State JEPA (CS-JEPA) trains every robot to predict the same fixed-width latent future from its own history and bounded neighbor messages, with no agreement loss; predictions and plans are never pooled at deployment. In a fresh independent replication, agreement improves for every seed and every evaluated split. Accuracy improves at the same time, ruling out the uninformative solution in which all robots merely collapse to one prediction: relative to capacity-matched raw-future reconstruction, collective-state error falls by 28.4 percent in distribution and by 64.4 to 75.6 percent under topology and swarm-size shift. Translation-free and crossed-pretraining controls preserve this joint result, while action-conditioned and rigid-body evaluations show that the receiver-local representation supports independent decisions. A shared latent future can therefore align decentralized predictions without consensus training while preserving useful, label-efficient information.</summary>\n    <category term=\"cs.RO\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-07-30T16:16:08Z</published>\n    <ns1:comment>Submitted to IEEE ICRA 2027</ns1:comment>\n    <ns1:primary_category term=\"cs.RO\" />\n    <author>\n      <name>Alan-Barsag Gazzaev</name>\n    </author>\n    <author>\n      <name>Alexey Gavrilov</name>\n    </author>\n    <author>\n      <name>Sergey Muravyov</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=One+Future%2C+Every+Robot%3A+Label-Efficient+Collective-State+Prediction+with+Decentralized+JEPA&query.author=Alan-Barsag+Gazzaev&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 11418,
+   "items": [
+    {
+     "DOI": "10.1007/978-3-642-15763-9_19",
+     "title": [
+      "Brief Announcement: Decentralized Network Bandwidth Prediction"
+     ],
+     "author": [
+      {
+       "given": "Sukhyun",
+       "family": "Song",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Pete",
+       "family": "Keleher",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bobby",
+       "family": "Bhattacharjee",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Alan",
+       "family": "Sussman",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Lecture Notes in Computer Science",
+      "Distributed Computing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2010
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2010
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.64628/ab.4ygysksrg",
+     "title": [
+      "One day we’ll kick ourselves for scrapping collective insurance"
+     ],
+     "author": [
+      {
+       "given": "Alan",
+       "family": "Shipman",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        5,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4324/9780429295690-7",
+     "title": [
+      "Every Voice, Every Vote Counts"
+     ],
+     "author": [
+      {
+       "given": "Alan G.",
+       "family": "Vaughan",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Cultural Complexes and the Soul of America"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        5,
+        7
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        5,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2011,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.3103/s1068798x11090140",
+     "type": "journal-article",
+     "title": [
+      "Axial error of gears and the tooth stress state in involute gear systems"
+     ],
+     "author": [
+      {
+       "given": "V. I.",
+       "family": "Korotkin",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "D. A.",
+       "family": "Gazzaev",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2011,
+        10,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Russian Engineering Research"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2011,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2307/2951496",
+     "title": [
+      "A Unique Informationally Efficient and Decentralized Mechanism with Fair Outcomes"
+     ],
+     "author": [
+      {
+       "given": "Xavier",
+       "family": "Calsamiglia",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Alan",
+       "family": "Kirman",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Econometrica"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1993,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        1993,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1109/infcom.2011.5935251",
+     "title": [
+      "Decentralized, accurate, and low-cost network bandwidth prediction"
+     ],
+     "author": [
+      {
+       "given": "Sukhyun",
+       "family": "Song",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Pete",
+       "family": "Keleher",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Bobby",
+       "family": "Bhattacharjee",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Alan",
+       "family": "Sussman",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "2011 Proceedings IEEE INFOCOM"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2011,
+        4
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2011,
+        4
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

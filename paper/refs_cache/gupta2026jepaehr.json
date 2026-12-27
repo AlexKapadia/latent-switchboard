@@ -1,0 +1,309 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2610.29528": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2610.29528v1</id>\n    <title>Are Joint-Embedding Predictive Objectives Effective for Longitudinal EHRs?</title>\n    <updated>2026-10-21T10:18:40Z</updated>\n    <link href=\"https://arxiv.org/abs/2610.29528v1\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2610.29528v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>Masked language modelling (MLM) is the dominant pretraining objective for transformer encoders applied to longitudinal electronic health records (EHRs). However, reconstructing individual events may overemphasise noisy or weakly informative observations and does not explicitly encourage learning higher-level patient states. Joint-Embedding Predictive Architectures (JEPAs) instead learn by predicting representations in latent space and have shown strong performance in a variety of domains. In this paper, we investigate to what extent JEPA can be adapted to EHR sequence representation. Our empirical investigation using MIMIC-IV shows that although all three of our JEPA formulations train stably without representational collapse, they consistently underperform standard MLM. We find that target size, not target heterogeneity, increases prediction error, yet reducing the target size does not recover downstream performance. This suggests that stable latent prediction alone is insufficient for competitive EHR representation learning and highlights the challenge of defining clinically meaningful latent targets for EHR.</summary>\n    <category term=\"cs.LG\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2026-10-21T10:18:40Z</published>\n    <ns1:primary_category term=\"cs.LG\" />\n    <author>\n      <name>Ashvin Gupta</name>\n    </author>\n    <author>\n      <name>Brendan Delaney</name>\n    </author>\n    <author>\n      <name>Alessandra Russo</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=Are+Joint-Embedding+Predictive+Objectives+Effective+for+Longitudinal+EHRs%3F&query.author=Ashvin+Gupta&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 4736,
+   "items": [
+    {
+     "DOI": "10.1201/9781003094210-4",
+     "title": [
+      "PR Wallet-Based Blockchain Access Protocol to Secure EHRs"
+     ],
+     "author": [
+      {
+       "given": "Mehul",
+       "family": "Gupta",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Blockchain and IoT Integration"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        9
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.knee.2008.04.006",
+     "title": [
+      "How critical are the tibiofemoral joint reaction forces during frequent squatting in Asian populations?"
+     ],
+     "author": [
+      {
+       "given": "Ashvin",
+       "family": "Thambyah",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "The Knee"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2008,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1097/icu.0000000000000333",
+     "title": [
+      "Current and effective advantages of femto phacoemulsification"
+     ],
+     "author": [
+      {
+       "given": "Ashvin",
+       "family": "Agarwal",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Soosan",
+       "family": "Jacob",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Current Opinion in Ophthalmology"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2017,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        6
+       ]
+      ]
+     },
+     "DOI": "10.1142/s0219686723500142",
+     "type": "journal-article",
+     "title": [
+      "A Novel Methodology for Welding Joint in Complex Structures: 2-Piece Coplanar Cruci-Trap Welded Joint"
+     ],
+     "author": [
+      {
+       "given": "Ashvin D.",
+       "family": "Patel",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Pratik",
+       "family": "Shah",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        6,
+        29
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Advanced Manufacturing Systems"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1016/j.knee.2007.05.002",
+     "title": [
+      "Contact stresses in both compartments of the tibiofemoral joint are similar even when larger forces are applied to the medial compartment"
+     ],
+     "author": [
+      {
+       "given": "Ashvin",
+       "family": "Thambyah",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "The Knee"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2007,
+        8
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2007,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.5005/jp/books/11904_6",
+     "title": [
+      "Educational Objectives"
+     ],
+     "author": [
+      {
+       "given": "Daljit",
+       "family": "Singh",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tejinder",
+       "family": "Singh",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Piyush",
+       "family": "Gupta",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "book-chapter",
+     "container-title": [
+      "Principles of Medical Education"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     },
+     "published-online": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

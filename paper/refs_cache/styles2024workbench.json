@@ -1,0 +1,512 @@
+{
+ "https://export.arxiv.org/api/query?max_results=1&id_list=2405.00823": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": "<feed><entry xmlns=\"http://www.w3.org/2005/Atom\" xmlns:ns1=\"http://arxiv.org/schemas/atom\">\n    <id>http://arxiv.org/abs/2405.00823v2</id>\n    <title>WorkBench: a Benchmark Dataset for Agents in a Realistic Workplace Setting</title>\n    <updated>2024-08-03T12:41:29Z</updated>\n    <link href=\"https://arxiv.org/abs/2405.00823v2\" rel=\"alternate\" type=\"text/html\" />\n    <link href=\"https://arxiv.org/pdf/2405.00823v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\" />\n    <summary>We introduce WorkBench: a benchmark dataset for evaluating agents' ability to execute tasks in a workplace setting. WorkBench contains a sandbox environment with five databases, 26 tools, and 690 tasks. These tasks represent common business activities, such as sending emails and scheduling meetings. The tasks in WorkBench are challenging as they require planning, tool selection, and often multiple actions. If a task has been successfully executed, one (or more) of the database values may change. The correct outcome for each task is unique and unambiguous, which allows for robust, automated evaluation. We call this key contribution outcome-centric evaluation. We evaluate five existing ReAct agents on WorkBench, finding they successfully complete as few as 3% of tasks (Llama2-70B), and just 43% for the best-performing (GPT-4). We further find that agents' errors can result in the wrong action being taken, such as an email being sent to the wrong person. WorkBench reveals weaknesses in agents' ability to undertake common business activities, raising questions about their use in high-stakes workplace settings. WorkBench is publicly available as a free resource at https://github.com/olly-styles/WorkBench.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <category term=\"cs.MA\" scheme=\"http://arxiv.org/schemas/atom\" />\n    <published>2024-05-01T19:07:03Z</published>\n    <ns1:primary_category term=\"cs.CL\" />\n    <author>\n      <name>Olly Styles</name>\n    </author>\n    <author>\n      <name>Sam Miller</name>\n    </author>\n    <author>\n      <name>Patricio Cerda-Mardini</name>\n    </author>\n    <author>\n      <name>Tanaya Guha</name>\n    </author>\n    <author>\n      <name>Victor Sanchez</name>\n    </author>\n    <author>\n      <name>Bertie Vidgen</name>\n    </author>\n  </entry>\n  </feed>"
+ },
+ "https://api.crossref.org/works?query.title=WorkBench%3A+a+Benchmark+Dataset+for+Agents+in+a+Realistic+Workplace+Setting&query.author=Olly+Styles&rows=6&select=DOI%2Ctitle%2Csubtitle%2Cauthor%2Ctype%2Ccontainer-title%2Cissued%2Cpublished-print%2Cpublished-online": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "facets": {},
+   "total-results": 26,
+   "items": [
+    {
+     "DOI": "10.52202/087200-0239",
+     "title": [
+      "WorkBench: a Benchmark Dataset for Agents in a Realistic Workplace Setting"
+     ],
+     "author": [
+      {
+       "given": "Olly",
+       "family": "Styles",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sam",
+       "family": "Miller",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Patricio",
+       "family": "Cerda-Mardini",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tanaya",
+       "family": "Guha",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Victor",
+       "family": "Sanchez",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bertie",
+       "family": "Vidgen",
+       "sequence": "additional",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "proceedings-article",
+     "container-title": [
+      "First Annual Conference on Language Modeling (COLM 2024)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.12968/ppcc.2007.4.12.38028",
+     "title": [
+      "Special needs in the home setting"
+     ],
+     "author": [
+      {
+       "given": "Adele",
+       "family": "Styles",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Practical Professional Child Care"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2007,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2007,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.4000/cy.9603",
+     "title": [
+      "Indian Ocean networks of Daʿwa, Tijāra, and Khizāna: The Bohras as Manuscript Agents in Yemen"
+     ],
+     "author": [
+      {
+       "given": "Olly",
+       "family": "Akkerman",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "Arabian Humanities"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2023
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.64628/aa.7vs5p4dxn",
+     "title": [
+      "Embracing the unknown is the key to tapping workplace talent"
+     ],
+     "author": [
+      {
+       "given": "Chris",
+       "family": "Styles",
+       "sequence": "first",
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "type": "posted-content",
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        4,
+        13
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.1186/isrctn17963123",
+     "title": [
+      "Evaluation of the best practice in setting year 7 and 8 students within English and mathematics"
+     ],
+     "author": [
+      {
+       "given": "Ben",
+       "family": "Styles",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "dataset",
+     "container-title": [
+      "http://isrctn.com/"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        10,
+        13
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.12968/bjon.2008.17.20.45121",
+     "title": [
+      "Consequences of workplace violence directed at nurses"
+     ],
+     "author": [
+      {
+       "given": "Rose",
+       "family": "Chapman",
+       "sequence": "first",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Laura",
+       "family": "Perry",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Irene",
+       "family": "Styles",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Shane",
+       "family": "Combs",
+       "sequence": "additional",
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "type": "journal-article",
+     "container-title": [
+      "British Journal of Nursing"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2008,
+        11,
+        1
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2008,
+        11,
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 6,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ },
+ "https://api.crossref.org/works/10.52202/087200-0239": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      17
+     ]
+    ],
+    "date-time": "2026-12-17T08:17:18Z",
+    "timestamp": 1797495438007,
+    "version": "4.11.3"
+   },
+   "publisher-location": "Philadelphia, Pennsylvania, USA",
+   "reference-count": 0,
+   "publisher": "COLM (Conference on Language Modeling)",
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "DOI": "10.52202/087200-0239",
+   "type": "proceedings-article",
+   "created": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      15
+     ]
+    ],
+    "date-time": "2026-12-15T21:06:05Z",
+    "timestamp": 1797368765000
+   },
+   "page": "5757-5795",
+   "source": "Crossref",
+   "is-referenced-by-count": 1,
+   "title": [
+    "WorkBench: a Benchmark Dataset for Agents in a Realistic Workplace Setting"
+   ],
+   "prefix": "10.52202",
+   "author": [
+    {
+     "given": "Olly",
+     "family": "Styles",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Sam",
+     "family": "Miller",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Patricio",
+     "family": "Cerda-Mardini",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Tanaya",
+     "family": "Guha",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Victor",
+     "family": "Sanchez",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Bertie",
+     "family": "Vidgen",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "29733",
+   "event": {
+    "name": "First Annual Conference on Language Modeling (COLM 2024)",
+    "location": "Philadelphia, Pennsylvania, USA",
+    "acronym": "COLM 2024",
+    "number": "1",
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       10,
+       7
+      ]
+     ]
+    },
+    "end": {
+     "date-parts": [
+      [
+       2024,
+       10,
+       9
+      ]
+     ]
+    }
+   },
+   "container-title": [
+    "First Annual Conference on Language Modeling (COLM 2024)"
+   ],
+   "original-title": [],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      15
+     ]
+    ],
+    "date-time": "2026-12-15T21:07:21Z",
+    "timestamp": 1797368841000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "http://www.proceedings.com/087200-0239.html"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "references-count": 0,
+   "URL": "https://doi.org/10.52202/087200-0239",
+   "relation": {},
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   }
+  }
+ }
+}

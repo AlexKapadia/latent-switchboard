@@ -1,0 +1,211 @@
+{
+ "https://api.crossref.org/works/10.1145/174666.174668": {
+  "status": "ok",
+  "accessed": "2026-12-27",
+  "body": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      26
+     ]
+    ],
+    "date-time": "2026-12-26T18:13:26Z",
+    "timestamp": 1798308806897,
+    "version": "4.11.3"
+   },
+   "reference-count": 168,
+   "publisher": "Association for Computing Machinery (ACM)",
+   "issue": "1",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        1994,
+        3,
+        1
+       ]
+      ],
+      "date-time": "1994-03-01T00:00:00Z",
+      "timestamp": 762480000000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+   },
+   "short-container-title": [
+    "ACM Comput. Surv."
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      1994,
+      3
+     ]
+    ]
+   },
+   "DOI": "10.1145/174666.174668",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2002,
+      7,
+      27
+     ]
+    ],
+    "date-time": "2002-07-27T07:32:04Z",
+    "timestamp": 1027755124000
+   },
+   "page": "87-119",
+   "update-policy": "https://doi.org/10.1145/crossmark-policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 2229,
+   "title": [
+    "The interdisciplinary study of coordination"
+   ],
+   "prefix": "10.1145",
+   "volume": "26",
+   "author": [
+    {
+     "given": "Thomas W.",
+     "family": "Malone",
+     "sequence": "first",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kevin",
+     "family": "Crowston",
+     "sequence": "additional",
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "320",
+   "published-online": {
+    "date-parts": [
+     [
+      1994,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "ACM Computing Surveys"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://dl.acm.org/doi/10.1145/174666.174668",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://dl.acm.org/doi/pdf/10.1145/174666.174668",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      6,
+      18
+     ]
+    ],
+    "date-time": "2025-06-18T16:26:17Z",
+    "timestamp": 1750263977000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://dl.acm.org/doi/10.1145/174666.174668"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      1994,
+      3
+     ]
+    ]
+   },
+   "references-count": 168,
+   "journal-issue": {
+    "issue": "1",
+    "published-print": {
+     "date-parts": [
+      [
+       1994,
+       3
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "10.1145/174666.174668"
+   ],
+   "URL": "https://doi.org/10.1145/174666.174668",
+   "relation": {},
+   "ISSN": [
+    "0360-0300",
+    "1557-7341"
+   ],
+   "issn-type": [
+    {
+     "value": "0360-0300",
+     "type": "print"
+    },
+    {
+     "value": "1557-7341",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      1994,
+      3
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "1994-03-01",
+     "order": 2,
+     "name": "published",
+     "label": "Published",
+     "group": {
+      "name": "publication_history",
+      "label": "Publication History"
+     }
+    }
+   ]
+  }
+ }
+}
