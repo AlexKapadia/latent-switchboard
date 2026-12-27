@@ -15,3 +15,5 @@
 - Test splits are never touched before the Phase 2 freeze in `PREREGISTRATION.md`. Development runs go to `runs/`, confirmatory results to `results/`.
 - No personal names or email addresses in any web request. Use a generic client name.
 - Python environment: `uv`, Python 3.11, versions pinned in `uv.lock`. Run things with `uv run`.
+- The laptop is shared with Alex's other jobs. One GPU job at a time; check load, swap and memory before starting anything heavy; cap CPU threads in every brief.
+- At the very end, delete all downloaded model weights (see `STATE.md` for exactly which). Not before.

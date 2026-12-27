@@ -21,6 +21,9 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - 2026-12-27: "do all of our own experiments also and there are other datasets you can try with." Every reported number comes from our own runs. Use more datasets than the brief names; the pre-registration separates primary datasets (per hypothesis) from robustness datasets.
 - 2026-12-27: Alex named his inspiration: "The Economics of Intelligence" (Imas, Koh and Legg, Google DeepMind, 2026; he recalled it as "Automating Intelligence") and its "supercooperative AI" regime. He wants it used as background and motivation ("to help get to super coordination"). Topic `t10_econ_coordination` added to the review. The paper's Introduction uses it as motivation, with claims limited to what our study actually tests (the routing step of one supervisor system).
 - 2026-12-27: Alex judged the test data "nowhere near enough". Standing rule from now on: test on large, established data for every hypothesis. Done so far: `PREREGISTRATION.md` 12.3 (extended event-log evaluation with more logs and two label-rich tasks, fixed before any test result); a data engineer is obtaining the extra logs; a scout is vetting a second task benchmark and larger public trace sets.
+- 2026-12-27: Alex fixed the worker model: the 9-billion-parameter model (`qwen3.5:9b-q4_K_M`). The smaller-worker test was cancelled.
+- 2026-12-27: Alex: model runs must not interfere with other agents' work on this laptop (ours, and his own other jobs, which also run here). Rules: one GPU job at a time; CPU jobs capped and staggered (check `uptime`, swap and memory before launching anything heavy; do not launch a new heavy job while load is above about 12 or swap is nearly full); at most two models resident in Ollama.
+- 2026-12-27: Alex: when the project is completely finished with all models, delete every downloaded model weight from disk. This is authorised in advance for: everything under `~/.ollama/models` (all of it was downloaded by this project: qwen3.5, gemma4, ministral-3, all-minilm; about 35 GB) and the `sentence-transformers/all-MiniLM-L6-v2` files in `~/.cache/huggingface`. Do it only at the very end (after the final audit and any reviewer-requested reruns), list what was deleted in `LOG.md`, and keep tags and digests in the paper so the models can be downloaded again. Do not delete anything else.
 
 ## Done
 
@@ -31,6 +34,7 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - Stage 2, Phase 1: `PREREGISTRATION.md` committed (843000d).
 - Stage 3A: event logs (BPI 2012, BPI 2017, Sepsis, Traffic Fines) obtained, verified against 4TU's published checksums, labelled and split; counts match the published tables. Deviations 8 to 10 recorded. `results/TEST_ACCESS.md` started.
 - Literature topic t10 (economics of coordination): matrix now 549 records, 212 read in full.
+- Agent-side data vetted (`literature/data_scout_agents.md`); additions fixed in `PREREGISTRATION.md` 12.3 (BFCL multi-turn as second live benchmark; published WorkBench runs for H2; Nebius OpenHands trajectories, 67,074 runs, for H5).
 - Stage 9 code: `src/eventjepa/stats.py` and `scripts/aggregate.py` implement the section 9 decision rules (70 tests), written before any confirmatory result; readings fixed in `PREREGISTRATION.md` 12.2.
 - Stage 3B: public agent traces downloaded, pinned, converted (manager reran 35 tests and the statistics).
 - Free tools installed: Tectonic, elan (Lean), Ollama, Poppler.
@@ -39,7 +43,7 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 
 - Testbed engineer (brief `briefs/stage4_testbed.md`): system built; pilot on training templates running (`runs/pilot/run.log`); task counts cut to 27 per model (model choice) and 54 (main runs) to stay near four hours. No ceiling or headroom figure yet.
 - Extended event-log data engineer (brief `briefs/stage3c_data_eventlogs_extended.md`): more and larger logs, next-activity and remaining-time tasks for every log.
-- Agent-data scout (brief `briefs/stage3d_scout_agent_data.md`): second benchmark for H1 and H2, larger trace sets for H5, logged routing decisions.
+- Waiting to launch (machine is busy): extended agent-side data engineer (brief `briefs/stage3e_data_agent_extended.md`): Nebius SWE-rebench OpenHands trajectories for H5, the WorkBench authors' published runs for H2, BFCL multi-turn data for the second live benchmark. Launch when a CPU job finishes.
 - H5 monitoring engineer (brief `briefs/stage7_h5_monitoring.md`): JEPA prediction-error score on the first k steps of MAADBench-Full runs, development rooms only. Design and split fixed in `PREREGISTRATION.md` 12.1 beforehand.
 - References engineer (brief `briefs/stage12_references.md`): `paper/refs.bib`, `scripts/check_refs.py`, `make refs`.
 - Event-log experiment engineer (brief `briefs/stage6_eventlog_experiments.md`): all arms, search and five-seed runs on training and validation data only (H3, H4). CPU only, so the GPU stays free for the pilot's timings.
