@@ -1,0 +1,285 @@
+{
+  "dataset": "maadbench",
+  "source": {
+    "repo": "hww123/MAADBench-full",
+    "revision": "59d00128e1aa6e497ebdf74a49ecf891214c1584"
+  },
+  "runs": 5200,
+  "steps": 43117,
+  "steps_per_run_quantiles": {
+    "0": 1.0,
+    "5": 5.0,
+    "25": 5.0,
+    "50": 6.0,
+    "75": 10.0,
+    "95": 20.0,
+    "100": 24.0
+  },
+  "agents": {
+    "observer": 22180,
+    "item_manager": 10571,
+    "clue_solver": 8134,
+    "planner": 2232
+  },
+  "n_agents": 4,
+  "successful": 1473,
+  "failed": 3727,
+  "success_share": 0.2833,
+  "failed_natural": 3727,
+  "failed_injected": 0,
+  "n_tasks": 2000,
+  "n_task_groups": 200,
+  "action_types": {
+    "message": 40680,
+    "tool_call": 2437
+  },
+  "systems": {
+    "maadbench/sequential": {
+      "runs": 5200,
+      "steps": 43117,
+      "steps_per_run_quantiles": {
+        "0": 1.0,
+        "5": 5.0,
+        "25": 5.0,
+        "50": 6.0,
+        "75": 10.0,
+        "95": 20.0,
+        "100": 24.0
+      },
+      "agents": {
+        "observer": 22180,
+        "item_manager": 10571,
+        "clue_solver": 8134,
+        "planner": 2232
+      },
+      "n_agents": 4,
+      "successful": 1473,
+      "failed": 3727,
+      "success_share": 0.2833,
+      "failed_natural": 3727,
+      "failed_injected": 0,
+      "n_tasks": 2000,
+      "n_task_groups": 200,
+      "action_types": {
+        "message": 40680,
+        "tool_call": 2437
+      }
+    }
+  },
+  "next_agent": {
+    "sequential all steps": {
+      "runs": 5190,
+      "transitions": 37917,
+      "majority": 0.4821,
+      "markov1": 0.6436,
+      "majority_fold_sd": 0.0056,
+      "markov1_fold_sd": 0.004
+    },
+    "sequential handoffs": {
+      "runs": 5190,
+      "transitions": 33468,
+      "majority": 0.4861,
+      "markov1": 0.7291,
+      "majority_fold_sd": 0.0032,
+      "markov1_fold_sd": 0.0048
+    }
+  },
+  "tasks": {
+    "definition": "clue domain x room x model x tool condition; repeats differ in temperature",
+    "units": 2000,
+    "units_run_at_three_temperatures": 1600,
+    "units_run_once": 400,
+    "with_mixed_outcomes": 337,
+    "within_task_pairs": 674,
+    "groups_with_a_mixed_unit": 142
+  },
+  "room_check": {
+    "rooms": 200,
+    "rooms_with_same_puzzles_and_first_prompt_in_all_runs": 200,
+    "distinct_clue_problems": 407,
+    "clue_problems_used_in_several_rooms": 94,
+    "sets_of_rooms_that_share_no_clue_problem": 93,
+    "largest_linked_sets": {
+      "gsm-hard": 5,
+      "livecodebench": 85
+    }
+  },
+  "failure_auroc": {
+    "fewer_steps": {
+      "pooled": 0.6374,
+      "within_task": 0.8071,
+      "within_task_averaged_over_tasks": 0.8071,
+      "within_task_tied_pairs": 240,
+      "within_task_pairs": 674
+    },
+    "fewer_steps_as_counted_in_source": {
+      "pooled": 0.6168,
+      "within_task": 0.7745,
+      "within_task_averaged_over_tasks": 0.7745,
+      "within_task_tied_pairs": 286,
+      "within_task_pairs": 674
+    },
+    "fewer_steps_without_tool_calls": {
+      "pooled": 0.6105,
+      "within_task": 0.7812,
+      "within_task_averaged_over_tasks": 0.7812,
+      "within_task_tied_pairs": 295,
+      "within_task_pairs": 674
+    },
+    "fewer_steps_repeated_units_only": {
+      "pooled": 0.6336,
+      "within_task": 0.8071,
+      "within_task_averaged_over_tasks": 0.8071,
+      "within_task_tied_pairs": 240,
+      "within_task_pairs": 674
+    },
+    "more_puzzles": {
+      "pooled": 0.7466,
+      "within_task": 0.5,
+      "within_task_averaged_over_tasks": 0.5,
+      "within_task_tied_pairs": 674,
+      "within_task_pairs": 674
+    }
+  },
+  "without_runs_that_had_a_timed_out_call": {
+    "runs": 4238,
+    "failed": 3043,
+    "tasks_with_mixed_outcomes": 177,
+    "fewer_steps": {
+      "pooled": 0.6263,
+      "within_task": 0.758,
+      "within_task_averaged_over_tasks": 0.7571,
+      "within_task_tied_pairs": 146,
+      "within_task_pairs": 343
+    }
+  },
+  "placeholder_tool_calls": {
+    "dropped": 463,
+    "runs": 459,
+    "failed_runs": 434
+  },
+  "pairs_where_both_runs_continue_past_step_k": {
+    "3": {
+      "pairs": 669,
+      "tasks": 335
+    },
+    "4": {
+      "pairs": 669,
+      "tasks": 335
+    },
+    "5": {
+      "pairs": 317,
+      "tasks": 184
+    },
+    "6": {
+      "pairs": 223,
+      "tasks": 136
+    },
+    "8": {
+      "pairs": 223,
+      "tasks": 136
+    },
+    "10": {
+      "pairs": 136,
+      "tasks": 86
+    }
+  },
+  "by_model": {
+    "claude-opus-4-8": {
+      "runs": 400,
+      "successful": 192,
+      "mixed_units": 0,
+      "runs_with_a_timed_out_call": 0,
+      "failed_runs_with_a_timed_out_call": 0
+    },
+    "claude-sonnet-4-6": {
+      "runs": 1200,
+      "successful": 354,
+      "mixed_units": 111,
+      "runs_with_a_timed_out_call": 28,
+      "failed_runs_with_a_timed_out_call": 28
+    },
+    "deepseek-reasoner": {
+      "runs": 1200,
+      "successful": 429,
+      "mixed_units": 157,
+      "runs_with_a_timed_out_call": 934,
+      "failed_runs_with_a_timed_out_call": 656
+    },
+    "gpt-4.1": {
+      "runs": 1200,
+      "successful": 205,
+      "mixed_units": 38,
+      "runs_with_a_timed_out_call": 0,
+      "failed_runs_with_a_timed_out_call": 0
+    },
+    "gpt-5.4": {
+      "runs": 1200,
+      "successful": 293,
+      "mixed_units": 31,
+      "runs_with_a_timed_out_call": 0,
+      "failed_runs_with_a_timed_out_call": 0
+    }
+  },
+  "mixed_units_by_temperature": {
+    "0.0": {
+      "runs_in_mixed_units": 337,
+      "successful": 166
+    },
+    "0.3": {
+      "runs_in_mixed_units": 337,
+      "successful": 157
+    },
+    "0.6": {
+      "runs_in_mixed_units": 337,
+      "successful": 169
+    }
+  },
+  "comparison_with_reviewer": {
+    "runs": {
+      "reviewer": 5200,
+      "ours": 5200,
+      "agree": true
+    },
+    "successful": {
+      "reviewer": 1473,
+      "ours": 1473,
+      "agree": true
+    },
+    "failed": {
+      "reviewer": 3727,
+      "ours": 3727,
+      "agree": true
+    },
+    "tasks.units_run_at_three_temperatures": {
+      "reviewer": 1600,
+      "ours": 1600,
+      "agree": true
+    },
+    "tasks.with_mixed_outcomes": {
+      "reviewer": 337,
+      "ours": 337,
+      "agree": true
+    },
+    "tasks.within_task_pairs": {
+      "reviewer": 674,
+      "ours": 674,
+      "agree": true
+    },
+    "failure_auroc.fewer_steps.within_task": {
+      "reviewer": 0.78,
+      "ours": 0.8071,
+      "agree": false
+    },
+    "failure_auroc.more_puzzles.pooled": {
+      "reviewer": 0.75,
+      "ours": 0.7466,
+      "agree": true
+    },
+    "failure_auroc.more_puzzles.within_task": {
+      "reviewer": 0.5,
+      "ours": 0.5,
+      "agree": true
+    }
+  }
+}

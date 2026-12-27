@@ -14,6 +14,7 @@ One schema for every agent trace in this project: traces logged by our own testb
 | `agent` | string | The agent that acted at this step |
 | `candidates` | list of strings | Agents that could have been chosen at this step; empty when unknown |
 | `chosen_by` | string | Router that made the choice (`llm_supervisor`, `random`, `jepa`, ...); `logged` for public datasets |
+| `selected` | string or null | For a routing step: the agent (or `FINISH`) that the router selected. Null otherwise. Added 2026-12-27; optional, so earlier converters remain valid |
 | `router_scores` | object or null | Score per candidate at decision time, when the router provides them |
 | `fallback` | bool or null | True when the router deferred to its fallback |
 | `action_type` | string | `route`, `tool_call`, `message`, `finish` |
@@ -41,4 +42,4 @@ One schema for every agent trace in this project: traces logged by our own testb
 | `source_revision` | string | Dataset revision or git commit of the testbed |
 | `notes` | string | Anything else, including truncation rules |
 
-Rules: fields that a source does not provide are null, never guessed. Converters must not read any label field into `content`.
+Rules: fields that a source does not provide are null, never guessed. Converters must not read any label field into `content`. The `notes` field may hold labels and source file names and must never be a model input.

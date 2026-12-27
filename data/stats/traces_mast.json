@@ -1,0 +1,121 @@
+{
+  "dataset": "mast",
+  "source": {
+    "repo": "mcemri/MAST-Data",
+    "revision": "95118ac951421753cf1deb87ddea3b01e693c41b"
+  },
+  "runs": 195,
+  "steps": 4853,
+  "steps_per_run_quantiles": {
+    "0": 3.0,
+    "5": 5.0,
+    "25": 11.0,
+    "50": 19.0,
+    "75": 42.0,
+    "95": 43.0,
+    "100": 44.0
+  },
+  "agents": {
+    "MagenticOneOrchestrator": 2638,
+    "WebSurfer": 1527,
+    "user": 195,
+    "FileSurfer": 186,
+    "Assistant": 171,
+    "ComputerTerminal": 136
+  },
+  "n_agents": 5,
+  "successful": null,
+  "failed": null,
+  "success_share": null,
+  "failed_natural": null,
+  "failed_injected": null,
+  "n_tasks": 165,
+  "n_task_groups": 165,
+  "action_types": {
+    "finish": 191,
+    "message": 2642,
+    "route": 2020
+  },
+  "systems": {
+    "mast/magentic-one": {
+      "runs": 195,
+      "steps": 4853,
+      "steps_per_run_quantiles": {
+        "0": 3.0,
+        "5": 5.0,
+        "25": 11.0,
+        "50": 19.0,
+        "75": 42.0,
+        "95": 43.0,
+        "100": 44.0
+      },
+      "agents": {
+        "MagenticOneOrchestrator": 2638,
+        "WebSurfer": 1527,
+        "user": 195,
+        "FileSurfer": 186,
+        "Assistant": 171,
+        "ComputerTerminal": 136
+      },
+      "n_agents": 5,
+      "successful": null,
+      "failed": null,
+      "success_share": null,
+      "failed_natural": null,
+      "failed_injected": null,
+      "n_tasks": 165,
+      "n_task_groups": 165,
+      "action_types": {
+        "finish": 191,
+        "message": 2642,
+        "route": 2020
+      }
+    }
+  },
+  "next_agent": {
+    "magentic-one all steps": {
+      "runs": 195,
+      "transitions": 4463,
+      "majority": 0.5474,
+      "markov1": 0.7939,
+      "majority_fold_sd": 0.0048,
+      "markov1_fold_sd": 0.0317
+    },
+    "magentic-one handoffs": {
+      "runs": 192,
+      "transitions": 4036,
+      "majority": 0.4995,
+      "markov1": 0.8778,
+      "majority_fold_sd": 0.0003,
+      "markov1_fold_sd": 0.03
+    },
+    "magentic-one orchestrator choice": {
+      "runs": 179,
+      "transitions": 1828,
+      "majority": 0.7593,
+      "markov1": 0.8293,
+      "majority_fold_sd": 0.0964,
+      "markov1_fold_sd": 0.0445
+    }
+  },
+  "tasks": {
+    "run_more_than_once": 30
+  },
+  "routing_steps_followed_by": {
+    "worker": 2020
+  },
+  "runs_that_mention_expected_answer_file": 6,
+  "orchestrator_choices": {
+    "WebSurfer": 1527,
+    "FileSurfer": 186,
+    "Assistant": 171,
+    "ComputerTerminal": 136
+  },
+  "comparison_with_reviewer": {
+    "runs": {
+      "reviewer": 195,
+      "ours": 195,
+      "agree": true
+    }
+  }
+}

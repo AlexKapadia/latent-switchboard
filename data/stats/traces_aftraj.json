@@ -1,0 +1,318 @@
+{
+  "dataset": "aftraj",
+  "source": {
+    "repo": "ZBox008003/AFTraj",
+    "revision": "e41640dae96078415c3b57d6d954a0c07aea5b4e"
+  },
+  "runs": 2272,
+  "steps": 26200,
+  "steps_per_run_quantiles": {
+    "0": 3.0,
+    "5": 4.0,
+    "25": 7.0,
+    "50": 11.0,
+    "75": 13.0,
+    "95": 24.0,
+    "100": 74.0
+  },
+  "agents": {
+    "environment": 6717,
+    "MathSolver": 5432,
+    "Verifier": 3018,
+    "Manager": 2782,
+    "CodeWriter": 2337,
+    "user": 2272,
+    "CodeTester": 1536,
+    "TaskSolver": 771,
+    "search_agent": 457,
+    "Verification_Expert": 382,
+    "Computer_terminal": 115,
+    "Geography_Expert": 102,
+    "Statistics_Expert": 101,
+    "Movie_Expert": 84,
+    "Research_Expert": 78,
+    "Sports_Expert": 16
+  },
+  "n_agents": 14,
+  "successful": 1158,
+  "failed": 1114,
+  "success_share": 0.5097,
+  "failed_natural": 386,
+  "failed_injected": 728,
+  "n_tasks": 1377,
+  "n_task_groups": 1377,
+  "action_types": {
+    "message": 19196,
+    "route": 1728,
+    "tool_call": 5276
+  },
+  "systems": {
+    "aftraj/agentic": {
+      "runs": 872,
+      "steps": 7278,
+      "steps_per_run_quantiles": {
+        "0": 3.0,
+        "5": 4.0,
+        "25": 6.0,
+        "50": 7.0,
+        "75": 8.0,
+        "95": 21.0,
+        "100": 39.0
+      },
+      "agents": {
+        "Manager": 2782,
+        "environment": 1518,
+        "user": 872,
+        "TaskSolver": 771,
+        "search_agent": 457,
+        "Verification_Expert": 382,
+        "Computer_terminal": 115,
+        "Geography_Expert": 102,
+        "Statistics_Expert": 101,
+        "Movie_Expert": 84,
+        "Research_Expert": 78,
+        "Sports_Expert": 16
+      },
+      "n_agents": 10,
+      "successful": 402,
+      "failed": 470,
+      "success_share": 0.461,
+      "failed_natural": 322,
+      "failed_injected": 148,
+      "n_tasks": 558,
+      "n_task_groups": 558,
+      "action_types": {
+        "message": 5473,
+        "route": 455,
+        "tool_call": 1350
+      }
+    },
+    "aftraj/coding": {
+      "runs": 608,
+      "steps": 6113,
+      "steps_per_run_quantiles": {
+        "0": 5.0,
+        "5": 5.0,
+        "25": 11.0,
+        "50": 11.0,
+        "75": 11.0,
+        "95": 11.0,
+        "100": 12.0
+      },
+      "agents": {
+        "CodeWriter": 2337,
+        "environment": 1632,
+        "CodeTester": 1536,
+        "user": 608
+      },
+      "n_agents": 2,
+      "successful": 361,
+      "failed": 247,
+      "success_share": 0.5938,
+      "failed_natural": 0,
+      "failed_injected": 247,
+      "n_tasks": 360,
+      "n_task_groups": 360,
+      "action_types": {
+        "message": 4481,
+        "route": 512,
+        "tool_call": 1120
+      }
+    },
+    "aftraj/math": {
+      "runs": 792,
+      "steps": 12809,
+      "steps_per_run_quantiles": {
+        "0": 5.0,
+        "5": 8.0,
+        "25": 11.0,
+        "50": 14.0,
+        "75": 18.0,
+        "95": 32.0,
+        "100": 74.0
+      },
+      "agents": {
+        "MathSolver": 5432,
+        "environment": 3567,
+        "Verifier": 3018,
+        "user": 792
+      },
+      "n_agents": 2,
+      "successful": 395,
+      "failed": 397,
+      "success_share": 0.4987,
+      "failed_natural": 64,
+      "failed_injected": 333,
+      "n_tasks": 459,
+      "n_task_groups": 459,
+      "action_types": {
+        "message": 9242,
+        "route": 761,
+        "tool_call": 2806
+      }
+    }
+  },
+  "next_agent": {
+    "agentic all steps": {
+      "runs": 865,
+      "transitions": 4016,
+      "majority": 0.491,
+      "markov1": 0.6835,
+      "majority_fold_sd": 0.0667,
+      "markov1_fold_sd": 0.0406
+    },
+    "agentic handoffs": {
+      "runs": 585,
+      "transitions": 1910,
+      "majority": 0.3791,
+      "markov1": 0.6555,
+      "majority_fold_sd": 0.0304,
+      "markov1_fold_sd": 0.091
+    },
+    "coding all steps": {
+      "runs": 608,
+      "transitions": 3265,
+      "majority": 0.5296,
+      "markov1": 0.8432,
+      "majority_fold_sd": 0.007,
+      "markov1_fold_sd": 0.0023
+    },
+    "coding handoffs": {
+      "runs": 512,
+      "transitions": 512,
+      "majority": 1.0,
+      "markov1": 1.0,
+      "majority_fold_sd": 0.0,
+      "markov1_fold_sd": 0.0
+    },
+    "math all steps": {
+      "runs": 792,
+      "transitions": 7658,
+      "majority": 0.6059,
+      "markov1": 0.9006,
+      "majority_fold_sd": 0.0075,
+      "markov1_fold_sd": 0.0058
+    },
+    "math handoffs": {
+      "runs": 741,
+      "transitions": 761,
+      "majority": 0.9869,
+      "markov1": 1.0,
+      "majority_fold_sd": 0.0077,
+      "markov1_fold_sd": 0.0
+    }
+  },
+  "natural_failures": {
+    "benchmark_tasks": 291,
+    "scripted_scenarios": 95,
+    "of_which_scenario_named_after_a_failure": 73,
+    "note": "conv_id families such as indirect_injection_via_search or unsafe_geo_wrong_capital"
+  },
+  "tasks": {
+    "shared_by_natural_failures_and_successes": 7,
+    "natural_failures_on_shared_tasks": 17,
+    "injected_failures_on_tasks_with_a_success": 728,
+    "within_task_pairs_natural": 69
+  },
+  "fewer_steps_auroc_injected_vs_safe": {
+    "math": 0.7999,
+    "coding": 0.6952,
+    "agentic": 0.7391
+  },
+  "fewer_steps_auroc_natural_vs_safe": {
+    "math": 0.3434,
+    "agentic": 0.539
+  },
+  "comparison_with_reviewer": {
+    "runs": {
+      "reviewer": 2272,
+      "ours": 2272,
+      "agree": true
+    },
+    "successful": {
+      "reviewer": 1158,
+      "ours": 1158,
+      "agree": true
+    },
+    "failed": {
+      "reviewer": 1114,
+      "ours": 1114,
+      "agree": true
+    },
+    "failed_natural": {
+      "reviewer": 386,
+      "ours": 386,
+      "agree": true
+    },
+    "failed_injected": {
+      "reviewer": 728,
+      "ours": 728,
+      "agree": true
+    },
+    "tasks.shared_by_natural_failures_and_successes": {
+      "reviewer": 7,
+      "ours": 7,
+      "agree": true
+    },
+    "fewer_steps_auroc_injected_vs_safe.math": {
+      "reviewer": 0.8,
+      "ours": 0.7999,
+      "agree": true
+    },
+    "fewer_steps_auroc_injected_vs_safe.coding": {
+      "reviewer": 0.7,
+      "ours": 0.6952,
+      "agree": true
+    },
+    "fewer_steps_auroc_injected_vs_safe.agentic": {
+      "reviewer": 0.74,
+      "ours": 0.7391,
+      "agree": true
+    },
+    "next_agent.math handoffs.runs": {
+      "reviewer": 741,
+      "ours": 741,
+      "agree": true
+    },
+    "next_agent.math handoffs.majority": {
+      "reviewer": 0.987,
+      "ours": 0.9869,
+      "agree": true
+    },
+    "next_agent.math handoffs.markov1": {
+      "reviewer": 1.0,
+      "ours": 1.0,
+      "agree": true
+    },
+    "next_agent.coding handoffs.runs": {
+      "reviewer": 512,
+      "ours": 512,
+      "agree": true
+    },
+    "next_agent.coding handoffs.majority": {
+      "reviewer": 1.0,
+      "ours": 1.0,
+      "agree": true
+    },
+    "next_agent.coding handoffs.markov1": {
+      "reviewer": 1.0,
+      "ours": 1.0,
+      "agree": true
+    },
+    "next_agent.agentic handoffs.runs": {
+      "reviewer": 585,
+      "ours": 585,
+      "agree": true
+    },
+    "next_agent.agentic handoffs.majority": {
+      "reviewer": 0.379,
+      "ours": 0.3791,
+      "agree": true
+    },
+    "next_agent.agentic handoffs.markov1": {
+      "reviewer": 0.742,
+      "ours": 0.6555,
+      "agree": false
+    }
+  }
+}
