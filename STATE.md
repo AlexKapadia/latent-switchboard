@@ -25,22 +25,25 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - Stage 0: repository, pinned environment, `src/eventjepa/`, 38 tests, synthetic smoke test (manager reran both).
 - Stage 11 (early): Lean proofs of seven statements, `make lean` passes (manager reran).
 - Stage 1, mostly: eight topic reviews; 469 unique records, 193 read in full; all 518 identifiers re-verified by script; independent spot-check of 40 claims (2 interpretive errors, corrected in `literature/corrections.csv`); AI-authorship findings (`literature/ai_authorship.md`).
+- Stage 1 closed: `literature/review.md`, `literature/novelty.md`, gap-fill pass, `reviews/checkpoints/stage1.md`. Matrix: 514 unique records, 204 read in full.
 - Stage 2, Phase 1: `PREREGISTRATION.md` committed (843000d).
+- Stage 3B: public agent traces downloaded, pinned, converted (manager reran 35 tests and the statistics).
 - Free tools installed: Tectonic, elan (Lean), Ollama, Poppler.
 
 ## In progress
 
-- Gap-filling reviewer (`t9_gapfill`): arXiv keyword searches that were rate-limited, to test the five "none found" claims.
-- Data engineer A (brief `briefs/stage3_data_eventlogs.md`): BPI 2012, BPI 2017 and robustness logs.
-- Data engineer B (brief `briefs/stage3_data_traces.md`): MAADBench-Full, AFTraj-2K, Who&When, MAST.
-- Testbed engineer (brief `briefs/stage4_testbed.md`): WorkBench system on local models, ceiling and headroom pilot on training templates.
+- Data engineer A (brief `briefs/stage3_data_eventlogs.md`): BPI 2012, sepsis and traffic fines are on disk; BPI 2017 and the rest were pending when the session restarted. Resumed.
+- Testbed engineer (brief `briefs/stage4_testbed.md`): system built; pilot on training templates running as a background process (`runs/pilot/run.log`); local models downloaded (about 35 GB in `~/.ollama`). Resumed after the restart.
 
 ## Next
 
-1. When the gap-fill returns: rebuild `matrix.csv`, write `literature/review.md` and `literature/novelty.md`, write `reviews/checkpoints/stage1.md`.
-2. Check each engineer's work (rerun tests, inspect outputs). Repeat the ceiling check on a quiet machine.
-3. Complete `PREREGISTRATION.md` Phase 2 (section 12) from the ceiling check, then Stage 5 and 6 (baselines, JEPA model and router) in the development phase.
-4. Authorship: Alex sole author; Claude named on the title page, in the abstract and in the contribution statement.
+1. Check each engineer's work when it reports (rerun tests, inspect outputs). Repeat the ceiling check on a quiet machine with `scripts/ceiling_check.py`.
+2. Complete `PREREGISTRATION.md` Phase 2 (section 12) from the ceiling and headroom checks: models, H1 time margin M, repeats, H5 prefix length (at most 4 on MAADBench), embedding model. Commit before any router is trained.
+3. Development phase: event-log experiments (H3, H4) on training and validation data; router training data collection on training templates (LLM-supervised and exploratory runs); JEPA router and all comparators.
+4. Freeze configurations in `configs/final/`, record hashes in section 12, then the confirmatory runs on test splits.
+5. Stages 8 to 15: ablations, statistics, figures, references, paper, simulated review, audit. Final README with figures.
+6. Authorship: Alex sole author; Claude named on the title page, in the abstract and in the contribution statement.
+7. Needs a human: read ReLay (ICLR 2027 submission) and the 2022 Hasselt thesis; see `reviews/checkpoints/stage1.md`.
 
 ## Open questions and known issues
 
