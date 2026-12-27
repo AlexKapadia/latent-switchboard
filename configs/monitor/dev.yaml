@@ -1,0 +1,50 @@
+# Development phase of the H5 monitoring study (briefs/stage7_h5_monitoring.md).
+# Training and validation rooms only.
+name: dev_monitor
+dataset: maadbench
+schema:               # step fields a model may read, and their vocabularies
+  agent_field: agent
+  action_field: action_type
+  text_field: content
+  agents: [observer, item_manager, clue_solver, planner]
+  action_types: [route, tool_call, message, finish]
+  link_note: clue_problem_ids   # links rooms that share a clue problem; never a model input
+split: configs/splits/maadbench.json
+data_dir: data/processed/traces/maadbench
+out_dir: runs/dev_monitor
+threads: 4
+text_embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  max_seq_length: 256
+  cache_dir: data/processed/embeddings/maadbench
+folds:
+  n: 5
+  seed: 20261227
+  inner_share: 0.15   # share of a fold's training rooms held out for early stopping
+search:
+  seed: 20261227
+  n_configs: 12
+  space:
+    width: [32, 64, 128]
+    depth: [2, 4]
+    dropout: [0.0, 0.1]
+    lr: [0.0003, 0.001]
+    tau: [0.99, 0.996]
+    weights: [[25, 25, 1], [1, 1, 0.04]]
+training:
+  heads: 4
+  predictor_hidden: 128
+  max_steps: 32
+  batch_size: 64
+  weight_decay: 0.0001
+  epochs: 100
+  patience: 10
+  stop_on: prediction
+  collapse_threshold: 0.05
+prefix_lengths: [2, 3, 4]
+seeds: [0, 1, 2, 3, 4]
+bootstrap:
+  resamples: 2000
+  seed: 20261227
+probe_c: [0.01, 0.1, 1.0, 10.0]

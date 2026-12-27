@@ -1,0 +1,38 @@
+method: next_embedding
+model:
+  tau: null
+  weights:
+  - 1
+  - 0
+  - 0
+  width: 64
+  depth: 2
+  dropout: 0.1
+  lr: 0.0003
+config_hash: b6b3cc9a36a9751a
+training:
+  heads: 4
+  predictor_hidden: 128
+  max_steps: 32
+  batch_size: 64
+  weight_decay: 0.0001
+  epochs: 100
+  patience: 10
+  stop_on: prediction
+  collapse_threshold: 0.05
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+early_stopping:
+  inner_share: 0.15
+  seed: 20261227
+k: 3
+statistic: within_task_auroc
+text_embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  max_seq_length: 256
+  cache_dir: data/processed/embeddings/maadbench
