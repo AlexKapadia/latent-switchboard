@@ -169,3 +169,22 @@ Questions:
 6. Statistical methods suited to our design: non-inferiority tests for success rates, paired bootstrap over tasks, clustered standard errors, multiple-comparison correction.
 7. Pre-registration in machine-learning research: precedents and recommended contents.
 8. Nondeterminism of local LLM inference at temperature 0, and pitfalls in wall-clock timing on a single machine.
+
+### t10_econ_coordination: the economics of AI coordination (motivation; added 2026-12-27)
+
+The project's author named one work as the inspiration for this study: "The Economics of Intelligence" by Alex Imas, Andrew Koh and Shane Legg (Google DeepMind, reported as published 29 October 2026), with a companion working paper "Organizing Intelligence" (reported as 108 pages). The author recalled the title as "Automating Intelligence"; check whether a work of that exact title by Imas also exists and, if so, cover it too. Secondary coverage says the essay separates competence from coordination and describes four regimes (minimal AGI, supercompetent AI, supercooperative AI, artificial superintelligence). None of this is verified: we have seen only secondary summaries.
+
+Seeds:
+- "The Economics of Intelligence" (Imas, Koh, Legg; 2026) and "Organizing Intelligence" (companion paper). Find the primary documents (DeepMind site, arXiv, SSRN, NBER, the authors' pages).
+- "An Economy of AI Agents" (arXiv:2509.01063; reported as Hadfield and Koh).
+- Related economics of agent coordination found by snowballing from these.
+
+Questions:
+1. What exactly do the essay and the companion paper claim? Give the definitions of competence and coordination, the four regimes, and the central argument, each with a quotation and its location. Say which document each comes from and whether it is peer reviewed.
+2. What do they say limits coordination between AI agents today (communication cost, shared context, delegation, verification, incentives, something else)? Is orchestration or routing overhead named?
+3. Do they model or cite anything that corresponds to our setting: a supervisor deciding which specialist agent acts next, and the cost of that decision?
+4. What would count, in their framework, as progress toward better coordination? Could a faster or cheaper router be such progress, or is their notion of coordination about something else (for example incentives, trust or organisation design)? Be strict here: say plainly if a learned router addresses only a small or different part of what they mean.
+5. Which other works make or test the claim that coordination, not individual competence, limits multi-agent AI systems? Include empirical evidence for and against (some of it is already in topics t2 and t8: single agents matching teams, coordination overhead).
+6. Draft, for the paper's Introduction, three or four sentences that state this motivation accurately and without overclaiming, each sentence tied to a source and location. Follow the paper's writing rules: British English, first person plural, short sentences, one claim per sentence, no em dashes, no hype words.
+
+Targets for this topic: at least 15 screened and 6 read in full. The two seed documents must be read in full from the primary source; if a primary document cannot be opened, say so and do not summarise it from secondary coverage.

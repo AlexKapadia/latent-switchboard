@@ -189,4 +189,5 @@ At least 150 papers screened by abstract and at least 50 read in full, counted a
 
 ## Amendments
 
-None.
+- **2026-12-27, gap-filling pass (`t9_gapfill`).** arXiv keyword search was rate-limited (HTTP 429) for all eight reviewers in the first pass. A ninth reviewer repeated the section 5 searches against the arXiv API and OpenReview once the limit cleared, and read items the first pass had listed but not opened.
+- **2026-12-27, new topic `t10_econ_coordination`.** Added at the author's request after the first pass. Scope: the economics of AI coordination as motivation for the study, starting from "The Economics of Intelligence" (Imas, Koh and Legg, Google DeepMind, 2026) and its companion paper "Organizing Intelligence", which the author named as the inspiration for the project. Search strings: "economics of intelligence" coordination competence AGI; "organizing intelligence" AI agents firm; "economy of AI agents"; coordination cost multi-agent LLM economics; "supercooperative". Inclusion: works that argue or measure that coordination between AI agents, not individual competence, limits what agent systems can do. Files: `literature/topics/t10_econ_coordination.{csv,md}`. This topic supplies motivation only. It does not change any hypothesis or analysis in `PREREGISTRATION.md`.
