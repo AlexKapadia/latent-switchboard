@@ -1,0 +1,172 @@
+# Pre-registration
+
+Project: JEPA world models for multi-agent orchestration ("Latent Switchboard").
+Author: Alex Kapadia. Execution: Claude (Anthropic), an AI system, under the author's direction.
+
+This document has two phases, following the two-phase template for predictive modelling studies (key `hofman2023prereg` in `literature/matrix.csv`).
+
+- **Phase 1** (this text): question, hypotheses, data, splits, metrics, baselines, analysis plan and search spaces. Committed before any model was trained on real data and before any result of the agent pilot was seen.
+- **Phase 2** (addendum, section 12): the values that can only be fixed after the ceiling check, and the frozen final configuration. Committed before any router is trained and before any test split is touched.
+
+Hypotheses H0 to H5 are copied from the brief (`MASTER_PROMPT.md`, section 2) and are not edited. Where the literature review showed that a hypothesis needs an operational definition, the definition is given here and marked as ours.
+
+## 1. Status at the time of Phase 1
+
+Done before this commit, none of it involving a model trained on real data:
+
+- Literature review, Stage 1 (469 unique records; `literature/`).
+- Synthetic smoke test of the pipeline (`make smoke`).
+- Lean proofs of seven mathematical statements (`lean/`).
+- Started and still running at the time of this commit: download, parsing and splitting of public data (no modelling), and construction of the agent testbed. The testbed pilot uses training templates only; no pilot number had been reported to the manager when this text was committed.
+
+## 2. Research question and framing
+
+Can a small model trained with a Joint-Embedding Predictive Architecture (JEPA) objective on workflow traces make multi-agent orchestration faster and cheaper without losing task success, and does the JEPA objective do better than simpler learned routers?
+
+The literature review changed the framing, not the question. Routing between agents from a learned state embedding, replacing an LLM decision step with a small model, and choosing actions from per-candidate JEPA predictions are all published. Several controlled studies report that a JEPA objective adds nothing over simpler ones. What we did not find is a JEPA objective used to route between LLM agents, or a matched-control test of whether that objective adds anything over simpler learned routers. This study therefore has two parts:
+
+1. **Build the best framework we can** (development phase), using what the literature says about why earlier attempts failed.
+2. **Test it under matched controls** (confirmatory phase), so that any gain can be attributed to the JEPA objective or shown not to be.
+
+A null or negative result is reported as plainly as a positive one.
+
+## 3. Hypotheses (verbatim from the brief)
+
+- **H0:** a JEPA-trained router gives no reliable advantage over existing routers on speed, cost or task success.
+- **Ceiling check** (run before anything else on agents): measure the share of wall-clock time and tokens that the supervisor's routing step takes in the testbed. This caps the possible gain. Report it whatever it is. If the share is under 5%, tell Alex before continuing.
+- **H1** (primary, orchestration): replacing the LLM supervisor's routing step with the JEPA router keeps end-to-end task success within 2 percentage points (non-inferiority) and cuts median wall-clock time per task by at least the margin fixed in this document. Fix that margin after the ceiling check and before any router is trained.
+- **H2** (is it JEPA?): on identical inputs, the JEPA router beats non-JEPA learned routers (logistic regression, gradient-boosted trees, a supervised transformer, masked-event pretraining) on routing accuracy at steps after the first, and when few training traces are available.
+- **H3** (representation): on event logs, a linear probe on the frozen JEPA encoder beats the same transformer trained from scratch by at least 0.02 AUC on outcome prediction with 1% and 10% of labels, across 5 seeds.
+- **H4** (drift): an encoder pretrained on BPI Challenge 2012 still beats from-scratch when probed on BPI Challenge 2017.
+- **H5** (monitoring): JEPA prediction error is higher on failed or misrouted agent runs than on successful ones, using the failure annotations in public trace datasets and scrambled-order controls.
+
+## 4. Development phase and confirmatory phase
+
+- **Development data:** training and validation splits only (event logs: training and validation cases; testbed: training and validation templates; public traces: training and validation task groups).
+- **Allowed in development:** any iteration on architecture, objective, decision rule, features and hyperparameters, within the compute budget in section 10. Every development run is logged in `runs/`, never in `results/`.
+- **Freeze:** before the confirmatory phase, the final configuration of every method (ours and every baseline) is written to `configs/final/`, its hash and git commit are recorded in section 12, and that commit is pushed.
+- **Confirmatory phase:** each frozen method is run once on the test split with the pre-specified seeds. No configuration changes afterwards. Results go to `results/`.
+- **Test-split access log:** `results/TEST_ACCESS.md` records every time any process reads a test split, with date, commit and purpose. Unit tests that check split integrity without fitting models are logged once as such.
+- Selection of "the best baseline" for any comparison is made on validation data, never on test data.
+
+## 5. Agent testbed (H1, H2, parts of H5)
+
+- **Benchmark:** WorkBench (key `styles2024workbench`): 690 tasks from 69 templates in five domains, MIT licence, scored by comparing the final database state with the ground truth, no LLM judge. A second benchmark (BFCL multi-turn, key `patil2025bfcl`) is a robustness check if compute allows; it carries no hypothesis verdict.
+- **System:** one router and five specialist agents (one per domain, each with only its domain's tools). After each specialist turn, control returns to the router, which picks the next specialist or FINISH. Specialists, prompts, tools, model, sampling settings, seeds and step cap are identical in every router condition. Only the router changes.
+- **Models:** local open-weight models only. Zero budget is a standing rule of this project.
+- **Split:** by template. 40% of templates train, 10% validation, 50% test, stratified by single-domain against multi-domain, shuffled with `random.Random(20261227)` over sorted template identifiers. File: `testbed/splits.json`. The template is also the cluster for all statistics.
+- **Routing labels (ours):** at each decision, the acceptable choices are the specialists whose domains the task's ground truth touches and that have not yet had a turn, or FINISH when none remain. Routing accuracy is the share of decisions whose choice is acceptable. This label is derived from the benchmark's ground truth. It marks a route that suffices, not the only good route; this limit is reported.
+- **Training traces for learned routers:** runs on training templates under the LLM supervisor and under exploratory routing (random choices), so that different agents are tried in similar states. Reason: logs with one action per state do not identify the effect of choosing a different agent (key `wu202628350`). Every learned router gets the same traces and the same labels.
+
+### 5.1 Ceiling check and headroom check
+
+- **Ceiling:** for the LLM-supervisor system, routing share of wall-clock time = time in routing steps divided by total run time, per task; likewise for tokens. Report mean, median and a template-cluster bootstrap 95% interval. The bound on speed-up from removing routing is 1/(1 − p) (Lean: `speedup_le`).
+- **Headroom (added after the literature review):** success and time under `random`, `round_robin`, `llm_supervisor`, `oracle_domains` and `single_agent` on training templates. If the oracle's success exceeds random's by less than 5 percentage points and its median time is within 10%, routing barely matters on this testbed. That would be reported to Alex in the checkpoint file and a second benchmark would be piloted before continuing.
+- Both are run on a quiet machine, on mains power, with conditions interleaved in a seeded order.
+
+### 5.2 Router conditions
+
+Floors and references: `random`; `round_robin` (static order); `majority` (most frequent acceptable agent on training data, then FINISH); `task_type_lookup` (nearest training template by task-text embedding, replay its route); `single_agent` (no routing, all tools); `oracle_domains` (upper reference, not deployable).
+
+LLM routers: `llm_supervisor` (worker model routes; the reference for H1); `llm_supervisor_small`; `llm_supervisor_large` (the strongest local model that fits; stands in for the "frontier model" supervisor of the brief, see Deviations).
+
+Learned routers on identical inputs (H2 comparators): `embedding_similarity` (semantic routing: cosine between task-state text embedding and agent descriptions); `knn` on the same embeddings; `markov1` (order-1 over the agent sequence); `logreg` and `gbt` on the same state features; `supervised_transformer` (same encoder as ours, trained end to end on routing labels, no JEPA); `masked_pretrain` (same encoder, masked-event pretraining, then a router head).
+
+Ours: `jepa` (section 6) and its controls: `jepa_random_predictor` (predictor left at random initialisation, key `wang2026guijepa`); `jepa_shuffled_target` (targets permuted within batch, key `reddy202616795`); `jepa_copy_state` (predictor replaced by the identity); `regulariser_only`.
+
+Published competitors: each is recorded as reproduced, adapted or reported-only, with the reason (`literature/topics/t1_routing.md`, question 2). Reported numbers never share a table column with ours.
+
+## 6. The JEPA router (ours)
+
+- **State:** the task text and, for each completed turn, the acting agent, its tool calls (names, status) and its final message. Text fields are embedded by a frozen local sentence-embedding model; identities and statuses are learned embeddings.
+- **Encoder f:** a small causal transformer giving one state embedding z_t per decision point.
+- **Predictor g:** g(z_t, a) predicts the embedding of the state after candidate agent a has acted.
+- **Target:** the embedding of the realised next state from a target encoder whose weights are an exponential moving average of the online encoder (Lean: `ema_mem_segment`), with stop-gradient.
+- **Loss:** mean squared prediction error plus the VICReg variance and covariance penalties (key `bardes2021vicreg`, Equations 1 to 4; Lean: `varPenalty_eq_zero_iff`, `covPenalty_eq_zero_iff`). SIGReg replaces them in an ablation.
+- **Decision rule:** candidates are enumerated. The development phase chooses one of the following on validation data, and the choice is frozen in section 12:
+  1. *value head:* a head trained on realised next-state embeddings to predict task success and remaining steps; the router scores each candidate by the head's output on the predicted embedding;
+  2. *latent classification:* a head over the candidate's predicted embedding trained with cross-entropy on the routing label.
+  Goal distance is not used: a workflow has several valid end states, and goal distance can mis-order actions even with a perfect predictor (key `laitenberger202635332`).
+- **Fallback:** if the margin between the top two scores is below a threshold chosen on validation data, the router defers to the LLM supervisor. The margin is available at decision time; prediction error is not. Fallback rate is reported. Whether the frozen H1 configuration uses fallback is decided in development and recorded in section 12.
+- **Collapse:** embedding standard deviation and participation ratio are logged every epoch. A run whose mean embedding standard deviation falls below 0.05 is void and is reported as void.
+
+## 7. Event logs (H3, H4)
+
+- **Primary logs:** BPI Challenge 2012 and BPI Challenge 2017 (4TU.ResearchData). **Robustness logs** (no hypothesis verdict): other public logs obtained in Stage 3, listed in `data/README.md`.
+- **Outcome labels:** those of the outcome-oriented benchmark (key `teinemaa2019outcome`): the last offer-state event sets the label; three one-against-rest tasks per log (accepted; declined or refused; cancelled); cases ending in none of these are dropped.
+- **Prefixes:** a prefix of length k is the first k events. Every prefix ends strictly before the first event that reveals the label. All prefixes of a case stay on one side of every split.
+- **Split:** the strict temporal split (key `weytjens2021leakage`): cases ordered by start; last 20% test; validation is the last 20% of the remaining period; a training case must end before validation starts and a validation case before test starts; boundary-overlapping cases are dropped; the paper's debiasing of the end of the log and of the start of the test set, and its handling of extreme case lengths, are applied as the paper describes them. (An independent check of our literature notes found that the paper does not debias the ends of the training set; we follow the paper, not the earlier note.) Published AUC values do not use this split, so every baseline is re-run under it.
+- **Label fractions:** 1%, 10% and 100% of training cases, stratified by label, nested across fractions for a seed. Model selection sees only the same fraction of validation labels.
+- **Metric:** AUC per prefix length, averaged over prefix lengths weighted by the number of prefixes (as in the benchmark), then averaged over the three tasks of a log. AUC is invariant to strictly increasing score transforms (Lean: `auc_comp_strictMono`).
+- **Arms, all re-run by us:** majority class; last-activity count model; logistic regression and gradient-boosted trees on aggregated prefix features; random frozen encoder plus linear probe; the same transformer trained from scratch on the labelled fraction (the H3 comparator); masked-event pretraining plus probe; next-event pretraining plus probe; a BYOL-style Siamese method re-implemented from the paper with corrected prefixes (key `vanstraten2025siamsa`; its released code is not reused because it leaves label events in the input and has no licence); JEPA plus probe (ours); JEPA controls as in section 5.2. Pretraining uses unlabelled training cases only. Published ProcessTransformer figures are quoted only as a sanity reference, in a separate column marked "reported".
+- **H4 input representation:** activity names differ between the two logs, so the transfer model represents each activity by a frozen text embedding of its name plus a learned projection, and uses no resource identity. Its from-scratch comparator uses the same representation. The encoder is pretrained on BPI 2012 and frozen; the probe is fitted on BPI 2017 labels.
+
+## 8. Agent traces and monitoring (H5)
+
+The literature shows that pooled comparisons of failed and successful runs mostly measure task difficulty (key `esfandyaridoulabi2026disentangling`) and that failed runs are often shorter. H5 is therefore operationalised as follows (ours):
+
+- **Score:** mean JEPA prediction error over the first k steps of a run, with k fixed in section 12 from development data. Fractions of run length are not used. The model is trained on successful runs from training task groups only.
+- **Primary test:** within-task AUROC: over pairs of runs of the same task with different outcomes, the probability that the failed run has the higher score. Interval by bootstrap over tasks.
+- **Datasets:** primary public dataset MAADBench-Full (key `ma2026maadbench`; natural failures, repeated tasks, both outcomes), subject to the data engineer confirming its licence and counts; and our own testbed traces with repeated runs per task. AFTraj-2K is secondary, with natural and injected failures reported separately. Pooled AUROC is reported as secondary only.
+- **Misrouted steps:** on our testbed, a step is misrouted if the chosen agent was not acceptable (section 5). Test: prediction error at misrouted steps against correctly routed steps, within task.
+- **Scrambled-order control:** the same traces with step order permuted; the score should be higher on scrambled traces than on intact ones.
+- **Trivial baselines the JEPA score must beat to count:** steps so far, acting-agent identity, order-1 Markov surprise, Mahalanobis distance of mean text embeddings, random. **Learned comparator:** a next-step embedding predictor without the JEPA target encoder (after key `shen2025masc`).
+
+## 9. Decision rules for each hypothesis
+
+All intervals are 95%. "Cluster bootstrap" resamples templates (testbed), tasks (traces) or seeds (event logs) with 20,000 resamples, keeping all repeats of a unit together.
+
+- **Ceiling check:** reported whatever it is. Under 5% of wall-clock time: reported to Alex in the checkpoint file, and H1's time criterion is declared unreachable.
+- **H1.** Reference: `llm_supervisor`. Both parts are needed.
+  - *Success:* difference in success rate (ours minus reference), tasks paired, repeats averaged within task, one-sided 95% lower bound by template-cluster bootstrap. Non-inferior if the bound is above −2 percentage points. Inferior if the two-sided upper bound is below −2. Otherwise inconclusive. The same test at a 5-point margin is reported as secondary.
+  - *Time:* reduction R = 1 − (median over tasks of our time) / (median over tasks of the reference time), repeats averaged within task. Met if the one-sided 95% lower bound of R is at least M. **Rule for M, fixed now:** M is half of the median routing share of wall-clock time measured in the ceiling check. The number is entered in section 12.
+  - *Power, stated in advance:* a 2-point margin cannot be tested with adequate power on 345 test tasks. With illustrative variances a design of this size supports a margin of roughly 6 to 8 points (`literature/topics/t8_eval_method.md`, question 6). An inconclusive result on success is therefore a likely outcome and will be reported as inconclusive, not as support. Pilot variances replace the illustrative ones in section 12.
+- **H2.** Metric: routing accuracy at decisions after the first, on test templates, evaluated offline on held-out traces and confirmed live for the routers in H1. Training sizes: traces from 4, 8, 16 and all training templates; "few" means 8. For each of the four named comparators (logistic regression, gradient-boosted trees, supervised transformer, masked pretraining) and each of the two settings (all, few): paired difference with template-cluster bootstrap interval, Holm-corrected over the eight tests. **Supported** if all eight differences are positive with corrected intervals excluding zero. **Partly supported** if this holds in one setting only. **Not supported** otherwise. The controls `jepa_random_predictor`, `jepa_shuffled_target` and `jepa_copy_state` are reported beside it: if `jepa` does not beat them, any gain is not attributed to learned dynamics.
+- **H3.** Per log and per label fraction: difference in the section 7 metric between the JEPA probe and the from-scratch transformer, 5 seeds (0 to 4; each seed sets initialisation and the labelled subset). **Supported** for a log if, at both 1% and 10%, the mean difference is at least 0.02 and the paired-seed interval excludes zero. The overall verdict is "supported" only if this holds on both primary logs, "partly supported" if on one. *Power, stated in advance:* with 5 seeds the interval half-width is 1.24 times the standard deviation of the paired differences, so a 0.02 difference is detectable only if that standard deviation is below about 0.016. A pre-specified secondary analysis uses 5 pretraining seeds by 10 label-subset draws with a two-level bootstrap, and a bootstrap over test cases.
+- **H4.** Same metric on BPI 2017, encoder pretrained on BPI 2012 against from-scratch with the same input representation. **Supported** if the mean difference is positive with the paired-seed interval excluding zero at both 1% and 10%.
+- **H5.** **Supported** if, on the primary public dataset, the within-task AUROC of the JEPA score has an interval excluding 0.5 and exceeds the best trivial baseline's, and the scrambled-order control behaves as expected. Results on our testbed (failed runs and misrouted steps) and on the secondary dataset are reported beside it and can downgrade the verdict to "partly supported" if they disagree.
+- **H0** is retained unless H1 or H2 is supported.
+- **Multiple comparisons:** Holm correction within each hypothesis family (H1: two tests; H2: eight; H3: four; H4: two; H5: one primary). Secondary analyses and ablations are labelled exploratory and uncorrected.
+
+## 10. Hyperparameter search and budgets
+
+- Selection uses validation data only, with the same budget for every pretraining method: 12 configurations drawn at random with seed 20261227 from the space below, each trained once with seed 0; the best by validation score is then run with all seeds.
+- **Space (encoder and JEPA):** width {32, 64, 128}; depth {2, 4}; heads 4; dropout {0, 0.1}; learning rate {3e-4, 1e-3}; batch 256; EMA rate {0.99, 0.996}; prediction horizons {1, (1, 2, 3)}; weights (prediction, variance, covariance) {(25, 25, 1), (1, 1, 0.04)}; up to 50 epochs with early stopping on validation loss. Masked, next-event and BYOL-style pretraining use the same encoder space plus their own single parameter (mask rate {0.15, 0.3}; augmentation strength {low, high}).
+- **Supervised transformer:** same encoder space, 12 configurations per label fraction.
+- **Classical models:** gradient-boosted trees with learning rate {0.03, 0.1}, depth {3, 6}, iterations by early stopping; logistic regression with C in {0.01, 0.1, 1, 10}.
+- **Linear probe:** logistic regression, C in {0.01, 0.1, 1, 10} chosen on the allowed validation labels.
+- **Stage 8 sweeps** (exploratory, validation data): embedding width {2, 4, 8, 11, 16, 32, 64, 128, 256} with participation ratio (Lean: `participationRatio_bounds`); horizons; EMA rate; regulariser type and weight; depth; prefix length; amount of pretraining data; number of agents. The full sweep is reported.
+- **Compute:** one laptop (Apple M5 Pro, 24 GB). Budgets per stage are estimated before each long job and logged.
+
+## 11. Exclusions, failures and stopping
+
+- A run that crashes inside the agent system, exceeds the step cap or times out counts as a task failure and its time is the time used.
+- A run lost to infrastructure (server crash, machine sleep) is re-run once with the same seed and logged. If it is lost again it is excluded from all conditions for that task and reported.
+- Sample sizes are fixed in section 12. There is no optional stopping and no extra runs after results are seen.
+- Void runs (collapse) are reported and not replaced by a different configuration.
+- Timing: warm-up excluded, conditions interleaved in a seeded order, mains power, no other heavy process; cold and warm cache behaviour reported.
+
+## 12. Phase 2 addendum
+
+To be completed after the ceiling check and before any router is trained or any test split is touched. Until then this section is empty by design.
+
+- Worker and router models (tags, digests, quantisation, context length):
+- Ceiling check result (routing share of time and tokens, with intervals):
+- Headroom check result:
+- H1 time margin M (half of the median routing share):
+- Step cap; repeats per task; number of test tasks; pilot variances; achievable non-inferiority margin at 80% power:
+- H5 prefix length k:
+- Sentence-embedding model:
+- Frozen final configurations (`configs/final/`), hashes and git commit:
+
+## Deviations
+
+Recorded as they occur, with reasons. None of these was made after seeing a result it could affect.
+
+1. **Frontier-model supervisor.** The brief asks for an LLM supervisor with a frontier model. Alex ruled out all spending on 2026-12-27. The condition is replaced by the strongest open-weight model that runs on the laptop (`llm_supervisor_large`). The paper's limitations state that no frontier model was tested.
+2. **Prototype.** The prototype `jepa_eventlog.py` named in the brief was not in the repository and was rebuilt from the brief's description.
+3. **Checkpoints.** Alex instructed fully autonomous operation on 2026-12-27. Checkpoint reports are written to `reviews/checkpoints/` and the work continues without waiting for approval. This pre-registration was therefore not approved by Alex before runs began.
+4. **Order of stages.** The Lean proofs (Stage 11) were done early. Data download and testbed construction started before this commit; neither involves model training, and no pilot number was known when Phase 1 was committed.
+5. **Operational definitions.** H2's routing label, H3's averaged metric, H5's within-task test and the headroom check are our additions, made because the literature review showed the plain versions to be confounded or undefined. The hypotheses themselves are unchanged.
+6. **LightGBM** was replaced by scikit-learn's histogram gradient boosting because LightGBM needs a system library that is not installed.
+7. **pm4py** is used only as a development cross-check for our own XES reader, because pm4py is AGPL-licensed.
