@@ -28,14 +28,15 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - Stage 1, mostly: eight topic reviews; 469 unique records, 193 read in full; all 518 identifiers re-verified by script; independent spot-check of 40 claims (2 interpretive errors, corrected in `literature/corrections.csv`); AI-authorship findings (`literature/ai_authorship.md`).
 - Stage 1 closed: `literature/review.md`, `literature/novelty.md`, gap-fill pass, `reviews/checkpoints/stage1.md`. Matrix: 514 unique records, 204 read in full.
 - Stage 2, Phase 1: `PREREGISTRATION.md` committed (843000d).
+- Stage 3A: event logs (BPI 2012, BPI 2017, Sepsis, Traffic Fines) obtained, verified against 4TU's published checksums, labelled and split; counts match the published tables. Deviations 8 to 10 recorded. `results/TEST_ACCESS.md` started.
+- Literature topic t10 (economics of coordination): matrix now 549 records, 212 read in full.
 - Stage 3B: public agent traces downloaded, pinned, converted (manager reran 35 tests and the statistics).
 - Free tools installed: Tectonic, elan (Lean), Ollama, Poppler.
 
 ## In progress
 
-- Data engineer A (brief `briefs/stage3_data_eventlogs.md`): BPI 2012, sepsis and traffic fines are on disk; BPI 2017 and the rest were pending when the session restarted. Resumed.
-- Reviewer `t10_econ_coordination`: reading the primary documents behind Alex's inspiration.
-- Testbed engineer (brief `briefs/stage4_testbed.md`): system built; task counts cut to 27 (model choice) and 54 (main runs) to stay near four hours; pilot on training templates running as a background process (`runs/pilot/run.log`); local models downloaded (about 35 GB in `~/.ollama`). Resumed after the restart.
+- Testbed engineer (brief `briefs/stage4_testbed.md`): system built; pilot on training templates running (`runs/pilot/run.log`); task counts cut to 27 per model (model choice) and 54 (main runs) to stay near four hours. No ceiling or headroom figure yet.
+- Event-log experiment engineer (brief `briefs/stage6_eventlog_experiments.md`): all arms, search and five-seed runs on training and validation data only (H3, H4). CPU only, so the GPU stays free for the pilot's timings.
 
 ## Next
 

@@ -24,7 +24,7 @@ Implement every arm of the event-log study, run the pre-registered hyperparamete
 
 ## Guard on the test split
 
-Implement, and test, a guard: any code path that loads test-split cases or labels requires an explicit `--confirmatory` flag, a configuration under `configs/final/`, and appends a line to `results/TEST_ACCESS.md`. Without the flag it raises. You implement this path but **do not run it**. Your development runs must be unable to touch test data.
+`results/TEST_ACCESS.md` already exists and records the data engineer's integrity checks. Implement, and test, a guard: any code path that loads test-split cases or labels requires an explicit `--confirmatory` flag, a configuration under `configs/final/`, and appends a line to `results/TEST_ACCESS.md`. Without the flag it raises. You implement this path but **do not run it**. Your development runs must be unable to touch test data.
 
 ## Arms (all on identical splits, prefixes and label subsets)
 
@@ -48,15 +48,24 @@ H4 (transfer): the input variant in which each activity is represented by the fr
 
 ## Protocol
 
-- Logs: BPI Challenge 2012 and BPI Challenge 2017 are primary. Run the same pipeline on the robustness logs that have labels, as a secondary check, only if the primary runs fit the budget.
+- Logs: BPI Challenge 2012 and BPI Challenge 2017 are primary (`realdata.load("bpic2012")`, `realdata.load("bpic2017")`; statistics in `data/stats/`). The robustness logs are Sepsis and Road Traffic Fines. Run the same pipeline on Sepsis as a secondary check only if the primary runs fit the budget. Leave Traffic Fines out of this task: its validation split has 15 positives in 12,459 cases, which cannot support selection.
 - Tasks: three one-against-rest outcomes per primary log. One pretrained encoder per log serves all three tasks.
-- Label fractions: 1%, 10%, 100%, from the data engineer's deterministic, nested, stratified function. Model selection sees only the same fraction of validation labels.
+- Label fractions: 1%, 10%, 100%, from the data engineer's deterministic, nested, stratified function (`realdata.label_fraction`). **Validation labels for selection (PREREGISTRATION deviation 8, binding):** at label fraction f, every arm selects on the validation subset at fraction max(f, 10%). The reason: on BPI 2012 only cases with an offer carry a label (1,534 labelled training cases, 274 labelled validation cases), so 1% is 15 training cases and 2 validation cases. The training budget at 1% stays at 1% (15 cases on BPI 2012; 151 on BPI 2017). Expect noisy results at 1% on BPI 2012 and report them as they are. A labelled subset may lack a class for some task; handle that case explicitly (the probe then predicts the base rate) and count how often it happens.
+- `probe.py` and `baselines.py` currently select on all validation labels. Change them to follow the rule above, with a test.
 - Prefix lengths: 1 to L, where L is the smaller of 40 and the 90th percentile of usable prefix length among training cases, per log. Record L.
 - Metric: AUC per prefix length, averaged over prefix lengths weighted by the number of prefixes, then averaged over the three tasks. Also store per-task and per-prefix-length values.
 - Search: exactly as `PREREGISTRATION.md` section 10. Twelve configurations per pretraining method drawn with seed 20261227, each trained once with seed 0, selected by validation score at the 10% label fraction (mean over the three tasks). Same budget for every pretraining method and for `supervised_scratch` per label fraction. Write the sampled configurations to `configs/eventlog/search/` before running them.
 - After selection, run the chosen configuration of every arm with seeds 0 to 4 on **validation** data and report mean and spread. This is the development estimate, not a result.
 - Log embedding standard deviation (minimum and mean) and participation ratio every epoch. A run whose mean embedding standard deviation falls below 0.05 is void; report it as void and do not replace it with another configuration.
 - Every run appends rows to `runs/dev_eventlog/results.jsonl` with the fields used by `scripts/run_experiment.py` (config hash, git commit, seed, dataset, method, setting, metric, value, wall seconds, device, collapsed) plus `split: "val"`.
+
+## Known data facts (from the data engineer, checked by the manager)
+
+- BPI 2012: 13,087 cases, 262,200 events, 36 activities; split 5,080 / 1,404 / 2,468 cases (train / validation / test); labelled 1,534 / 274 / 1,098. All training cases, labelled or not, may be used for pretraining.
+- BPI 2017: 31,509 cases, 1,202,267 events, 26 activities; split 15,162 / 4,281 / 7,902; all training and validation cases are labelled.
+- Prefixes stop strictly before the first event that reveals the label, by time. Do not add events back.
+- In 489 cancelled BPI 2012 cases a work-item completion is logged under two seconds before the cancellation and stays visible. Leave it; it is recorded as a limitation.
+- The data module's `PreparedLog` has `prefixes(task)`, `labels(task, part)` and `case_events(part)`. Asking for the test part must go through your guard.
 
 ## Budget
 
