@@ -1,0 +1,356 @@
+{
+  "dataset": "bfcl_multi_turn",
+  "source": {
+    "host": "github",
+    "repo": "ShishirPatil/gorilla",
+    "revision": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8"
+  },
+  "outcomes": "none in these files",
+  "base": {
+    "conversations": 200,
+    "user_turns": 734,
+    "user_turns_per_conversation": {
+      "1": 3,
+      "2": 40,
+      "3": 50,
+      "4": 50,
+      "5": 43,
+      "6": 12,
+      "7": 2
+    },
+    "involved_classes_per_conversation": {
+      "1": 65,
+      "2": 135
+    },
+    "conversations_involving_each_class": {
+      "GorillaFileSystem": 50,
+      "VehicleControlAPI": 50,
+      "TradingBot": 50,
+      "TravelAPI": 50,
+      "MessageAPI": 40,
+      "TwitterAPI": 39,
+      "TicketAPI": 31,
+      "MathAPI": 25
+    },
+    "class_combinations": {
+      "TradingBot": 20,
+      "VehicleControlAPI": 19,
+      "TicketAPI + TravelAPI": 15,
+      "TwitterAPI + VehicleControlAPI": 14,
+      "GorillaFileSystem": 13,
+      "MessageAPI + TradingBot": 13,
+      "TravelAPI": 13,
+      "GorillaFileSystem + TwitterAPI": 12,
+      "GorillaFileSystem + MathAPI": 12,
+      "TravelAPI + TwitterAPI": 10,
+      "MessageAPI + TravelAPI": 10,
+      "MessageAPI + VehicleControlAPI": 9,
+      "TicketAPI + TradingBot": 9,
+      "GorillaFileSystem + MessageAPI": 8,
+      "MathAPI + VehicleControlAPI": 6,
+      "GorillaFileSystem + TicketAPI": 5,
+      "MathAPI + TradingBot": 5,
+      "TradingBot + TwitterAPI": 3,
+      "TicketAPI + VehicleControlAPI": 2,
+      "MathAPI + TravelAPI": 2
+    },
+    "conversations_involving_several_classes": 135,
+    "conversations_whose_reference_path_uses_several_classes": 133,
+    "reference_calls_per_conversation_mean": 5.865,
+    "domain_turns_in_reference_paths": 333,
+    "domain_turns_per_conversation": {
+      "1": 67,
+      "2": 133
+    },
+    "paths_that_return_to_an_earlier_class": 0,
+    "paths_that_use_an_uninvolved_class": 1
+  },
+  "by_part": {
+    "train": {
+      "conversations": 80,
+      "user_turns": 298,
+      "user_turns_per_conversation": {
+        "2": 18,
+        "3": 16,
+        "4": 22,
+        "5": 19,
+        "6": 4,
+        "7": 1
+      },
+      "involved_classes_per_conversation": {
+        "1": 26,
+        "2": 54
+      },
+      "conversations_involving_each_class": {
+        "TravelAPI": 23,
+        "GorillaFileSystem": 20,
+        "VehicleControlAPI": 20,
+        "TwitterAPI": 18,
+        "TradingBot": 17,
+        "MessageAPI": 16,
+        "TicketAPI": 12,
+        "MathAPI": 8
+      },
+      "class_combinations": {
+        "TravelAPI": 8,
+        "GorillaFileSystem + TwitterAPI": 6,
+        "GorillaFileSystem": 6,
+        "TwitterAPI + VehicleControlAPI": 6,
+        "VehicleControlAPI": 6,
+        "TradingBot": 6,
+        "MessageAPI + TradingBot": 5,
+        "MessageAPI + TravelAPI": 5,
+        "TicketAPI + TravelAPI": 5,
+        "GorillaFileSystem + MathAPI": 4,
+        "MessageAPI + VehicleControlAPI": 4,
+        "TicketAPI + TradingBot": 4,
+        "TravelAPI + TwitterAPI": 4,
+        "MathAPI + VehicleControlAPI": 3,
+        "GorillaFileSystem + TicketAPI": 2,
+        "GorillaFileSystem + MessageAPI": 2,
+        "TradingBot + TwitterAPI": 2,
+        "TicketAPI + VehicleControlAPI": 1,
+        "MathAPI + TravelAPI": 1
+      },
+      "conversations_involving_several_classes": 54,
+      "conversations_whose_reference_path_uses_several_classes": 54,
+      "reference_calls_per_conversation_mean": 5.775,
+      "domain_turns_in_reference_paths": 134,
+      "domain_turns_per_conversation": {
+        "1": 26,
+        "2": 54
+      },
+      "paths_that_return_to_an_earlier_class": 0,
+      "paths_that_use_an_uninvolved_class": 1
+    },
+    "val": {
+      "conversations": 19,
+      "user_turns": 66,
+      "user_turns_per_conversation": {
+        "1": 1,
+        "2": 3,
+        "3": 7,
+        "4": 3,
+        "5": 4,
+        "6": 1
+      },
+      "involved_classes_per_conversation": {
+        "1": 6,
+        "2": 13
+      },
+      "conversations_involving_each_class": {
+        "GorillaFileSystem": 6,
+        "TradingBot": 6,
+        "MessageAPI": 5,
+        "TicketAPI": 5,
+        "VehicleControlAPI": 4,
+        "TravelAPI": 3,
+        "TwitterAPI": 2,
+        "MathAPI": 1
+      },
+      "class_combinations": {
+        "TicketAPI + TravelAPI": 3,
+        "GorillaFileSystem": 2,
+        "GorillaFileSystem + MessageAPI": 2,
+        "VehicleControlAPI": 2,
+        "MessageAPI + TradingBot": 2,
+        "TicketAPI + TradingBot": 2,
+        "TradingBot": 2,
+        "GorillaFileSystem + TwitterAPI": 1,
+        "GorillaFileSystem + MathAPI": 1,
+        "TwitterAPI + VehicleControlAPI": 1,
+        "MessageAPI + VehicleControlAPI": 1
+      },
+      "conversations_involving_several_classes": 13,
+      "conversations_whose_reference_path_uses_several_classes": 13,
+      "reference_calls_per_conversation_mean": 6.316,
+      "domain_turns_in_reference_paths": 32,
+      "domain_turns_per_conversation": {
+        "1": 6,
+        "2": 13
+      },
+      "paths_that_return_to_an_earlier_class": 0,
+      "paths_that_use_an_uninvolved_class": 0
+    },
+    "test": {
+      "conversations": 101,
+      "user_turns": 370,
+      "user_turns_per_conversation": {
+        "1": 2,
+        "2": 19,
+        "3": 27,
+        "4": 25,
+        "5": 20,
+        "6": 7,
+        "7": 1
+      },
+      "involved_classes_per_conversation": {
+        "1": 33,
+        "2": 68
+      },
+      "conversations_involving_each_class": {
+        "TradingBot": 27,
+        "VehicleControlAPI": 26,
+        "GorillaFileSystem": 24,
+        "TravelAPI": 24,
+        "TwitterAPI": 19,
+        "MessageAPI": 19,
+        "MathAPI": 16,
+        "TicketAPI": 14
+      },
+      "class_combinations": {
+        "TradingBot": 12,
+        "VehicleControlAPI": 11,
+        "GorillaFileSystem + MathAPI": 7,
+        "TwitterAPI + VehicleControlAPI": 7,
+        "TicketAPI + TravelAPI": 7,
+        "MessageAPI + TradingBot": 6,
+        "TravelAPI + TwitterAPI": 6,
+        "GorillaFileSystem + TwitterAPI": 5,
+        "GorillaFileSystem": 5,
+        "MathAPI + TradingBot": 5,
+        "TravelAPI": 5,
+        "MessageAPI + TravelAPI": 5,
+        "GorillaFileSystem + MessageAPI": 4,
+        "MessageAPI + VehicleControlAPI": 4,
+        "GorillaFileSystem + TicketAPI": 3,
+        "MathAPI + VehicleControlAPI": 3,
+        "TicketAPI + TradingBot": 3,
+        "TicketAPI + VehicleControlAPI": 1,
+        "TradingBot + TwitterAPI": 1,
+        "MathAPI + TravelAPI": 1
+      },
+      "conversations_involving_several_classes": 68,
+      "conversations_whose_reference_path_uses_several_classes": 66,
+      "reference_calls_per_conversation_mean": 5.851,
+      "domain_turns_in_reference_paths": 167,
+      "domain_turns_per_conversation": {
+        "1": 35,
+        "2": 66
+      },
+      "paths_that_return_to_an_earlier_class": 0,
+      "paths_that_use_an_uninvolved_class": 0
+    }
+  },
+  "variants": {
+    "miss_func": {
+      "conversations": 200,
+      "same_numbers_as_base": true,
+      "mismatches": {
+        "path": [],
+        "involved_classes": [],
+        "initial_config": [
+          "139",
+          "145",
+          "154",
+          "176",
+          "188",
+          "189",
+          "193"
+        ]
+      },
+      "conversations_whose_words_are_closest_to_another_base_conversation": [],
+      "extra_user_turns": {
+        "1": 200
+      },
+      "conversations_with_all_base_user_messages_unchanged": 178,
+      "conversations_sharing_no_user_message_with_base": [],
+      "conversations_with_the_same_non_empty_reference_turns": 194
+    },
+    "miss_param": {
+      "conversations": 200,
+      "same_numbers_as_base": true,
+      "mismatches": {
+        "path": [],
+        "involved_classes": [],
+        "initial_config": [
+          "000",
+          "038",
+          "076",
+          "145",
+          "154",
+          "176",
+          "188",
+          "189",
+          "193"
+        ]
+      },
+      "conversations_whose_words_are_closest_to_another_base_conversation": [],
+      "extra_user_turns": {
+        "1": 200
+      },
+      "conversations_with_all_base_user_messages_unchanged": 3,
+      "conversations_sharing_no_user_message_with_base": [
+        "032",
+        "046",
+        "050",
+        "163",
+        "176",
+        "198"
+      ],
+      "conversations_with_the_same_non_empty_reference_turns": 195
+    },
+    "long_context": {
+      "conversations": 200,
+      "same_numbers_as_base": true,
+      "mismatches": {
+        "path": [],
+        "involved_classes": [],
+        "initial_config": [
+          "145",
+          "154",
+          "176",
+          "188",
+          "189",
+          "193"
+        ]
+      },
+      "conversations_whose_words_are_closest_to_another_base_conversation": [],
+      "extra_user_turns": {
+        "0": 200
+      },
+      "conversations_with_all_base_user_messages_unchanged": 185,
+      "conversations_sharing_no_user_message_with_base": [],
+      "conversations_with_the_same_non_empty_reference_turns": 180
+    }
+  },
+  "conversations_all_variants": 800,
+  "distinct_initial_states": 195,
+  "conversations_that_share": {
+    "an_initial_state": [
+      [
+        "063",
+        "083"
+      ],
+      [
+        "066",
+        "070",
+        "074"
+      ],
+      [
+        "100",
+        "104",
+        "133"
+      ]
+    ],
+    "a_first_user_message": [
+      [
+        "040",
+        "043"
+      ]
+    ],
+    "at_least_0.6_of_their_words": [],
+    "and_lie_on_two_sides_of_the_split": [
+      [
+        "066",
+        "070",
+        "074"
+      ],
+      [
+        "100",
+        "104",
+        "133"
+      ]
+    ]
+  }
+}

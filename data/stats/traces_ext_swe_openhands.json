@@ -1,0 +1,493 @@
+{
+  "dataset": "swe_openhands",
+  "source": {
+    "host": "huggingface",
+    "repo": "nebius/SWE-rebench-openhands-trajectories",
+    "revision": "35455389ab51bf5e2306bfd436ef72d0f98bf882"
+  },
+  "runs": 67074,
+  "tasks": 6306,
+  "repositories": 1823,
+  "resolved_runs": 32161,
+  "resolved_share": 0.4795,
+  "tasks_with_both_outcomes": 1741,
+  "repositories_with_such_a_task": 859,
+  "within_task_pairs": 38576,
+  "runs_per_task_quantiles": {
+    "0": 1.0,
+    "5": 6.0,
+    "25": 8.0,
+    "50": 10.0,
+    "75": 13.0,
+    "95": 19.0,
+    "100": 34.0
+  },
+  "by_part": {
+    "train": {
+      "runs": 33080,
+      "tasks": 3065,
+      "repositories": 912,
+      "resolved_runs": 15562,
+      "resolved_share": 0.4704,
+      "tasks_with_both_outcomes": 872,
+      "repositories_with_such_a_task": 443,
+      "within_task_pairs": 19249,
+      "runs_per_task_quantiles": {
+        "0": 1.0,
+        "5": 6.0,
+        "25": 8.0,
+        "50": 10.0,
+        "75": 13.0,
+        "95": 19.0,
+        "100": 34.0
+      }
+    },
+    "val": {
+      "runs": 11233,
+      "tasks": 1062,
+      "repositories": 273,
+      "resolved_runs": 5376,
+      "resolved_share": 0.4786,
+      "tasks_with_both_outcomes": 295,
+      "repositories_with_such_a_task": 118,
+      "within_task_pairs": 6211,
+      "runs_per_task_quantiles": {
+        "0": 1.0,
+        "5": 6.0,
+        "25": 7.0,
+        "50": 10.0,
+        "75": 12.0,
+        "95": 19.0,
+        "100": 30.0
+      }
+    },
+    "test": {
+      "runs": 22761,
+      "tasks": 2179,
+      "repositories": 638,
+      "resolved_runs": 11223,
+      "resolved_share": 0.4931,
+      "tasks_with_both_outcomes": 574,
+      "repositories_with_such_a_task": 298,
+      "within_task_pairs": 13116,
+      "runs_per_task_quantiles": {
+        "0": 1.0,
+        "5": 6.0,
+        "25": 7.0,
+        "50": 10.0,
+        "75": 13.0,
+        "95": 18.0,
+        "100": 30.0
+      }
+    }
+  },
+  "runs_of_at_least_k_steps": {
+    "5": {
+      "all": {
+        "runs": 67074,
+        "tasks": 6306,
+        "repositories": 1823,
+        "resolved_runs": 32161,
+        "resolved_share": 0.4795,
+        "tasks_with_both_outcomes": 1741,
+        "repositories_with_such_a_task": 859,
+        "within_task_pairs": 38576,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 8.0,
+          "50": 10.0,
+          "75": 13.0,
+          "95": 19.0,
+          "100": 34.0
+        }
+      },
+      "train": {
+        "runs": 33080,
+        "tasks": 3065,
+        "repositories": 912,
+        "resolved_runs": 15562,
+        "resolved_share": 0.4704,
+        "tasks_with_both_outcomes": 872,
+        "repositories_with_such_a_task": 443,
+        "within_task_pairs": 19249,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 8.0,
+          "50": 10.0,
+          "75": 13.0,
+          "95": 19.0,
+          "100": 34.0
+        }
+      },
+      "val": {
+        "runs": 11233,
+        "tasks": 1062,
+        "repositories": 273,
+        "resolved_runs": 5376,
+        "resolved_share": 0.4786,
+        "tasks_with_both_outcomes": 295,
+        "repositories_with_such_a_task": 118,
+        "within_task_pairs": 6211,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 7.0,
+          "50": 10.0,
+          "75": 12.0,
+          "95": 19.0,
+          "100": 30.0
+        }
+      },
+      "test": {
+        "runs": 22761,
+        "tasks": 2179,
+        "repositories": 638,
+        "resolved_runs": 11223,
+        "resolved_share": 0.4931,
+        "tasks_with_both_outcomes": 574,
+        "repositories_with_such_a_task": 298,
+        "within_task_pairs": 13116,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 7.0,
+          "50": 10.0,
+          "75": 13.0,
+          "95": 18.0,
+          "100": 30.0
+        }
+      }
+    },
+    "10": {
+      "all": {
+        "runs": 67074,
+        "tasks": 6306,
+        "repositories": 1823,
+        "resolved_runs": 32161,
+        "resolved_share": 0.4795,
+        "tasks_with_both_outcomes": 1741,
+        "repositories_with_such_a_task": 859,
+        "within_task_pairs": 38576,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 8.0,
+          "50": 10.0,
+          "75": 13.0,
+          "95": 19.0,
+          "100": 34.0
+        }
+      },
+      "train": {
+        "runs": 33080,
+        "tasks": 3065,
+        "repositories": 912,
+        "resolved_runs": 15562,
+        "resolved_share": 0.4704,
+        "tasks_with_both_outcomes": 872,
+        "repositories_with_such_a_task": 443,
+        "within_task_pairs": 19249,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 8.0,
+          "50": 10.0,
+          "75": 13.0,
+          "95": 19.0,
+          "100": 34.0
+        }
+      },
+      "val": {
+        "runs": 11233,
+        "tasks": 1062,
+        "repositories": 273,
+        "resolved_runs": 5376,
+        "resolved_share": 0.4786,
+        "tasks_with_both_outcomes": 295,
+        "repositories_with_such_a_task": 118,
+        "within_task_pairs": 6211,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 7.0,
+          "50": 10.0,
+          "75": 12.0,
+          "95": 19.0,
+          "100": 30.0
+        }
+      },
+      "test": {
+        "runs": 22761,
+        "tasks": 2179,
+        "repositories": 638,
+        "resolved_runs": 11223,
+        "resolved_share": 0.4931,
+        "tasks_with_both_outcomes": 574,
+        "repositories_with_such_a_task": 298,
+        "within_task_pairs": 13116,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 7.0,
+          "50": 10.0,
+          "75": 13.0,
+          "95": 18.0,
+          "100": 30.0
+        }
+      }
+    },
+    "20": {
+      "all": {
+        "runs": 67072,
+        "tasks": 6306,
+        "repositories": 1823,
+        "resolved_runs": 32161,
+        "resolved_share": 0.4795,
+        "tasks_with_both_outcomes": 1741,
+        "repositories_with_such_a_task": 859,
+        "within_task_pairs": 38574,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 8.0,
+          "50": 10.0,
+          "75": 13.0,
+          "95": 19.0,
+          "100": 34.0
+        }
+      },
+      "train": {
+        "runs": 33079,
+        "tasks": 3065,
+        "repositories": 912,
+        "resolved_runs": 15562,
+        "resolved_share": 0.4704,
+        "tasks_with_both_outcomes": 872,
+        "repositories_with_such_a_task": 443,
+        "within_task_pairs": 19249,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 8.0,
+          "50": 10.0,
+          "75": 13.0,
+          "95": 19.0,
+          "100": 34.0
+        }
+      },
+      "val": {
+        "runs": 11232,
+        "tasks": 1062,
+        "repositories": 273,
+        "resolved_runs": 5376,
+        "resolved_share": 0.4786,
+        "tasks_with_both_outcomes": 295,
+        "repositories_with_such_a_task": 118,
+        "within_task_pairs": 6209,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 7.0,
+          "50": 10.0,
+          "75": 12.0,
+          "95": 19.0,
+          "100": 30.0
+        }
+      },
+      "test": {
+        "runs": 22761,
+        "tasks": 2179,
+        "repositories": 638,
+        "resolved_runs": 11223,
+        "resolved_share": 0.4931,
+        "tasks_with_both_outcomes": 574,
+        "repositories_with_such_a_task": 298,
+        "within_task_pairs": 13116,
+        "runs_per_task_quantiles": {
+          "0": 1.0,
+          "5": 6.0,
+          "25": 7.0,
+          "50": 10.0,
+          "75": 13.0,
+          "95": 18.0,
+          "100": 30.0
+        }
+      }
+    }
+  },
+  "runs_longer_than_k_steps": {
+    "5": {
+      "all": 67074,
+      "train": 33080,
+      "val": 11233,
+      "test": 22761
+    },
+    "10": {
+      "all": 67074,
+      "train": 33080,
+      "val": 11233,
+      "test": 22761
+    },
+    "20": {
+      "all": 67071,
+      "train": 33078,
+      "val": 11232,
+      "test": 22761
+    }
+  },
+  "steps": 4317272,
+  "characters": 14342664600,
+  "steps_per_run_quantiles": {
+    "0": 11.0,
+    "5": 39.0,
+    "25": 50.0,
+    "50": 61.0,
+    "75": 76.0,
+    "95": 100.0,
+    "100": 102.0
+  },
+  "messages_per_run_quantiles": {
+    "0": 23.0,
+    "5": 79.0,
+    "25": 101.0,
+    "50": 123.0,
+    "75": 153.0,
+    "95": 201.0,
+    "100": 201.0
+  },
+  "runs_by_exit_status": {
+    "submit": 60739,
+    "iteration limit": 6003,
+    "AgentStuckInLoopError: Agent got stuck in a loop": 252,
+    "Timeout: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Reques": 36,
+    "RuntimeError: There was an unexpected error while running the agent: ServiceUnav": 29,
+    "unknown": 10,
+    "AttributeError: 'str' object has no attribute 'get'": 5
+  },
+  "structure": {
+    "distinct_system_prompts": 1,
+    "tasks_whose_runs_differ_in_the_issue_text": 20,
+    "issue_texts_on_two_sides_of_the_split": 0,
+    "repository_names_that_differ_only_in_case": 0,
+    "messages_with_several_tool_calls": 4,
+    "runs_with_a_later_user_message": 286,
+    "distinct_task_and_patch": 61604
+  },
+  "identical_prefixes": {
+    "all_parts": {
+      "5": {
+        "runs": 67074,
+        "runs_that_share_their_prefix": 47,
+        "sets_of_identical_prefixes": 21
+      },
+      "10": {
+        "runs": 67074,
+        "runs_that_share_their_prefix": 0,
+        "sets_of_identical_prefixes": 0
+      },
+      "20": {
+        "runs": 67072,
+        "runs_that_share_their_prefix": 0,
+        "sets_of_identical_prefixes": 0
+      }
+    },
+    "train_and_val": {
+      "5": {
+        "runs": 44313,
+        "runs_that_share_their_prefix": 37,
+        "sets_of_identical_prefixes": 16,
+        "sets_with_both_outcomes": 4,
+        "pairs_with_identical_prefix": 7,
+        "within_task_pairs": 25460,
+        "highest_possible_within_task_auroc": 0.999863
+      },
+      "10": {
+        "runs": 44313,
+        "runs_that_share_their_prefix": 0,
+        "sets_of_identical_prefixes": 0,
+        "sets_with_both_outcomes": 0,
+        "pairs_with_identical_prefix": 0,
+        "within_task_pairs": 25460,
+        "highest_possible_within_task_auroc": 1.0
+      },
+      "20": {
+        "runs": 44311,
+        "runs_that_share_their_prefix": 0,
+        "sets_of_identical_prefixes": 0,
+        "sets_with_both_outcomes": 0,
+        "pairs_with_identical_prefix": 0,
+        "within_task_pairs": 25458,
+        "highest_possible_within_task_auroc": 1.0
+      }
+    }
+  },
+  "outcome_text_train_and_val": {
+    "runs": 44313,
+    "tests_passed": {
+      "runs_with_it_anywhere": 0.9546,
+      "first_step_index_quantiles": {
+        "0": 1.0,
+        "5": 5.0,
+        "25": 7.0,
+        "50": 10.0,
+        "75": 36.0,
+        "95": 65.0,
+        "100": 98.0
+      },
+      "runs_with_it_in_the_last_three_steps": 0.3681,
+      "runs_with_it_in_the_first_5_steps": 1546,
+      "runs_with_it_in_the_first_10_steps": 20530,
+      "runs_with_it_in_the_first_20_steps": 26798
+    },
+    "claims_success": {
+      "runs_with_it_anywhere": 0.9705,
+      "first_step_index_quantiles": {
+        "0": 0.0,
+        "5": 7.0,
+        "25": 26.0,
+        "50": 36.0,
+        "75": 49.0,
+        "95": 75.0,
+        "100": 100.0
+      },
+      "runs_with_it_in_the_last_three_steps": 0.9225,
+      "runs_with_it_in_the_first_5_steps": 119,
+      "runs_with_it_in_the_first_10_steps": 4322,
+      "runs_with_it_in_the_first_20_steps": 7023
+    },
+    "finish": {
+      "runs_with_it_anywhere": 0.9028,
+      "first_step_index_quantiles": {
+        "0": 24.0,
+        "5": 38.0,
+        "25": 48.0,
+        "50": 58.0,
+        "75": 71.0,
+        "95": 90.0,
+        "100": 99.0
+      },
+      "runs_with_it_in_the_last_three_steps": 0.9028,
+      "runs_with_it_in_the_first_5_steps": 0,
+      "runs_with_it_in_the_first_10_steps": 0,
+      "runs_with_it_in_the_first_20_steps": 0
+    }
+  },
+  "failure_auroc_whole_runs_train_and_val": {
+    "more_steps": {
+      "pooled": 0.6533,
+      "within_task": 0.5468,
+      "within_task_averaged_over_tasks": 0.546,
+      "within_task_tied_pairs": 2075,
+      "within_task_pairs": 25460
+    },
+    "more_text": {
+      "pooled": 0.61,
+      "within_task": 0.5059,
+      "within_task_averaged_over_tasks": 0.5006,
+      "within_task_tied_pairs": 0,
+      "within_task_pairs": 25460
+    }
+  }
+}

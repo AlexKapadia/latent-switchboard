@@ -21,6 +21,13 @@ data-ext:
 	uv run python scripts/download_data_ext.py hospital_billing bpic2019 bpic2015 bpic2020_domestic bpic2020_international bpic2020_prepaid bpic2020_payments bpic2020_permits bpic2018 bpic2011
 	uv run python scripts/data_stats_ext.py
 
+# The extended agent-side data (data/TRACES_EXTENDED.md): 2.1 GB to download.
+.PHONY: data-traces-ext
+data-traces-ext:
+	uv run python scripts/download_traces_ext.py
+	uv run python scripts/make_trace_splits_ext.py
+	uv run python scripts/trace_stats_ext.py
+
 experiments:
 	@echo "not implemented yet (Stage 7)"; exit 1
 

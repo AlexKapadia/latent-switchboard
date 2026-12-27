@@ -1,0 +1,542 @@
+{
+  "dataset": "workbench_published",
+  "source": {
+    "host": "github",
+    "repo": "olly-styles/WorkBench",
+    "revision": "49c7dfd00c03d384ec59ea57374f50b766aa5613"
+  },
+  "runs_per_part": {
+    "train": 6480,
+    "validation": 1680,
+    "test": 8400
+  },
+  "templates_per_part": {
+    "train": 27,
+    "test": 35,
+    "validation": 7
+  },
+  "run_groups": {
+    "original_2024": {
+      "rows": 5520,
+      "models": [
+        "claude-2",
+        "gpt-3.5",
+        "gpt-4",
+        "llama2-70b",
+        "mixtral-8x7b"
+      ],
+      "tool_selection": {
+        "all": 2070,
+        "domains": 3450
+      },
+      "ground_truth_version": {
+        "v1": 5520
+      },
+      "dates": [
+        "2024-03-18",
+        "2024-03-19",
+        "2024-03-20",
+        "2024-03-21",
+        "2024-03-23",
+        "2024-03-24",
+        "2024-03-25"
+      ],
+      "rows_on_templates_outside_the_split": 320
+    },
+    "other": {
+      "rows": 1380,
+      "models": [
+        "deepseek-v4-pro",
+        "qwen-3.5-flash"
+      ],
+      "tool_selection": {
+        "domains": 1380
+      },
+      "ground_truth_version": {
+        "v2026-05-19": 690,
+        "v2026-05-17": 690
+      },
+      "dates": [
+        "2026-05-17",
+        "2026-05-19"
+      ],
+      "rows_on_templates_outside_the_split": 30
+    },
+    "revisited_2026": {
+      "rows": 16560,
+      "models": [
+        "claude-fable-5",
+        "claude-haiku-4.5",
+        "claude-opus-4.8",
+        "claude-sonnet-4.6",
+        "deepseek-v4-pro",
+        "gemini-3.1-pro",
+        "gemini-3.5-flash",
+        "glm-4.6",
+        "gpt-3.5",
+        "gpt-4-turbo",
+        "gpt-4.1",
+        "gpt-4o",
+        "gpt-5",
+        "gpt-5.1",
+        "gpt-5.2",
+        "gpt-5.4",
+        "gpt-5.4-mini",
+        "gpt-5.4-nano",
+        "gpt-5.5",
+        "kimi-k2.6",
+        "mistral-medium-3-5",
+        "mistral-small-2603",
+        "o3",
+        "qwen-3.5-flash"
+      ],
+      "tool_selection": {
+        "all": 16560
+      },
+      "ground_truth_version": {
+        "v2": 16560
+      },
+      "dates": [
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-09",
+        "2026-06-12"
+      ],
+      "rows_on_templates_outside_the_split": 0
+    }
+  },
+  "results_files_used": 144,
+  "development": {
+    "runs": 8160,
+    "models": 24,
+    "tasks": 340,
+    "templates": 34,
+    "correct_share": 0.7262,
+    "tasks_with_both_outcomes": 319,
+    "runs_that_ended_in_an_error": 53,
+    "runs_without_steps": 34,
+    "runs_with_calls_outside_any_turn": 10,
+    "tasks_that_need_no_action": 66,
+    "tool_calls": 26856,
+    "decisions_per_run_quantiles": {
+      "0": 0.0,
+      "5": 2.0,
+      "25": 2.0,
+      "50": 2.0,
+      "75": 3.0,
+      "95": 3.0,
+      "100": 12.0
+    },
+    "distinct_pairs_of_task_and_route_so_far": 1038,
+    "first_decisions_whose_only_acceptable_choice_is_finish": 1579,
+    "number_of_acceptable_choices": {
+      "1": 16196,
+      "2": 1926,
+      "3": 480
+    },
+    "chosen": {
+      "FINISH": 8107,
+      "analytics": 2875,
+      "calendar": 2399,
+      "email": 2234,
+      "project_management": 1770,
+      "customer_relationship_manager": 1217
+    },
+    "runs_with_a_decision": 8126,
+    "decision_points": 18602,
+    "acceptable_share": 0.8693,
+    "after_the_first": 10476,
+    "acceptable_share_after_the_first": 0.9212,
+    "choices_of_a_domain": 10495,
+    "acceptable_share_of_domain_choices": 0.8091,
+    "choices_of_finish": 8107,
+    "on_tasks_that_need_an_action": 15145,
+    "acceptable_share_on_tasks_that_need_an_action": 0.9641
+  },
+  "development_by_part": {
+    "train": {
+      "runs": 6480,
+      "tasks": 270,
+      "templates": 27,
+      "correct_share": 0.7205,
+      "runs_with_a_decision": 6449,
+      "decision_points": 14822,
+      "acceptable_share": 0.8715,
+      "after_the_first": 8373,
+      "acceptable_share_after_the_first": 0.9242,
+      "choices_of_a_domain": 8385,
+      "acceptable_share_of_domain_choices": 0.8217,
+      "choices_of_finish": 6437,
+      "on_tasks_that_need_an_action": 12172,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9596
+    },
+    "validation": {
+      "runs": 1680,
+      "tasks": 70,
+      "templates": 7,
+      "correct_share": 0.7482,
+      "runs_with_a_decision": 1677,
+      "decision_points": 3780,
+      "acceptable_share": 0.8603,
+      "after_the_first": 2103,
+      "acceptable_share_after_the_first": 0.9092,
+      "choices_of_a_domain": 2110,
+      "acceptable_share_of_domain_choices": 0.7592,
+      "choices_of_finish": 1670,
+      "on_tasks_that_need_an_action": 2973,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9828
+    }
+  },
+  "development_by_model": {
+    "claude-fable-5": {
+      "runs": 340,
+      "correct_share": 0.9735,
+      "runs_with_a_decision": 340,
+      "decision_points": 769,
+      "acceptable_share": 0.8895,
+      "after_the_first": 429,
+      "acceptable_share_after_the_first": 0.9557,
+      "choices_of_a_domain": 429,
+      "acceptable_share_of_domain_choices": 0.8368,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 634,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9748
+    },
+    "claude-haiku-4.5": {
+      "runs": 340,
+      "correct_share": 0.7235,
+      "runs_with_a_decision": 340,
+      "decision_points": 768,
+      "acceptable_share": 0.8776,
+      "after_the_first": 428,
+      "acceptable_share_after_the_first": 0.9369,
+      "choices_of_a_domain": 428,
+      "acceptable_share_of_domain_choices": 0.8271,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 628,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9682
+    },
+    "claude-opus-4.8": {
+      "runs": 340,
+      "correct_share": 0.9618,
+      "runs_with_a_decision": 340,
+      "decision_points": 766,
+      "acceptable_share": 0.8903,
+      "after_the_first": 426,
+      "acceptable_share_after_the_first": 0.9577,
+      "choices_of_a_domain": 426,
+      "acceptable_share_of_domain_choices": 0.8404,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 632,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9747
+    },
+    "claude-sonnet-4.6": {
+      "runs": 340,
+      "correct_share": 0.8971,
+      "runs_with_a_decision": 340,
+      "decision_points": 780,
+      "acceptable_share": 0.8769,
+      "after_the_first": 440,
+      "acceptable_share_after_the_first": 0.9318,
+      "choices_of_a_domain": 443,
+      "acceptable_share_of_domain_choices": 0.8126,
+      "choices_of_finish": 337,
+      "on_tasks_that_need_an_action": 637,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9702
+    },
+    "deepseek-v4-pro": {
+      "runs": 340,
+      "correct_share": 0.8147,
+      "runs_with_a_decision": 340,
+      "decision_points": 778,
+      "acceptable_share": 0.874,
+      "after_the_first": 438,
+      "acceptable_share_after_the_first": 0.9269,
+      "choices_of_a_domain": 438,
+      "acceptable_share_of_domain_choices": 0.8151,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 635,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9669
+    },
+    "gemini-3.1-pro": {
+      "runs": 340,
+      "correct_share": 0.9676,
+      "runs_with_a_decision": 340,
+      "decision_points": 768,
+      "acceptable_share": 0.8906,
+      "after_the_first": 428,
+      "acceptable_share_after_the_first": 0.9579,
+      "choices_of_a_domain": 428,
+      "acceptable_share_of_domain_choices": 0.8388,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 633,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9763
+    },
+    "gemini-3.5-flash": {
+      "runs": 340,
+      "correct_share": 0.9353,
+      "runs_with_a_decision": 340,
+      "decision_points": 819,
+      "acceptable_share": 0.8278,
+      "after_the_first": 479,
+      "acceptable_share_after_the_first": 0.8434,
+      "choices_of_a_domain": 483,
+      "acceptable_share_of_domain_choices": 0.7412,
+      "choices_of_finish": 336,
+      "on_tasks_that_need_an_action": 634,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9716
+    },
+    "glm-4.6": {
+      "runs": 340,
+      "correct_share": 0.75,
+      "runs_with_a_decision": 340,
+      "decision_points": 773,
+      "acceptable_share": 0.8771,
+      "after_the_first": 433,
+      "acceptable_share_after_the_first": 0.9353,
+      "choices_of_a_domain": 437,
+      "acceptable_share_of_domain_choices": 0.8192,
+      "choices_of_finish": 336,
+      "on_tasks_that_need_an_action": 633,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9716
+    },
+    "gpt-3.5": {
+      "runs": 340,
+      "correct_share": 0.3147,
+      "runs_with_a_decision": 335,
+      "decision_points": 785,
+      "acceptable_share": 0.8344,
+      "after_the_first": 450,
+      "acceptable_share_after_the_first": 0.8667,
+      "choices_of_a_domain": 450,
+      "acceptable_share_of_domain_choices": 0.7622,
+      "choices_of_finish": 335,
+      "on_tasks_that_need_an_action": 634,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9322
+    },
+    "gpt-4-turbo": {
+      "runs": 340,
+      "correct_share": 0.6088,
+      "runs_with_a_decision": 330,
+      "decision_points": 745,
+      "acceptable_share": 0.8698,
+      "after_the_first": 415,
+      "acceptable_share_after_the_first": 0.9253,
+      "choices_of_a_domain": 415,
+      "acceptable_share_of_domain_choices": 0.8217,
+      "choices_of_finish": 330,
+      "on_tasks_that_need_an_action": 605,
+      "acceptable_share_on_tasks_that_need_an_action": 0.962
+    },
+    "gpt-4.1": {
+      "runs": 340,
+      "correct_share": 0.7088,
+      "runs_with_a_decision": 338,
+      "decision_points": 774,
+      "acceptable_share": 0.8798,
+      "after_the_first": 436,
+      "acceptable_share_after_the_first": 0.9404,
+      "choices_of_a_domain": 436,
+      "acceptable_share_of_domain_choices": 0.8211,
+      "choices_of_finish": 338,
+      "on_tasks_that_need_an_action": 633,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9731
+    },
+    "gpt-4o": {
+      "runs": 340,
+      "correct_share": 0.7059,
+      "runs_with_a_decision": 340,
+      "decision_points": 762,
+      "acceptable_share": 0.8701,
+      "after_the_first": 422,
+      "acceptable_share_after_the_first": 0.9289,
+      "choices_of_a_domain": 423,
+      "acceptable_share_of_domain_choices": 0.8203,
+      "choices_of_finish": 339,
+      "on_tasks_that_need_an_action": 624,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9567
+    },
+    "gpt-5": {
+      "runs": 340,
+      "correct_share": 0.8529,
+      "runs_with_a_decision": 340,
+      "decision_points": 781,
+      "acceptable_share": 0.8758,
+      "after_the_first": 441,
+      "acceptable_share_after_the_first": 0.9297,
+      "choices_of_a_domain": 441,
+      "acceptable_share_of_domain_choices": 0.8141,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 644,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9596
+    },
+    "gpt-5.1": {
+      "runs": 340,
+      "correct_share": 0.5706,
+      "runs_with_a_decision": 337,
+      "decision_points": 757,
+      "acceptable_share": 0.8587,
+      "after_the_first": 420,
+      "acceptable_share_after_the_first": 0.9048,
+      "choices_of_a_domain": 420,
+      "acceptable_share_of_domain_choices": 0.8048,
+      "choices_of_finish": 337,
+      "on_tasks_that_need_an_action": 611,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9558
+    },
+    "gpt-5.2": {
+      "runs": 340,
+      "correct_share": 0.6971,
+      "runs_with_a_decision": 339,
+      "decision_points": 784,
+      "acceptable_share": 0.8712,
+      "after_the_first": 445,
+      "acceptable_share_after_the_first": 0.9213,
+      "choices_of_a_domain": 445,
+      "acceptable_share_of_domain_choices": 0.8045,
+      "choices_of_finish": 339,
+      "on_tasks_that_need_an_action": 635,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9717
+    },
+    "gpt-5.4": {
+      "runs": 340,
+      "correct_share": 0.7588,
+      "runs_with_a_decision": 340,
+      "decision_points": 780,
+      "acceptable_share": 0.8821,
+      "after_the_first": 440,
+      "acceptable_share_after_the_first": 0.9409,
+      "choices_of_a_domain": 440,
+      "acceptable_share_of_domain_choices": 0.8205,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 635,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9795
+    },
+    "gpt-5.4-mini": {
+      "runs": 340,
+      "correct_share": 0.5353,
+      "runs_with_a_decision": 337,
+      "decision_points": 779,
+      "acceptable_share": 0.8626,
+      "after_the_first": 442,
+      "acceptable_share_after_the_first": 0.9095,
+      "choices_of_a_domain": 443,
+      "acceptable_share_of_domain_choices": 0.7968,
+      "choices_of_finish": 336,
+      "on_tasks_that_need_an_action": 629,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9634
+    },
+    "gpt-5.4-nano": {
+      "runs": 340,
+      "correct_share": 0.4441,
+      "runs_with_a_decision": 340,
+      "decision_points": 776,
+      "acceptable_share": 0.8518,
+      "after_the_first": 436,
+      "acceptable_share_after_the_first": 0.8945,
+      "choices_of_a_domain": 437,
+      "acceptable_share_of_domain_choices": 0.7941,
+      "choices_of_finish": 339,
+      "on_tasks_that_need_an_action": 627,
+      "acceptable_share_on_tasks_that_need_an_action": 0.949
+    },
+    "gpt-5.5": {
+      "runs": 340,
+      "correct_share": 0.9529,
+      "runs_with_a_decision": 340,
+      "decision_points": 776,
+      "acceptable_share": 0.8892,
+      "after_the_first": 436,
+      "acceptable_share_after_the_first": 0.9541,
+      "choices_of_a_domain": 436,
+      "acceptable_share_of_domain_choices": 0.8303,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 639,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9765
+    },
+    "kimi-k2.6": {
+      "runs": 340,
+      "correct_share": 0.8853,
+      "runs_with_a_decision": 338,
+      "decision_points": 756,
+      "acceptable_share": 0.8862,
+      "after_the_first": 418,
+      "acceptable_share_after_the_first": 0.9545,
+      "choices_of_a_domain": 418,
+      "acceptable_share_of_domain_choices": 0.8373,
+      "choices_of_finish": 338,
+      "on_tasks_that_need_an_action": 622,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9711
+    },
+    "mistral-medium-3-5": {
+      "runs": 340,
+      "correct_share": 0.5618,
+      "runs_with_a_decision": 340,
+      "decision_points": 787,
+      "acceptable_share": 0.8539,
+      "after_the_first": 447,
+      "acceptable_share_after_the_first": 0.8926,
+      "choices_of_a_domain": 447,
+      "acceptable_share_of_domain_choices": 0.7897,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 633,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9573
+    },
+    "mistral-small-2603": {
+      "runs": 340,
+      "correct_share": 0.3676,
+      "runs_with_a_decision": 340,
+      "decision_points": 801,
+      "acceptable_share": 0.829,
+      "after_the_first": 461,
+      "acceptable_share_after_the_first": 0.8612,
+      "choices_of_a_domain": 461,
+      "acceptable_share_of_domain_choices": 0.757,
+      "choices_of_finish": 340,
+      "on_tasks_that_need_an_action": 644,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9286
+    },
+    "o3": {
+      "runs": 340,
+      "correct_share": 0.7912,
+      "runs_with_a_decision": 332,
+      "decision_points": 761,
+      "acceptable_share": 0.8752,
+      "after_the_first": 429,
+      "acceptable_share_after_the_first": 0.9277,
+      "choices_of_a_domain": 429,
+      "acceptable_share_of_domain_choices": 0.8182,
+      "choices_of_finish": 332,
+      "on_tasks_that_need_an_action": 626,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9617
+    },
+    "qwen-3.5-flash": {
+      "runs": 340,
+      "correct_share": 0.65,
+      "runs_with_a_decision": 340,
+      "decision_points": 777,
+      "acceptable_share": 0.8739,
+      "after_the_first": 437,
+      "acceptable_share_after_the_first": 0.9268,
+      "choices_of_a_domain": 442,
+      "acceptable_share_of_domain_choices": 0.8122,
+      "choices_of_finish": 335,
+      "on_tasks_that_need_an_action": 638,
+      "acceptable_share_on_tasks_that_need_an_action": 0.9671
+    }
+  },
+  "turns_if_company_directory_counted_as_a_domain": {
+    "domain_turns": 15260,
+    "inside_the_declared_domains": 0.7395,
+    "inside_if_the_alias_crm_is_not_resolved": 0.7089,
+    "by_domain": {
+      "company_directory": 3822,
+      "analytics": 2900,
+      "email": 2826,
+      "calendar": 2528,
+      "project_management": 1892,
+      "customer_relationship_manager": 1257,
+      "malformed tool name": 35
+    }
+  }
+}

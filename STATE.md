@@ -38,6 +38,7 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - Stage 3C: ten more event logs verified; next-activity and remaining-time tasks on all logs (`src/eventjepa/realdata_ext.py`, `data/README_extended.md`). Nine logs and 23 cells enter the extended H3 verdict (`PREREGISTRATION.md` 12.3).
 - Stage 12 (first part): `paper/refs.bib` (151 entries), `make refs` passes; four OpenReview records need a human (`reviews/needs_human.md`).
 - H5 development study on MAADBench (development rooms only): JEPA within-task AUROC 0.615, below the simpler learned comparator (0.673) and not clearly above text length; much of the signal comes from timed-out runs. `reports/dev_monitor.md`. A second development round is planned once the larger trace set is on disk.
+- Stage 3E: SWE-rebench OpenHands trajectories (67,074 runs), the WorkBench authors' published runs and BFCL multi-turn data are on disk, split and described (`data/TRACES_EXTENDED.md`).
 - Stage 9 code: `src/eventjepa/stats.py` and `scripts/aggregate.py` implement the section 9 decision rules (70 tests), written before any confirmatory result; readings fixed in `PREREGISTRATION.md` 12.2.
 - Stage 3B: public agent traces downloaded, pinned, converted (manager reran 35 tests and the statistics).
 - Free tools installed: Tectonic, elan (Lean), Ollama, Poppler.
@@ -45,7 +46,7 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 ## In progress
 
 - Testbed engineer (brief `briefs/stage4_testbed.md`): system built; pilot on training templates running (`runs/pilot/run.log`); task counts cut to 27 per model (model choice) and 54 (main runs) to stay near four hours. No ceiling or headroom figure yet.
-- Waiting to launch (machine is busy): extended agent-side data engineer (brief `briefs/stage3e_data_agent_extended.md`): Nebius SWE-rebench OpenHands trajectories for H5, the WorkBench authors' published runs for H2, BFCL multi-turn data for the second live benchmark. Launch when a CPU job finishes.
+- Extended agent-side data engineer: fixing the BFCL split so that conversations sharing a starting state stay on one side.
 - References engineer (brief `briefs/stage12_references.md`): `paper/refs.bib`, `scripts/check_refs.py`, `make refs`.
 - Event-log experiment engineer (brief `briefs/stage6_eventlog_experiments.md`): all arms, search and five-seed runs on training and validation data only (H3, H4). CPU only, so the GPU stays free for the pilot's timings.
 
