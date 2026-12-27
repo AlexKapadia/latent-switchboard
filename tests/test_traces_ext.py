@@ -227,6 +227,11 @@ def test_split_procedure():
     parts = splits.assign(stratum, splits.BFCL_FRACTIONS)
     assert parts == splits.assign(dict(reversed(stratum.items())), splits.BFCL_FRACTIONS)
     assert sorted(itertools.chain(*parts.values())) == sorted(stratum)
+    links = [["c000", "c001"], ["c002", "c003", "c004"]]
+    linked = splits.assign(stratum, splits.BFCL_FRACTIONS, links)
+    assert all(any(set(v) <= set(p) for p in linked.values()) for v in links)
+    assert {p: Counter(stratum[c] for c in v) for p, v in linked.items()} == {
+        p: Counter(stratum[c] for c in v) for p, v in parts.items()}
     assert splits.sizes(65, splits.BFCL_FRACTIONS) == {"test": 33, "train": 26, "val": 6}
 
 
@@ -370,3 +375,14 @@ def test_bfcl_variants_match_their_base(variant):
     assert len(rows) == 200 and set(rows) == set(base) == answers
     for number, d in rows.items():
         assert d["path"] == base[number]["path"] and d["involved_classes"] == base[number]["involved_classes"]
+
+
+def test_no_bfcl_starting_state_is_on_two_sides():
+    need(ext.RAW_DIR / "bfcl_multi_turn")
+    split = json.loads((ext.SPLIT_DIR / "bfcl_multi_turn.json").read_text())
+    side = {c: p for p in ("train", "val", "test") for c in split[p]}
+    sides = {}
+    for variant in ext.BFCL_VARIANTS:  # the variants add no link of their own
+        for d in ext.bfcl_records(variant):
+            sides.setdefault(dump(d["initial_config"]), set()).add(side[ext.bfcl_cluster(d["id"])])
+    assert all(len(v) == 1 for v in sides.values())

@@ -68,53 +68,52 @@
   "by_part": {
     "train": {
       "conversations": 80,
-      "user_turns": 298,
+      "user_turns": 302,
       "user_turns_per_conversation": {
-        "2": 18,
-        "3": 16,
-        "4": 22,
-        "5": 19,
-        "6": 4,
-        "7": 1
+        "2": 14,
+        "3": 21,
+        "4": 18,
+        "5": 23,
+        "6": 4
       },
       "involved_classes_per_conversation": {
         "1": 26,
         "2": 54
       },
       "conversations_involving_each_class": {
-        "TravelAPI": 23,
+        "TravelAPI": 24,
+        "VehicleControlAPI": 22,
         "GorillaFileSystem": 20,
-        "VehicleControlAPI": 20,
-        "TwitterAPI": 18,
-        "TradingBot": 17,
-        "MessageAPI": 16,
+        "TwitterAPI": 17,
+        "MessageAPI": 15,
+        "TradingBot": 14,
         "TicketAPI": 12,
-        "MathAPI": 8
+        "MathAPI": 10
       },
       "class_combinations": {
-        "TravelAPI": 8,
+        "VehicleControlAPI": 8,
+        "TicketAPI + TravelAPI": 7,
+        "TravelAPI": 7,
         "GorillaFileSystem + TwitterAPI": 6,
-        "GorillaFileSystem": 6,
         "TwitterAPI + VehicleControlAPI": 6,
-        "VehicleControlAPI": 6,
         "TradingBot": 6,
+        "GorillaFileSystem": 5,
         "MessageAPI + TradingBot": 5,
-        "MessageAPI + TravelAPI": 5,
-        "TicketAPI + TravelAPI": 5,
+        "TravelAPI + TwitterAPI": 5,
         "GorillaFileSystem + MathAPI": 4,
         "MessageAPI + VehicleControlAPI": 4,
-        "TicketAPI + TradingBot": 4,
-        "TravelAPI + TwitterAPI": 4,
+        "GorillaFileSystem + MessageAPI": 3,
         "MathAPI + VehicleControlAPI": 3,
+        "MessageAPI + TravelAPI": 3,
         "GorillaFileSystem + TicketAPI": 2,
-        "GorillaFileSystem + MessageAPI": 2,
-        "TradingBot + TwitterAPI": 2,
+        "TicketAPI + TradingBot": 2,
+        "MathAPI + TravelAPI": 2,
         "TicketAPI + VehicleControlAPI": 1,
-        "MathAPI + TravelAPI": 1
+        "MathAPI + TradingBot": 1
       },
       "conversations_involving_several_classes": 54,
       "conversations_whose_reference_path_uses_several_classes": 54,
-      "reference_calls_per_conversation_mean": 5.775,
+      "reference_calls_per_conversation_mean": 5.875,
       "domain_turns_in_reference_paths": 134,
       "domain_turns_per_conversation": {
         "1": 26,
@@ -125,13 +124,13 @@
     },
     "val": {
       "conversations": 19,
-      "user_turns": 66,
+      "user_turns": 69,
       "user_turns_per_conversation": {
         "1": 1,
         "2": 3,
-        "3": 7,
-        "4": 3,
-        "5": 4,
+        "3": 5,
+        "4": 4,
+        "5": 5,
         "6": 1
       },
       "involved_classes_per_conversation": {
@@ -139,31 +138,28 @@
         "2": 13
       },
       "conversations_involving_each_class": {
-        "GorillaFileSystem": 6,
+        "MessageAPI": 6,
         "TradingBot": 6,
-        "MessageAPI": 5,
-        "TicketAPI": 5,
-        "VehicleControlAPI": 4,
-        "TravelAPI": 3,
-        "TwitterAPI": 2,
-        "MathAPI": 1
+        "TravelAPI": 6,
+        "GorillaFileSystem": 5,
+        "MathAPI": 3,
+        "TicketAPI": 3,
+        "VehicleControlAPI": 2,
+        "TwitterAPI": 1
       },
       "class_combinations": {
+        "GorillaFileSystem": 3,
+        "TradingBot": 3,
+        "MathAPI + TradingBot": 3,
         "TicketAPI + TravelAPI": 3,
-        "GorillaFileSystem": 2,
+        "MessageAPI + TravelAPI": 3,
         "GorillaFileSystem + MessageAPI": 2,
-        "VehicleControlAPI": 2,
-        "MessageAPI + TradingBot": 2,
-        "TicketAPI + TradingBot": 2,
-        "TradingBot": 2,
-        "GorillaFileSystem + TwitterAPI": 1,
-        "GorillaFileSystem + MathAPI": 1,
         "TwitterAPI + VehicleControlAPI": 1,
         "MessageAPI + VehicleControlAPI": 1
       },
       "conversations_involving_several_classes": 13,
       "conversations_whose_reference_path_uses_several_classes": 13,
-      "reference_calls_per_conversation_mean": 6.316,
+      "reference_calls_per_conversation_mean": 6.263,
       "domain_turns_in_reference_paths": 32,
       "domain_turns_per_conversation": {
         "1": 6,
@@ -174,55 +170,54 @@
     },
     "test": {
       "conversations": 101,
-      "user_turns": 370,
+      "user_turns": 363,
       "user_turns_per_conversation": {
         "1": 2,
-        "2": 19,
-        "3": 27,
-        "4": 25,
-        "5": 20,
+        "2": 23,
+        "3": 24,
+        "4": 28,
+        "5": 15,
         "6": 7,
-        "7": 1
+        "7": 2
       },
       "involved_classes_per_conversation": {
         "1": 33,
         "2": 68
       },
       "conversations_involving_each_class": {
-        "TradingBot": 27,
+        "TradingBot": 30,
         "VehicleControlAPI": 26,
-        "GorillaFileSystem": 24,
-        "TravelAPI": 24,
-        "TwitterAPI": 19,
+        "GorillaFileSystem": 25,
+        "TwitterAPI": 21,
+        "TravelAPI": 20,
         "MessageAPI": 19,
-        "MathAPI": 16,
-        "TicketAPI": 14
+        "TicketAPI": 16,
+        "MathAPI": 12
       },
       "class_combinations": {
-        "TradingBot": 12,
         "VehicleControlAPI": 11,
-        "GorillaFileSystem + MathAPI": 7,
+        "TradingBot": 11,
+        "GorillaFileSystem + MathAPI": 8,
+        "MessageAPI + TradingBot": 8,
         "TwitterAPI + VehicleControlAPI": 7,
-        "TicketAPI + TravelAPI": 7,
-        "MessageAPI + TradingBot": 6,
-        "TravelAPI + TwitterAPI": 6,
-        "GorillaFileSystem + TwitterAPI": 5,
+        "TicketAPI + TradingBot": 7,
+        "GorillaFileSystem + TwitterAPI": 6,
+        "TravelAPI": 6,
         "GorillaFileSystem": 5,
-        "MathAPI + TradingBot": 5,
-        "TravelAPI": 5,
-        "MessageAPI + TravelAPI": 5,
-        "GorillaFileSystem + MessageAPI": 4,
+        "TicketAPI + TravelAPI": 5,
+        "TravelAPI + TwitterAPI": 5,
         "MessageAPI + VehicleControlAPI": 4,
+        "MessageAPI + TravelAPI": 4,
+        "GorillaFileSystem + MessageAPI": 3,
         "GorillaFileSystem + TicketAPI": 3,
         "MathAPI + VehicleControlAPI": 3,
-        "TicketAPI + TradingBot": 3,
+        "TradingBot + TwitterAPI": 3,
         "TicketAPI + VehicleControlAPI": 1,
-        "TradingBot + TwitterAPI": 1,
-        "MathAPI + TravelAPI": 1
+        "MathAPI + TradingBot": 1
       },
       "conversations_involving_several_classes": 68,
       "conversations_whose_reference_path_uses_several_classes": 66,
-      "reference_calls_per_conversation_mean": 5.851,
+      "reference_calls_per_conversation_mean": 5.782,
       "domain_turns_in_reference_paths": 167,
       "domain_turns_per_conversation": {
         "1": 35,
@@ -342,14 +337,8 @@
     "at_least_0.6_of_their_words": [],
     "and_lie_on_two_sides_of_the_split": [
       [
-        "066",
-        "070",
-        "074"
-      ],
-      [
-        "100",
-        "104",
-        "133"
+        "040",
+        "043"
       ]
     ]
   }

@@ -85,7 +85,7 @@ The patterns are simple regular expressions, so these are approximate counts. Th
 
 **Conversion** (`convert_workbench`). Each run becomes a routing step per domain turn, a `tool_call` step per call, and a finishing step. `*_decisions.jsonl` has one record per decision; `decision_state` returns what a router may see (task text and earlier turns with calls and results).
 
-- *Calls outside the five domains.* 4,376 of the 26,856 development calls go to `company_directory`, and 35 have a malformed tool name. Neither is a possible routing choice, and in the live testbed every specialist holds the directory tool. Such a call joins the turn that follows it, or the last turn at the end of a run. **This departs from the literal rule** (text before the first dot), which would make `company_directory` a sixth domain that is never acceptable.
+- *Calls outside the five domains.* 4,376 of the 26,856 development calls go to `company_directory`, and 35 have a malformed tool name. Neither is a possible routing choice, and in the live testbed every specialist holds the directory tool. Such a call joins the turn that follows it, or the last turn at the end of a run. **This departs from the literal rule** (text before the first dot), which would make `company_directory` a sixth domain that is never acceptable. The manager confirmed the departure on 2026-12-27. It removes 4,765 decision points on the development templates: 23,367 under the literal rule, 18,602 here. Of these, 3,822 were `company_directory` turns, 35 were malformed names, and 908 were turns of one domain that such calls had split.
 - *Labels* follow section 5 and equal `testbed/analysis.py::_step_accuracy` with `testbed/system.py::oracle_order` on every development run.
 - *Runs that ended in an error* (53) did not choose to finish and have no FINISH decision. 34 of them made no call and have no steps.
 - `status` uses the testbed's rule. The live testbed cuts `content` at 4,000 characters; this file does not.
@@ -128,7 +128,7 @@ Conversations per class: GorillaFileSystem 50, VehicleControlAPI 50, TradingBot 
 
 **Variants match their base.** In all three, all 200 conversations have the same number, `path` and `involved_classes` as the base conversation, and their words are closest to that conversation. Mismatches are in `initial_config`: 7 conversations in `miss_func`, 9 in `miss_param`, 6 in `long_context` (numbers in the statistics file). `miss_func` and `miss_param` have one extra user turn each.
 
-**Shared starting states.** 195 of the 200 starting states are distinct. Two groups (066, 070, 074 and 100, 104, 133) share a state across the split. Their requests differ: no two base conversations share 60% of their words.
+**Shared starting states.** Conversations with an identical `initial_config` (canonical JSON) are linked and stay on one side of the split. This gives 195 linked sets, three of them with several conversations: 063 and 083 (train); 066, 070 and 074 (test); 100, 104 and 133 (test). The variant files add no link: none shares a starting state with a base conversation outside its own set. Conversations 040 and 043 have different states but the same first user message, and they lie on two sides. No two base conversations share 60% of their words.
 
 ## Not confirmed
 
