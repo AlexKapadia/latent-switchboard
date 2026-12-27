@@ -1,0 +1,9 @@
+key,field,severity,correction,source
+levy2026tabagent,relation_to_project,WRONG,The 24-task live test replaced only a tool shortlister; 2.7 ms is shortlisting time. Routing was scored offline only and no non-inferiority margin was used. TabAgent is not evidence of a live routing replacement.,literature/spotcheck_report.md Part A item 2
+weytjens2021leakage,method,WRONG,The paper debiases the end of the dataset and the start of the test set. It does not debias the ends of the training set. t6_process_mining.md line 119 repeats the error.,literature/spotcheck_report.md Part A item 13
+rodrigogines2026agenticjepa,headline_result,MINOR,100% (training environments) and 0% (unseen) are for one seed. Three-seed means are 70% and 4.8%.,literature/spotcheck_report.md Part A item 4
+wu202628350,relation_to_project,MINOR,"The non-identification result assumes a local linear model. Applying it to discrete agent choice is our inference, not the paper's claim.",literature/spotcheck_report.md Part A item 19
+styles2026workbenchrevisited,headline_result,MINOR,"The paper says 'Qwen3.5', not 'Qwen3.5-flash'.",literature/spotcheck_report.md Part A item 16
+cheng2026controlflowtax,relation_to_project,CAVEAT,"The cost, token and time shares (42.5%, 66.5%, 19.4%) are for one task only. The 'specialised model' is Jev, a proprietary decision model of undisclosed size, so the paper is not evidence for small open classifiers.",literature/spotcheck_report.md Part A item 1
+wang2026guijepa,relation_to_project,CAVEAT,"Pretraining the predictor adds nothing, but replacing the predictor with an identity map costs 14 to 20 points. The predictor matters; its pretraining does not.",literature/spotcheck_report.md Part A item 3
+laitenberger202635332,venue,CAVEAT,ICLR 2027 decisions were issued on 16 December 2026. The paper states it is published there; this was not confirmed on OpenReview.,literature/spotcheck_report.md Part A item 20

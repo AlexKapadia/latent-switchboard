@@ -4,7 +4,7 @@ Last updated: 2026-12-27.
 
 ## Current stage
 
-Stage 0 (setup) and Stage 1 (literature review), running in parallel.
+Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parallel. Pre-registration Phase 1 is committed.
 
 ## Standing instructions from Alex
 
@@ -22,21 +22,25 @@ Stage 0 (setup) and Stage 1 (literature review), running in parallel.
 
 ## Done
 
-- Repository initialised, layout created, brief saved to `MASTER_PROMPT.md`.
-- `literature/protocol.md` version 1.0 fixed before any search.
-- Stage 0 engineering: pinned environment (`uv.lock`), `src/eventjepa/`, 38 tests, synthetic smoke test. Manager reran `make test` (38 passed) and `make smoke` (passed). On synthetic data the untuned JEPA probe scores below the random-encoder probe; this is a plumbing check, not a result.
+- Stage 0: repository, pinned environment, `src/eventjepa/`, 38 tests, synthetic smoke test (manager reran both).
+- Stage 11 (early): Lean proofs of seven statements, `make lean` passes (manager reran).
+- Stage 1, mostly: eight topic reviews; 469 unique records, 193 read in full; all 518 identifiers re-verified by script; independent spot-check of 40 claims (2 interpretive errors, corrected in `literature/corrections.csv`); AI-authorship findings (`literature/ai_authorship.md`).
+- Stage 2, Phase 1: `PREREGISTRATION.md` committed (843000d).
 - Free tools installed: Tectonic, elan (Lean), Ollama, Poppler.
 
 ## In progress
 
-- Lean prover (brief `briefs/stage11_lean_prover.md`): proofs written, waiting on the Mathlib download to build.
-- Stage 1 reviewers: eight topics (see `literature/protocol.md` section 2).
+- Gap-filling reviewer (`t9_gapfill`): arXiv keyword searches that were rate-limited, to test the five "none found" claims.
+- Data engineer A (brief `briefs/stage3_data_eventlogs.md`): BPI 2012, BPI 2017 and robustness logs.
+- Data engineer B (brief `briefs/stage3_data_traces.md`): MAADBench-Full, AFTraj-2K, Who&When, MAST.
+- Testbed engineer (brief `briefs/stage4_testbed.md`): WorkBench system on local models, ceiling and headroom pilot on training templates.
 
 ## Next
 
-1. Check each subagent's output (run tests, re-resolve identifiers by script, spot-check full reads).
-2. Merge topic files into `literature/matrix.csv`; write `review.md` and `novelty.md`.
-3. Stage 1 checkpoint report, then Stage 2 pre-registration.
+1. When the gap-fill returns: rebuild `matrix.csv`, write `literature/review.md` and `literature/novelty.md`, write `reviews/checkpoints/stage1.md`.
+2. Check each engineer's work (rerun tests, inspect outputs). Repeat the ceiling check on a quiet machine.
+3. Complete `PREREGISTRATION.md` Phase 2 (section 12) from the ceiling check, then Stage 5 and 6 (baselines, JEPA model and router) in the development phase.
+4. Authorship: Alex sole author; Claude named on the title page, in the abstract and in the contribution statement.
 
 ## Open questions and known issues
 
