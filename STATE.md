@@ -15,6 +15,8 @@ Stage 0 (setup) and Stage 1 (literature review), running in parallel.
 
 - 2026-12-27: "make sure you actually test with good real data" and "nothing crappy". Synthetic data is for plumbing checks only. Every claim rests on established public datasets and benchmarks, each vetted for licence, label quality and known flaws before use.
 - 2026-12-27: the final `README.md` must be polished, with the paper's figures embedded, when the work is released.
+- 2026-12-27: "this MUST be publishable at the end." Held as a quality bar, not a promise of acceptance and not a reason to favour a positive result.
+- 2026-12-27: "in the authors make sure Claude is included; I do not want to lie to people." Intent: full honesty about AI involvement. Plan: (a) the repository README and CITATION file name Claude (Anthropic) as the AI system that carried out most of the work under Alex's direction; (b) the paper carries a prominent title-page note and a detailed "Author contributions and use of AI tools" statement saying exactly what Claude did; (c) before the paper stage, the reference checker confirms the current authorship policies of arXiv and the target venues. To my knowledge these do not allow an AI system as a named author, which would conflict with "publishable"; if that is confirmed, Claude appears in the note and statement, not the formal author list, and the point goes into `reviews/needs_human.md` for Alex to decide.
 
 ## Done
 

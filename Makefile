@@ -17,8 +17,11 @@ experiments:
 figures:
 	@echo "not implemented yet (Stage 10)"; exit 1
 
+# Fetches the prebuilt Mathlib cache (several GB on first use), then builds and checks
+# for sorry, admit and non-standard axioms.
 lean:
-	@echo "not implemented yet (Stage 11)"; exit 1
+	cd lean && lake exe cache get
+	bash lean/check.sh
 
 refs:
 	@echo "not implemented yet (Stage 12)"; exit 1
