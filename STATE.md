@@ -37,6 +37,7 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 
 - Testbed engineer (brief `briefs/stage4_testbed.md`): system built; pilot on training templates running (`runs/pilot/run.log`); task counts cut to 27 per model (model choice) and 54 (main runs) to stay near four hours. No ceiling or headroom figure yet.
 - H5 monitoring engineer (brief `briefs/stage7_h5_monitoring.md`): JEPA prediction-error score on the first k steps of MAADBench-Full runs, development rooms only. Design and split fixed in `PREREGISTRATION.md` 12.1 beforehand.
+- Statistics engineer (brief `briefs/stage9_statistics.md`): `src/eventjepa/stats.py` and `scripts/aggregate.py`, implementing the section 9 decision rules in code before any confirmatory result exists.
 - References engineer (brief `briefs/stage12_references.md`): `paper/refs.bib`, `scripts/check_refs.py`, `make refs`.
 - Event-log experiment engineer (brief `briefs/stage6_eventlog_experiments.md`): all arms, search and five-seed runs on training and validation data only (H3, H4). CPU only, so the GPU stays free for the pilot's timings.
 
