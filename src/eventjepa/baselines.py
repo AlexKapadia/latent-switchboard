@@ -10,12 +10,12 @@ import copy
 
 import numpy as np
 import torch
-from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.ensemble import HistGradientBoostingClassifier, HistGradientBoostingRegressor
 from torch import nn
 
 from .data import EncodedCase, collate, outcomes
 from .metrics import evaluate, selection_score
-from .probe import labelled_subset
+from .probe import _output, fit_probe, labelled_subset, validation_subset
 from .train import batches, embed
 
 
@@ -40,8 +40,9 @@ def supervised_transformer(
 ) -> dict[str, float]:
     """Train the encoder and a linear head from scratch on the labelled prefixes.
 
-    The epoch with the best validation AUC is kept.
+    The epoch with the best AUC on the allowed validation labels is kept.
     """
+    val = [val[i] for i in validation_subset(outcomes(val), fraction, seed)]
     y = outcomes(train)
     cases = [train[i] for i in labelled_subset(y, fraction, seed)]
     head = nn.Linear(encoder.width, 1).to(device)
@@ -101,7 +102,9 @@ def gradient_boosting(
     train, val, test, fraction: float, seed: int, n_activities: int, n_resources: int,
     max_iter: int = 100, learning_rates=(0.03, 0.1), min_samples_leaf=(5, 20),
 ) -> dict[str, float]:
-    """scikit-learn histogram gradient boosting; a small grid is chosen on validation AUC."""
+    """scikit-learn histogram gradient boosting; a small grid is chosen on the AUC of the
+    allowed validation labels."""
+    val = [val[i] for i in validation_subset(outcomes(val), fraction, seed)]
     x, x_val, x_test = (aggregate_features(s, n_activities, n_resources) for s in (train, val, test))
     y, y_val = outcomes(train), outcomes(val)
     idx = labelled_subset(y, fraction, seed)
@@ -116,3 +119,78 @@ def gradient_boosting(
             if best is None or score > best_score:
                 best, best_score = model, score
     return evaluate(outcomes(test), best.predict_proba(x_test)[:, 1])
+
+
+# --------------------------------------------------------------------------------------
+# Prefix-level baselines (event-log study): one row per prefix
+# --------------------------------------------------------------------------------------
+
+
+def constant(y, kind: str) -> float:
+    """Best constant: base rate, most frequent class, or median."""
+    if kind == "multiclass":
+        values, counts = np.unique(y, return_counts=True)
+        return float(values[counts.argmax()])
+    return float(np.mean(y) if kind == "binary" else np.median(y))
+
+
+def last_activity_rate(last, y, last_new, n_activities: int, kind: str = "binary") -> np.ndarray:
+    """``constant`` among the training prefixes with the same last activity, or of all training
+    prefixes if the activity is unseen."""
+    if kind != "binary":
+        table = np.full(n_activities, constant(y, kind))
+        for a in np.unique(last):
+            table[a] = constant(y[last == a], kind)
+        return table[last_new]
+    count = np.bincount(last, minlength=n_activities)
+    positive = np.bincount(last, weights=y, minlength=n_activities)
+    rate = np.where(count > 0, positive / np.maximum(count, 1), np.mean(y))
+    return rate[last_new]
+
+
+def aggregate_prefixes(activity, resource, times, n_activities: int, n_resources: int) -> np.ndarray:
+    """Aggregation encoding of every prefix: (cases, positions, features), float32.
+
+    Inputs are right-padded (cases, positions[, 2]) arrays; ``resource`` may be None. Row
+    (i, k) uses events 0..k only: activity counts, resource counts, last activity (one-hot),
+    prefix length, mean, maximum and standard deviation of the gap, and the elapsed time.
+    """
+    one_hot = np.eye(n_activities, dtype=np.float32)[activity]
+    parts = [one_hot.cumsum(axis=1), one_hot]
+    if resource is not None:
+        parts.append(np.eye(n_resources, dtype=np.float32)[resource].cumsum(axis=1))
+    length = np.broadcast_to(np.arange(1, activity.shape[1] + 1, dtype=np.float32), activity.shape)
+    gap = times[..., 0].astype(np.float64)
+    mean = gap.cumsum(axis=1) / length
+    std = np.sqrt(np.maximum((gap**2).cumsum(axis=1) / length - mean**2, 0))
+    scalars = [length, mean, np.maximum.accumulate(gap, axis=1), std, times[..., 1]]
+    return np.concatenate([*parts, np.stack(scalars, axis=-1)], axis=-1).astype(np.float32)
+
+
+def fit_boosting(x, y, x_val, y_val, score, seed: int, learning_rates=(0.03, 0.1), depths=(3, 6),
+                 max_iter: int = 500, patience: int = 20, kind: str = "binary"):
+    """Histogram gradient boosting; grid and iterations chosen on the validation rows given.
+
+    Returns ``(predict, setting)``; the base rate and None with one class in ``y``. Iterations
+    stop early on validation loss (log-loss or squared error), or are fixed at 100 if ``y_val``
+    has one value. ``kind`` as in ``fit_probe``. Validation rows of a class that is absent from
+    ``y`` cannot enter the loss and are left out of early stopping only.
+    """
+    if len(np.unique(y)) < 2:
+        return fit_probe(x, y, x_val, y_val)
+    known = np.ones(len(y_val), dtype=bool) if kind == "regression" else np.isin(y_val, np.unique(y))
+    stop = len(np.unique(y_val[known])) >= 2
+    booster = HistGradientBoostingRegressor if kind == "regression" else HistGradientBoostingClassifier
+    best, best_setting, best_score = None, None, None
+    for lr in learning_rates:
+        for depth in depths:
+            model = booster(
+                learning_rate=lr, max_depth=depth, max_iter=max_iter if stop else 100,
+                early_stopping=stop, n_iter_no_change=patience, random_state=seed,
+            )
+            model.fit(x, y, **({"X_val": x_val[known], "y_val": y_val[known]} if stop else {}))
+            value = score(y_val, _output(model, x_val, kind))
+            if best is None or value > best_score:
+                best, best_score = model, value
+                best_setting = {"learning_rate": lr, "max_depth": depth, "iterations": int(model.n_iter_)}
+    return (lambda q: _output(best, q, kind)), best_setting

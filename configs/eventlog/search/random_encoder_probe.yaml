@@ -1,0 +1,15 @@
+method: random_encoder_probe
+seed: 20261227
+configurations:
+- {width: 128, depth: 4, dropout: 0.1, lr: 0.0003, heads: 4}
+- {width: 32, depth: 2, dropout: 0.1, lr: 0.001, heads: 4}
+- {width: 32, depth: 2, dropout: 0.1, lr: 0.0003, heads: 4}
+- {width: 128, depth: 2, dropout: 0.1, lr: 0.0003, heads: 4}
+- {width: 64, depth: 2, dropout: 0.1, lr: 0.001, heads: 4}
+- {width: 128, depth: 4, dropout: 0.1, lr: 0.001, heads: 4}
+- {width: 32, depth: 4, dropout: 0.1, lr: 0.001, heads: 4}
+- {width: 64, depth: 2, dropout: 0.0, lr: 0.0003, heads: 4}
+- {width: 64, depth: 4, dropout: 0.0, lr: 0.001, heads: 4}
+- {width: 32, depth: 4, dropout: 0.0, lr: 0.0003, heads: 4}
+- {width: 32, depth: 2, dropout: 0.0, lr: 0.001, heads: 4}
+- {width: 64, depth: 2, dropout: 0.1, lr: 0.0003, heads: 4}

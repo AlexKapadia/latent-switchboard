@@ -43,11 +43,18 @@ def batches(n: int, batch_size: int, rng: np.random.Generator):
         yield order[i : i + batch_size]
 
 
-def jepa_loss(online, target, predictor, batch, horizons, var_weight, cov_weight):
+def jepa_loss(
+    online, target, predictor, batch, horizons, var_weight, cov_weight,
+    pred_weight: float = 1.0, permute=None, regulariser=None,
+):
     """Total loss and its terms for one batch.
 
     The prediction term is averaged over all valid (position, horizon) pairs. The
     regulariser acts on the online embeddings of all real events in the batch.
+
+    ``permute(n)`` returns a permutation of ``n`` indices that is applied to the targets of all
+    pairs in the batch (the shuffled-target control). ``regulariser(z, mask)`` replaces the
+    variance and covariance penalties and returns a weighted term.
     """
     z = online(batch)
     with torch.no_grad():
@@ -62,11 +69,20 @@ def jepa_loss(online, target, predictor, batch, horizons, var_weight, cov_weight
         action = (batch["activity"][:, 1 : n - h + 1], batch["resource"][:, 1 : n - h + 1])
         preds.append(predictor(z[:, : n - h], h, *action)[keep])
         targets.append(z_target[:, h:][keep])
-    pred_term = prediction_loss(torch.cat(preds), torch.cat(targets))
+    goal = torch.cat(targets)
+    if permute is not None:
+        goal = goal[permute(len(goal))]
+    pred_term = prediction_loss(torch.cat(preds), goal)
+    with torch.no_grad():  # the error of the best constant prediction, to judge pred_term by
+        spread = goal.var(dim=0, unbiased=False).mean()
     flat = z[mask]
+    if regulariser is not None:
+        reg_term = regulariser(z, mask)
+        total = pred_weight * pred_term + reg_term
+        return total, {"loss": total, "prediction": pred_term, "regulariser": reg_term, "target_variance": spread}
     var_term, cov_term = variance_penalty(flat), covariance_penalty(flat)
-    total = pred_term + var_weight * var_term + cov_weight * cov_term
-    return total, {"loss": total, "prediction": pred_term, "variance": var_term, "covariance": cov_term}
+    total = pred_weight * pred_term + var_weight * var_term + cov_weight * cov_term
+    return total, {"loss": total, "prediction": pred_term, "variance": var_term, "covariance": cov_term, "target_variance": spread}
 
 
 @torch.no_grad()

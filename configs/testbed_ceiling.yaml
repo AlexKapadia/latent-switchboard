@@ -1,0 +1,10 @@
+# Ceiling check for scripts/ceiling_check.py: llm_supervisor, 100 train tasks, two repeats.
+name: testbed_ceiling
+out: runs/ceiling
+seed: 20261227
+serving: {host: "http://127.0.0.1:11434", temperature: 0.0, seed: 0, num_ctx: 16384, num_predict_worker: 1024, num_predict_router: 64}
+limits: {max_turns: 6, max_calls_per_turn: 8, max_calls_single: 20}
+models:
+  "qwen3.5:9b-q4_K_M": {think: false}
+phases:
+  - {name: ceiling, worker: "qwen3.5:9b-q4_K_M", num_ctx_worker: 32768, tasks: 100, offset: 27, arms: {llm_supervisor: [0, 1]}}

@@ -43,11 +43,19 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - Stage 3B: public agent traces downloaded, pinned, converted (manager reran 35 tests and the statistics).
 - Free tools installed: Tectonic, elan (Lean), Ollama, Poppler.
 
-## In progress
+## PAUSED on 2026-12-27 at about 21:00 CET, at Alex's request ("we will continue this another day")
 
-- Testbed engineer (brief `briefs/stage4_testbed.md`): system built; pilot on training templates running (`runs/pilot/run.log`); task counts cut to 27 per model (model choice) and 54 (main runs) to stay near four hours. No ceiling or headroom figure yet.
-- References engineer (brief `briefs/stage12_references.md`): `paper/refs.bib`, `scripts/check_refs.py`, `make refs`.
-- Event-log experiment engineer (brief `briefs/stage6_eventlog_experiments.md`): all arms, search and five-seed runs on training and validation data only (H3, H4). CPU only, so the GPU stays free for the pilot's timings.
+Nothing of this project is running: no subagent, no background process, and the Ollama server is stopped. Models are still on disk (about 35 GB in `~/.ollama`); they are deleted only at the very end.
+
+**To resume, in this order** (check `uptime`, memory and swap first; the laptop is shared):
+
+1. Read the three pause notes, copied into git at `reviews/checkpoints/paused_2026-12-27/` (originals in `runs/`, which is not in git): `pilot_PAUSED.md`, `eventlog_PAUSED.md`, `monitor_PAUSED.md`. Each gives exact resume commands.
+2. **Testbed pilot** (agent id `a2eb99f3d90b0fbbc`, brief `briefs/stage4_testbed.md`): start the Ollama server (`sh testbed/serve.sh > runs/ollama_server.log 2>&1 &`), then resume. Done: three model-choice phases; block A at 162 of 324 runs. Still to do: rest of block A; block B (needs about 16 GB free; waits for room); the 4B and 2B worker phases (four arms each, 27 tasks); the ceiling check; the projection; `testbed/PILOT.md`. Then the manager reruns the ceiling check on a quiet machine and completes `PREREGISTRATION.md` section 12.
+3. **Event-log experiments** (agent id `ac290b2b837888f93`, brief `briefs/stage6_eventlog_experiments.md`): 34 of 432 search runs done; resuming skips finished runs. **First install the staged runner** from `runs/dev_eventlog/staged/` (copy in git under `reviews/checkpoints/paused_2026-12-27/eventlog_staged/`). Then: search, reproduction check of three runs, selection, five seeds, stopping-rule diagnostics (JEPA, all four controls, other pretraining arms), tables, `reports/dev_eventlog.md`. After that, a follow-up task: the nine extended logs and the next-activity and remaining-time tasks (`PREREGISTRATION.md` 12.3).
+4. **H5 diagnosis** (agent id `a4724afa2cb66422d`): steps 1 and 2 done (no bug found; longer training does not close the gap: JEPA 0.616 to 0.631 from 10 to 200 epochs, comparator 0.684 at 50); step 3 partial; steps 4 to 6 not started (target space, amount of data, search). Then `reports/dev_monitor_diagnosis.md`. After that: the same study on the SWE-rebench OpenHands trajectories (H5-SWE).
+5. Resume each engineer with SendMessage to its id (do not start duplicates). If an id no longer resolves, start a fresh Opus subagent with the same brief plus the pause note.
+
+**Uncommitted-then-committed work in progress:** the testbed code and the event-log experiment code were committed at the pause as work in progress. They have NOT been verified by the manager (no rerun of `make test` after the last edits). Verify before relying on them.
 
 ## Next
 

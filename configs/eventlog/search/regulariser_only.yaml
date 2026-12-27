@@ -1,0 +1,99 @@
+method: regulariser_only
+seed: 20261227
+configurations:
+- width: 128
+  depth: 4
+  dropout: 0.1
+  lr: 0.0003
+  heads: 4
+  tau: 0.99
+  horizons: [1, 2, 3]
+  weights: [1, 1, 0.04]
+- width: 32
+  depth: 2
+  dropout: 0.1
+  lr: 0.001
+  heads: 4
+  tau: 0.99
+  horizons: [1, 2, 3]
+  weights: [25, 25, 1]
+- width: 32
+  depth: 2
+  dropout: 0.1
+  lr: 0.0003
+  heads: 4
+  tau: 0.996
+  horizons: [1]
+  weights: [1, 1, 0.04]
+- width: 128
+  depth: 2
+  dropout: 0.1
+  lr: 0.0003
+  heads: 4
+  tau: 0.996
+  horizons: [1, 2, 3]
+  weights: [1, 1, 0.04]
+- width: 64
+  depth: 2
+  dropout: 0.1
+  lr: 0.001
+  heads: 4
+  tau: 0.99
+  horizons: [1]
+  weights: [1, 1, 0.04]
+- width: 128
+  depth: 4
+  dropout: 0.1
+  lr: 0.001
+  heads: 4
+  tau: 0.99
+  horizons: [1, 2, 3]
+  weights: [1, 1, 0.04]
+- width: 32
+  depth: 4
+  dropout: 0.1
+  lr: 0.001
+  heads: 4
+  tau: 0.99
+  horizons: [1]
+  weights: [1, 1, 0.04]
+- width: 64
+  depth: 2
+  dropout: 0.0
+  lr: 0.0003
+  heads: 4
+  tau: 0.996
+  horizons: [1]
+  weights: [25, 25, 1]
+- width: 64
+  depth: 4
+  dropout: 0.0
+  lr: 0.001
+  heads: 4
+  tau: 0.996
+  horizons: [1, 2, 3]
+  weights: [25, 25, 1]
+- width: 32
+  depth: 4
+  dropout: 0.0
+  lr: 0.0003
+  heads: 4
+  tau: 0.996
+  horizons: [1, 2, 3]
+  weights: [25, 25, 1]
+- width: 32
+  depth: 2
+  dropout: 0.0
+  lr: 0.001
+  heads: 4
+  tau: 0.99
+  horizons: [1]
+  weights: [1, 1, 0.04]
+- width: 64
+  depth: 2
+  dropout: 0.1
+  lr: 0.0003
+  heads: 4
+  tau: 0.99
+  horizons: [1]
+  weights: [1, 1, 0.04]

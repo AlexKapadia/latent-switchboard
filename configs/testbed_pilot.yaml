@@ -1,0 +1,50 @@
+# Development pilot on train templates only. Reproduce with:
+#   sh testbed/serve.sh > runs/ollama_server.log 2>&1 &
+#   uv run python scripts/run_testbed.py --config configs/testbed_pilot.yaml
+name: testbed_pilot
+out: runs/pilot
+seed: 20261227
+serving: {host: "http://127.0.0.1:11434", temperature: 0.0, seed: 0, num_ctx: 16384, num_predict_worker: 1024, num_predict_router: 64}
+limits: {max_turns: 6, max_calls_per_turn: 8, max_calls_single: 20}
+models:
+  "qwen3.5:9b-q4_K_M": {think: false}
+  "gemma4:12b-it-q4_K_M": {think: false}
+  "ministral-3:8b-instruct-2512-q4_K_M": {}
+  "qwen3.5:2b-q4_K_M": {think: false}
+  "qwen3.5:4b-q4_K_M": {think: false}
+phases:
+  # Model choice: the same 27 tasks (one per train template) for each worker.
+  - {name: choice_qwen, worker: "qwen3.5:9b-q4_K_M", tasks: 27, arms: {single_agent: [0], llm_supervisor: [0]}}
+  - {name: choice_gemma, worker: "gemma4:12b-it-q4_K_M", tasks: 27, arms: {single_agent: [0], llm_supervisor: [0]}}
+  - {name: choice_ministral, worker: "ministral-3:8b-instruct-2512-q4_K_M", tasks: 27, arms: {single_agent: [0], llm_supervisor: [0]}}
+  # Ceiling check and headroom: the next 54 train tasks (two per template), all conditions interleaved.
+  # Two blocks because only two models fit in memory; llm_supervisor runs once in each block.
+  - name: main_small
+    worker: "qwen3.5:9b-q4_K_M"
+    num_ctx_worker: 32768   # a broad project-board search can exceed 16k tokens
+    num_ctx_router: 8192
+    router_models: {llm_supervisor_small: "qwen3.5:2b-q4_K_M"}
+    tasks: 54
+    offset: 27
+    arms: {llm_supervisor: [0], llm_supervisor_small: [0], random: [0], round_robin: [0], oracle_domains: [0], single_agent: [0]}
+  - name: main_large
+    worker: "qwen3.5:9b-q4_K_M"
+    num_ctx_worker: 32768
+    num_ctx_router: 8192
+    router_models: {llm_supervisor_large: "gemma4:12b-it-q4_K_M"}
+    tasks: 54
+    offset: 27
+    arms: {llm_supervisor: [1], llm_supervisor_large: [0]}
+  # Worker size as a robustness axis (the 9B model stays primary): same 27 tasks as the other choice
+  # phases, plus random and oracle_domains to measure the headroom.
+  - {name: choice_qwen4b, worker: "qwen3.5:4b-q4_K_M", tasks: 27, arms: {single_agent: [0], llm_supervisor: [0], random: [0], oracle_domains: [0]}}
+  - {name: choice_qwen2b, worker: "qwen3.5:2b-q4_K_M", tasks: 27, arms: {single_agent: [0], llm_supervisor: [0], random: [0], oracle_domains: [0]}}
+contrasts:
+  - [oracle_domains, random]
+  - [oracle_domains, round_robin]
+  - [oracle_domains, llm_supervisor]
+  - [llm_supervisor, random]
+  - [llm_supervisor, round_robin]
+  - [llm_supervisor, llm_supervisor_small]
+  - [llm_supervisor_large, llm_supervisor]
+  - [llm_supervisor, single_agent]

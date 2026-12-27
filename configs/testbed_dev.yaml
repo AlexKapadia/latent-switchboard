@@ -1,0 +1,11 @@
+# Prompt and plumbing checks on train tasks outside the pilot sample (offset 140). Not reported.
+name: testbed_dev
+out: runs/testbed_dev
+seed: 20261227
+serving: {host: "http://127.0.0.1:11434", temperature: 0.0, seed: 0, num_ctx: 16384, num_predict_worker: 1024, num_predict_router: 64}
+limits: {max_turns: 6, max_calls_per_turn: 8, max_calls_single: 20}
+models:
+  "qwen3.5:9b-q4_K_M": {think: false}
+phases:
+  - {name: dev1, worker: "qwen3.5:9b-q4_K_M", tasks: 14, offset: 140, arms: {llm_supervisor: [0], single_agent: [0], round_robin: [0], oracle_domains: [0]}}
+contrasts: [[oracle_domains, llm_supervisor]]

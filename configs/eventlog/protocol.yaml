@@ -1,0 +1,37 @@
+# Fixed settings of the event-log study (development phase). See PREREGISTRATION.md sections 7 and 10.
+workers: 4          # one thread each. The machine is short of memory; more workers page and add nothing
+
+# The laptop is shared (STATE.md): a worker starts a new run only when all three limits hold, and
+# waits otherwise. The load average includes our own workers.
+machine: {max_load: 12, min_free_memory_percent: 20, max_swap_share: 0.9, nice: 10}
+
+# Every log of the study. `loader` is "module:function"; the function takes the log's name and
+# returns an object like realdata.PreparedLog. Outcome tasks come from the log itself (columns of
+# `y`, possibly none); `extra_tasks` may add next_activity (multi-class) and remaining_time (days).
+logs:
+  bpic2012: {loader: "eventjepa.realdata:load", extra_tasks: [next_activity, remaining_time]}
+  bpic2017: {loader: "eventjepa.realdata:load", extra_tasks: [next_activity, remaining_time]}
+  sepsis: {loader: "eventjepa.realdata:load", extra_tasks: [next_activity, remaining_time]}
+primary: [bpic2012, bpic2017]
+transfer: {source: bpic2012, target: bpic2017}   # H4, text input
+
+training:
+  pretrain:
+    max_epochs: 50
+    patience: 5
+    batch_size: 256
+  supervised:
+    max_epochs: 50
+    patience: 10
+    batch_size: 256
+    min_steps: 10
+
+# Reductions to fit the compute budget (briefs/stage6: maximum epochs first). Both logs get about
+# 300 update steps of 256 cases: 15 epochs of 20 steps on BPI 2012, 5 epochs of 60 on BPI 2017.
+overrides:
+  bpic2012:
+    pretrain: {max_epochs: 15}
+  bpic2017:
+    pretrain: {max_epochs: 5, val_cases: 1404}   # as many validation cases as BPI 2012 has, for early stopping only
+    supervised_by_fraction:
+      "1": {max_epochs: 5}

@@ -39,6 +39,31 @@ def covariance_penalty(z: torch.Tensor) -> torch.Tensor:
     return (off_diagonal**2).sum() / z.shape[1]
 
 
+def sigreg(z: torch.Tensor, directions: torch.Tensor) -> torch.Tensor:
+    """SIGReg of LeJEPA (balestriero202508544, Eq. 5) with the settings of its reference code.
+
+    Mean over the unit columns of ``directions`` (width, m) of the Epps-Pulley statistic
+    n * integral |ecf(t) - exp(-t^2/2)|^2 exp(-t^2/2) dt, by the trapezoid rule on 17 points in
+    [-5, 5]. The paper's text prints the weight exp(-t^2); the code uses exp(-t^2/2), as here.
+    The factor n is LeJEPA's; LeWorldModel omits it, so weights do not carry over.
+    """
+    t = torch.linspace(-5, 5, 17, device=z.device, dtype=z.dtype)
+    normal = torch.exp(-(t**2) / 2)
+    phase = (z @ directions)[..., None] * t
+    gap = (torch.cos(phase).mean(dim=0) - normal) ** 2 + torch.sin(phase).mean(dim=0) ** 2
+    return z.shape[0] * torch.trapezoid(gap * normal, t, dim=-1).mean()
+
+
+def random_directions(width: int, m: int, generator: torch.Generator) -> torch.Tensor:
+    a = torch.randn(width, m, generator=generator)
+    return a / a.norm(dim=0)
+
+
+def byol_loss(prediction: torch.Tensor, target: torch.Tensor) -> torch.Tensor:
+    """2 - 2 cos(prediction, stop-gradient target), averaged over the batch."""
+    return (2 - 2 * torch.cosine_similarity(prediction, target.detach(), dim=-1)).mean()
+
+
 def embedding_std(z: torch.Tensor) -> torch.Tensor:
     """Standard deviation of each dimension, without eps."""
     return z.std(dim=0)

@@ -354,6 +354,42 @@ class Monitor(nn.Module):
         return out
 
 
+SCORES = ("mse", "standardised", "cosine", "last", "maximum")
+
+
+@torch.no_grad()
+def score_definitions(monitor: Monitor, successful: Features, f: Features, k: int) -> dict[str, np.ndarray]:
+    """Scores of the first k steps under each definition; NaN for a run without a transition.
+
+    ``standardised`` subtracts the mean residual of the successful training runs per dimension and
+    divides by its standard deviation before squaring. ``cosine`` is one minus the cosine of
+    prediction and target. ``last`` and ``maximum`` are taken over the mean squared errors of the
+    transitions, which ``mse`` averages.
+    """
+    if not 2 <= k <= MAX_K:
+        raise ValueError(f"k must be between 2 and {MAX_K}")
+    monitor.eval()
+
+    def parts(features):
+        _, pred, target, mask = monitor.transitions(features.first(k))
+        return pred, target, mask
+
+    pred, target, mask = parts(successful)
+    normal = (pred - target)[mask]
+    pred, target, mask = parts(f)
+    residual = pred - target
+    values = {
+        "mse": (residual**2).mean(-1),
+        "standardised": (((residual - normal.mean(0)) / normal.std(0)) ** 2).mean(-1),
+        "cosine": 1 - nn.functional.cosine_similarity(pred, target, dim=-1),
+    }
+    empty, count = ~mask.any(1), mask.sum(1).clamp(min=1)
+    out = {name: (v.double() * mask).sum(1) / count for name, v in values.items()}
+    out["last"] = values["mse"].double()[torch.arange(len(f)), count - 1]
+    out["maximum"] = values["mse"].double().masked_fill(~mask, -torch.inf).amax(1)
+    return {name: np.where(empty, np.nan, v.numpy()) for name, v in out.items()}
+
+
 def prefix_mean(errors: np.ndarray, k: int) -> np.ndarray:
     """Mean error over the transitions inside the first k steps; NaN if there is none."""
     if not 2 <= k <= MAX_K:
@@ -369,12 +405,14 @@ def fill_missing(scores: np.ndarray, reference: np.ndarray) -> np.ndarray:
     return np.where(np.isnan(scores), np.nanmean(reference), scores)
 
 
-def fit_monitor(kind: str, train: Features, held_out: Features, model: dict, training: dict, seed: int):
+def fit_monitor(kind: str, train: Features, held_out: Features, model: dict, training: dict, seed: int,
+                on_epoch=None):
     """Train on successful runs and keep the epoch with the best held-out criterion.
 
     ``model`` has width, depth, dropout, lr, tau and weights (prediction, variance, covariance).
     Returns the monitor and one record per epoch. ``stop_on`` is ``prediction`` (held-out
     prediction loss) or ``normalised`` (that loss divided by the variance of its targets).
+    ``on_epoch(monitor, record)`` is called after every epoch, with the monitor in eval mode.
     """
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
@@ -425,6 +463,8 @@ def fit_monitor(kind: str, train: Features, held_out: Features, model: dict, tra
                 "collapsed": bool(is_collapsed(std, training["collapse_threshold"])),
             }
         history.append(record)
+        if on_epoch is not None:
+            on_epoch(monitor, record)
         value = held if training["stop_on"] == "prediction" else normalised
         if value < best:
             best, best_epoch, best_state = value, epoch, copy.deepcopy(monitor.state_dict())
