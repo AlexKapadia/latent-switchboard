@@ -1,0 +1,42 @@
+# Synthetic smoke test. Values are chosen for speed, not tuned.
+name: smoke
+results_path: runs/smoke/results.jsonl
+device: cpu
+num_threads: 4
+seeds: [0, 1, 2]
+dataset:
+  kind: synthetic
+  name: synthetic
+  n_cases: 1500
+  seed: 0
+split:
+  train_frac: 0.6
+  val_frac: 0.2
+  strict: true
+model:
+  width: 64
+  depth: 2
+  heads: 4
+  dropout: 0.1
+  max_len: 32
+pretrain:
+  epochs: 10
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.0001
+  tau: 0.99
+  horizons: [1, 2, 4]
+  var_weight: 1.0
+  cov_weight: 0.04
+  predictor_hidden: 128
+  use_action: false
+  collapse_threshold: 0.1
+supervised:
+  epochs: 20
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.0001
+eval:
+  prefix_lengths: [8]
+  label_fractions: [0.1, 1.0]
+  n_shuffles: 20
