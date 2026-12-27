@@ -1,0 +1,275 @@
+{
+  "dataset": "bpic2012",
+  "cases": 13087,
+  "events": 262200,
+  "activities": 36,
+  "resources": 68,
+  "events_without_resource": 18010,
+  "first_event": "2011-09-30T22:38:44.546000+00:00",
+  "last_event": "2012-03-14T15:04:54.681000+00:00",
+  "case_length": {
+    "q0": 3.0,
+    "q25": 3.0,
+    "q50": 11.0,
+    "q75": 31.0,
+    "q90": 47.0,
+    "q99": 85.0,
+    "q100": 175.0
+  },
+  "case_duration_days": {
+    "q0": 0.0,
+    "q25": 0.001,
+    "q50": 0.809,
+    "q75": 14.197,
+    "q90": 30.462,
+    "q99": 46.903,
+    "q100": 137.221
+  },
+  "split": {
+    "val_start": "2011-12-07T11:39:30.699000+00:00",
+    "test_start": "2012-01-05T18:39:56.755000+00:00",
+    "test_end": "2012-01-28T15:46:09.958000+00:00",
+    "first_month": null,
+    "last_month": "2012-02",
+    "max_days": 32.28,
+    "max_days_source": "published",
+    "max_days_from_search": 33.0316,
+    "train_plus_val_pool_from_search": 7021,
+    "cases_total": 13087,
+    "cases_after_outlier_months": 12183,
+    "removed_starts_too_early": 0,
+    "removed_ends_too_late": 904,
+    "removed_too_long": 402,
+    "removed_starts_in_final_window": 2294,
+    "dropped_overlaps_validation": 535,
+    "train": 5080,
+    "val": 1404,
+    "test": 2468,
+    "train_plus_val_pool": 7019,
+    "test_cases_started_before_test_start": 570,
+    "test_cases_running_past_test_end": 621
+  },
+  "events_tied_with_previous": 0.0534,
+  "usable": true,
+  "max_prefix": 40,
+  "outcomes": {
+    "accepted": {
+      "cases": 4685,
+      "positive_share": 0.4788,
+      "published_cases_and_share": [
+        4685,
+        0.48
+      ],
+      "unlabelled_cases": 8402,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 12.0,
+        "q25": 23.0,
+        "q50": 31.0,
+        "q75": 43.0,
+        "q90": 58.0,
+        "q99": 102.16,
+        "q100": 172.0
+      },
+      "splits": {
+        "train": {
+          "cases": 1534,
+          "positive_cases": 782,
+          "prefixes": 48834,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 15,
+            "0.1": 153,
+            "1": 1534
+          }
+        },
+        "val": {
+          "cases": 274,
+          "positive_cases": 136,
+          "prefixes": 8511,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 2,
+            "0.1": 27,
+            "1": 274
+          }
+        },
+        "test": {
+          "cases": 1098,
+          "positive_cases": 530,
+          "prefixes": 21862,
+          "labelled_cases_without_usable_prefix": 13
+        }
+      }
+    },
+    "declined": {
+      "cases": 4685,
+      "positive_share": 0.1712,
+      "published_cases_and_share": [
+        4685,
+        0.17
+      ],
+      "unlabelled_cases": 8402,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 12.0,
+        "q25": 23.0,
+        "q50": 31.0,
+        "q75": 43.0,
+        "q90": 58.0,
+        "q99": 102.16,
+        "q100": 172.0
+      },
+      "splits": {
+        "train": {
+          "cases": 1534,
+          "positive_cases": 269,
+          "prefixes": 48834,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 15,
+            "0.1": 153,
+            "1": 1534
+          }
+        },
+        "val": {
+          "cases": 274,
+          "positive_cases": 50,
+          "prefixes": 8511,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 2,
+            "0.1": 27,
+            "1": 274
+          }
+        },
+        "test": {
+          "cases": 1098,
+          "positive_cases": 186,
+          "prefixes": 21862,
+          "labelled_cases_without_usable_prefix": 13
+        }
+      }
+    },
+    "cancelled": {
+      "cases": 4685,
+      "positive_share": 0.3501,
+      "published_cases_and_share": [
+        4685,
+        0.35
+      ],
+      "unlabelled_cases": 8402,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 12.0,
+        "q25": 23.0,
+        "q50": 31.0,
+        "q75": 43.0,
+        "q90": 58.0,
+        "q99": 102.16,
+        "q100": 172.0
+      },
+      "splits": {
+        "train": {
+          "cases": 1534,
+          "positive_cases": 483,
+          "prefixes": 48834,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 15,
+            "0.1": 153,
+            "1": 1534
+          }
+        },
+        "val": {
+          "cases": 274,
+          "positive_cases": 88,
+          "prefixes": 8511,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 2,
+            "0.1": 27,
+            "1": 274
+          }
+        },
+        "test": {
+          "cases": 1098,
+          "positive_cases": 382,
+          "prefixes": 21862,
+          "labelled_cases_without_usable_prefix": 13
+        }
+      }
+    }
+  },
+  "next_activity": {
+    "splits": {
+      "train": {
+        "cases": 5080,
+        "prefixes": 74419,
+        "label_budget": {
+          "0.01": 50,
+          "0.1": 508,
+          "1": 5080
+        }
+      },
+      "val": {
+        "cases": 1404,
+        "prefixes": 15843,
+        "label_budget": {
+          "0.01": 14,
+          "0.1": 140,
+          "1": 1404
+        }
+      },
+      "test": {
+        "cases": 2426,
+        "prefixes": 31524
+      }
+    },
+    "classes_in_training_with_end": 36,
+    "classes_not_in_training": {
+      "val": 0,
+      "test": 0
+    },
+    "majority_class": "W_Completeren aanvraag-COMPLETE",
+    "majority_share_training": 0.0946,
+    "majority_accuracy_validation": 0.0852,
+    "end_share_training": 0.0619
+  },
+  "remaining_time": {
+    "splits": {
+      "train": {
+        "cases": 5080,
+        "prefixes": 74419,
+        "label_budget": {
+          "0.01": 50,
+          "0.1": 508,
+          "1": 5080
+        }
+      },
+      "val": {
+        "cases": 1404,
+        "prefixes": 15843,
+        "label_budget": {
+          "0.01": 14,
+          "0.1": 140,
+          "1": 1404
+        }
+      },
+      "test": {
+        "cases": 2426,
+        "prefixes": 31524
+      }
+    },
+    "training_days": {
+      "median": 4.924,
+      "mean": 7.867
+    },
+    "validation_days": {
+      "median": 0.759,
+      "mean": 3.993
+    },
+    "median_floor_mae_training": 7.144,
+    "median_floor_mae_validation": 4.811
+  }
+}

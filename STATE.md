@@ -35,6 +35,8 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 - Stage 3A: event logs (BPI 2012, BPI 2017, Sepsis, Traffic Fines) obtained, verified against 4TU's published checksums, labelled and split; counts match the published tables. Deviations 8 to 10 recorded. `results/TEST_ACCESS.md` started.
 - Literature topic t10 (economics of coordination): matrix now 549 records, 212 read in full.
 - Agent-side data vetted (`literature/data_scout_agents.md`); additions fixed in `PREREGISTRATION.md` 12.3 (BFCL multi-turn as second live benchmark; published WorkBench runs for H2; Nebius OpenHands trajectories, 67,074 runs, for H5).
+- Stage 3C: ten more event logs verified; next-activity and remaining-time tasks on all logs (`src/eventjepa/realdata_ext.py`, `data/README_extended.md`). Nine logs and 23 cells enter the extended H3 verdict (`PREREGISTRATION.md` 12.3).
+- Stage 12 (first part): `paper/refs.bib` (151 entries), `make refs` passes; four OpenReview records need a human (`reviews/needs_human.md`).
 - Stage 9 code: `src/eventjepa/stats.py` and `scripts/aggregate.py` implement the section 9 decision rules (70 tests), written before any confirmatory result; readings fixed in `PREREGISTRATION.md` 12.2.
 - Stage 3B: public agent traces downloaded, pinned, converted (manager reran 35 tests and the statistics).
 - Free tools installed: Tectonic, elan (Lean), Ollama, Poppler.
@@ -42,7 +44,6 @@ Stage 1 (closing), Stage 3 (data) and Stage 4 (testbed pilot), running in parall
 ## In progress
 
 - Testbed engineer (brief `briefs/stage4_testbed.md`): system built; pilot on training templates running (`runs/pilot/run.log`); task counts cut to 27 per model (model choice) and 54 (main runs) to stay near four hours. No ceiling or headroom figure yet.
-- Extended event-log data engineer (brief `briefs/stage3c_data_eventlogs_extended.md`): more and larger logs, next-activity and remaining-time tasks for every log.
 - Waiting to launch (machine is busy): extended agent-side data engineer (brief `briefs/stage3e_data_agent_extended.md`): Nebius SWE-rebench OpenHands trajectories for H5, the WorkBench authors' published runs for H2, BFCL multi-turn data for the second live benchmark. Launch when a CPU job finishes.
 - H5 monitoring engineer (brief `briefs/stage7_h5_monitoring.md`): JEPA prediction-error score on the first k steps of MAADBench-Full runs, development rooms only. Design and split fixed in `PREREGISTRATION.md` 12.1 beforehand.
 - References engineer (brief `briefs/stage12_references.md`): `paper/refs.bib`, `scripts/check_refs.py`, `make refs`.

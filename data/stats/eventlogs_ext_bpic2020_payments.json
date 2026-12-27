@@ -1,0 +1,134 @@
+{
+  "dataset": "bpic2020_payments",
+  "cases": 6886,
+  "events": 36796,
+  "activities": 19,
+  "resources": 2,
+  "events_without_resource": 0,
+  "first_event": "2017-01-09T08:17:18+00:00",
+  "last_event": "2019-08-08T12:57:18+00:00",
+  "case_length": {
+    "q0": 1.0,
+    "q25": 5.0,
+    "q50": 5.0,
+    "q75": 6.0,
+    "q90": 6.0,
+    "q99": 11.0,
+    "q100": 20.0
+  },
+  "case_duration_days": {
+    "q0": 0.0,
+    "q25": 6.028,
+    "q50": 8.152,
+    "q75": 13.335,
+    "q90": 21.302,
+    "q99": 71.186,
+    "q100": 405.993
+  },
+  "split": {
+    "val_start": "2018-06-21T12:23:54+00:00",
+    "test_start": "2018-09-14T11:15:07+00:00",
+    "test_end": "2018-11-22T13:53:52+00:00",
+    "first_month": null,
+    "last_month": "2018-12",
+    "max_days": 28.86,
+    "max_days_source": "published",
+    "max_days_from_search": 29.1051,
+    "train_plus_val_pool_from_search": 4504,
+    "cases_total": 6886,
+    "cases_after_outlier_months": 6593,
+    "removed_starts_too_early": 0,
+    "removed_ends_too_late": 293,
+    "removed_too_long": 312,
+    "removed_starts_in_final_window": 494,
+    "dropped_overlaps_validation": 157,
+    "train": 3438,
+    "val": 899,
+    "test": 1293,
+    "train_plus_val_pool": 4494,
+    "test_cases_started_before_test_start": 135,
+    "test_cases_running_past_test_end": 171,
+    "source": "published",
+    "published_train_test_short_long": [
+      4494,
+      1293,
+      135,
+      171
+    ]
+  },
+  "events_tied_with_previous": 0.0005,
+  "usable": true,
+  "max_prefix": 6,
+  "outcomes": {},
+  "next_activity": {
+    "splits": {
+      "train": {
+        "cases": 3438,
+        "prefixes": 16940,
+        "label_budget": {
+          "0.01": 34,
+          "0.1": 343,
+          "1": 3438
+        }
+      },
+      "val": {
+        "cases": 899,
+        "prefixes": 4644,
+        "label_budget": {
+          "0.01": 8,
+          "0.1": 89,
+          "1": 899
+        }
+      },
+      "test": {
+        "cases": 1272,
+        "prefixes": 5988
+      }
+    },
+    "classes_in_training_with_end": 17,
+    "classes_not_in_training": {
+      "val": 0,
+      "test": 1
+    },
+    "majority_class": "<end of case>",
+    "majority_share_training": 0.1891,
+    "majority_accuracy_validation": 0.1817,
+    "end_share_training": 0.1891
+  },
+  "remaining_time": {
+    "splits": {
+      "train": {
+        "cases": 3438,
+        "prefixes": 16940,
+        "label_budget": {
+          "0.01": 34,
+          "0.1": 343,
+          "1": 3438
+        }
+      },
+      "val": {
+        "cases": 899,
+        "prefixes": 4644,
+        "label_budget": {
+          "0.01": 8,
+          "0.1": 89,
+          "1": 899
+        }
+      },
+      "test": {
+        "cases": 1272,
+        "prefixes": 5988
+      }
+    },
+    "training_days": {
+      "median": 4.416,
+      "mean": 5.597
+    },
+    "validation_days": {
+      "median": 5.238,
+      "mean": 6.489
+    },
+    "median_floor_mae_training": 3.798,
+    "median_floor_mae_validation": 4.5
+  }
+}

@@ -18,7 +18,7 @@ data:
 
 # The extended set of logs (data/README_extended.md). Reports, and fails on, any file it cannot get.
 data-ext:
-	uv run python scripts/download_data_ext.py
+	uv run python scripts/download_data_ext.py hospital_billing bpic2019 bpic2015 bpic2020_domestic bpic2020_international bpic2020_prepaid bpic2020_payments bpic2020_permits bpic2018 bpic2011
 	uv run python scripts/data_stats_ext.py
 
 experiments:

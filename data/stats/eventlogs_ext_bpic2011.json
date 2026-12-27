@@ -1,0 +1,325 @@
+{
+  "dataset": "bpic2011",
+  "cases": 1143,
+  "events": 150291,
+  "activities": 624,
+  "resources": 42,
+  "events_without_resource": 16,
+  "first_event": "2005-01-02T23:00:00+00:00",
+  "last_event": "2008-03-19T23:00:00+00:00",
+  "case_length": {
+    "q0": 1.0,
+    "q25": 8.0,
+    "q50": 55.0,
+    "q75": 169.0,
+    "q90": 338.0,
+    "q99": 979.08,
+    "q100": 1814.0
+  },
+  "case_duration_days": {
+    "q0": 0.0,
+    "q25": 66.0,
+    "q50": 333.0,
+    "q75": 693.5,
+    "q90": 868.0,
+    "q99": 1113.0,
+    "q100": 1156.0
+  },
+  "split": {
+    "val_start": "2005-03-29T23:00:00+00:00",
+    "test_start": "2005-05-31T23:00:00+00:00",
+    "test_end": "2005-06-29T23:00:00+00:00",
+    "first_month": null,
+    "last_month": null,
+    "max_days": 994.0,
+    "max_days_source": "searched",
+    "max_days_from_search": 994.0,
+    "train_plus_val_pool_from_search": 31,
+    "cases_total": 1143,
+    "cases_after_outlier_months": 1143,
+    "removed_starts_too_early": 0,
+    "removed_ends_too_late": 0,
+    "removed_too_long": 55,
+    "removed_starts_in_final_window": 845,
+    "dropped_overlaps_validation": 11,
+    "train": 13,
+    "val": 7,
+    "test": 212,
+    "train_plus_val_pool": 31,
+    "test_cases_started_before_test_start": 163,
+    "test_cases_running_past_test_end": 197,
+    "source": "searched"
+  },
+  "events_tied_with_previous": 0.8677,
+  "usable": false,
+  "max_prefix": 40,
+  "outcomes": {
+    "tumor_marker": {
+      "cases": 1143,
+      "positive_share": 0.4024,
+      "published_cases_and_share": [
+        1140,
+        0.4
+      ],
+      "unlabelled_cases": 0,
+      "cases_without_usable_prefix": 328,
+      "usable_events_per_case": {
+        "q0": 0.0,
+        "q25": 0.0,
+        "q50": 5.0,
+        "q75": 34.0,
+        "q90": 158.8,
+        "q99": 582.72,
+        "q100": 1814.0
+      },
+      "splits": {
+        "train": {
+          "cases": 7,
+          "positive_cases": 0,
+          "prefixes": 206,
+          "labelled_cases_without_usable_prefix": 6,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 0,
+            "1": 7
+          }
+        },
+        "val": {
+          "cases": 7,
+          "positive_cases": 1,
+          "prefixes": 19,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 0,
+            "1": 7
+          }
+        },
+        "test": {
+          "cases": 84,
+          "positive_cases": 16,
+          "prefixes": 1079,
+          "labelled_cases_without_usable_prefix": 128
+        }
+      }
+    },
+    "cea_followed": {
+      "cases": 1143,
+      "positive_share": 0.783,
+      "published_cases_and_share": [
+        1140,
+        0.78
+      ],
+      "unlabelled_cases": 0,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 1.0,
+        "q25": 8.0,
+        "q50": 55.0,
+        "q75": 169.0,
+        "q90": 338.0,
+        "q99": 979.08,
+        "q100": 1814.0
+      },
+      "splits": {
+        "train": {
+          "cases": 13,
+          "positive_cases": 11,
+          "prefixes": 766,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 1,
+            "1": 13
+          }
+        },
+        "val": {
+          "cases": 7,
+          "positive_cases": 7,
+          "prefixes": 83,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 0,
+            "1": 7
+          }
+        },
+        "test": {
+          "cases": 118,
+          "positive_cases": 95,
+          "prefixes": 2691,
+          "labelled_cases_without_usable_prefix": 94
+        }
+      }
+    },
+    "no_biopsy_until_squamous": {
+      "cases": 1143,
+      "positive_share": 0.2266,
+      "published_cases_and_share": [
+        1121,
+        0.23
+      ],
+      "unlabelled_cases": 0,
+      "cases_without_usable_prefix": 265,
+      "usable_events_per_case": {
+        "q0": 0.0,
+        "q25": 2.0,
+        "q50": 7.0,
+        "q75": 44.0,
+        "q90": 162.8,
+        "q99": 639.18,
+        "q100": 1368.0
+      },
+      "splits": {
+        "train": {
+          "cases": 11,
+          "positive_cases": 0,
+          "prefixes": 697,
+          "labelled_cases_without_usable_prefix": 2,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 1,
+            "1": 11
+          }
+        },
+        "val": {
+          "cases": 7,
+          "positive_cases": 1,
+          "prefixes": 19,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 0,
+            "1": 7
+          }
+        },
+        "test": {
+          "cases": 84,
+          "positive_cases": 5,
+          "prefixes": 1153,
+          "labelled_cases_without_usable_prefix": 128
+        }
+      }
+    },
+    "big_resection": {
+      "cases": 1143,
+      "positive_share": 0.2808,
+      "published_cases_and_share": [
+        1140,
+        0.28
+      ],
+      "unlabelled_cases": 0,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 1.0,
+        "q25": 8.0,
+        "q50": 41.0,
+        "q75": 70.0,
+        "q90": 209.4,
+        "q99": 776.02,
+        "q100": 1432.0
+      },
+      "splits": {
+        "train": {
+          "cases": 13,
+          "positive_cases": 3,
+          "prefixes": 511,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 1,
+            "1": 13
+          }
+        },
+        "val": {
+          "cases": 7,
+          "positive_cases": 0,
+          "prefixes": 83,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 0,
+            "1": 7
+          }
+        },
+        "test": {
+          "cases": 110,
+          "positive_cases": 16,
+          "prefixes": 2082,
+          "labelled_cases_without_usable_prefix": 102
+        }
+      }
+    }
+  },
+  "next_activity": {
+    "splits": {
+      "train": {
+        "cases": 13,
+        "prefixes": 322,
+        "label_budget": {
+          "0.01": 0,
+          "0.1": 1,
+          "1": 13
+        }
+      },
+      "val": {
+        "cases": 7,
+        "prefixes": 56,
+        "label_budget": {
+          "0.01": 0,
+          "0.1": 0,
+          "1": 7
+        }
+      },
+      "test": {
+        "cases": 79,
+        "prefixes": 605
+      }
+    },
+    "classes_in_training_with_end": 65,
+    "classes_not_in_training": {
+      "val": 4,
+      "test": 30
+    },
+    "majority_class": "aanname laboratoriumonderzoek",
+    "majority_share_training": 0.1211,
+    "majority_accuracy_validation": 0.0536,
+    "end_share_training": 0.0217
+  },
+  "remaining_time": {
+    "splits": {
+      "train": {
+        "cases": 13,
+        "prefixes": 322,
+        "label_budget": {
+          "0.01": 0,
+          "0.1": 1,
+          "1": 13
+        }
+      },
+      "val": {
+        "cases": 7,
+        "prefixes": 56,
+        "label_budget": {
+          "0.01": 0,
+          "0.1": 0,
+          "1": 7
+        }
+      },
+      "test": {
+        "cases": 79,
+        "prefixes": 605
+      }
+    },
+    "training_days": {
+      "median": 23.0,
+      "mean": 22.814
+    },
+    "validation_days": {
+      "median": 18.0,
+      "mean": 13.214
+    },
+    "median_floor_mae_training": 10.093,
+    "median_floor_mae_validation": 10.643
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "bpic2018",
+  "cases": 43809,
+  "events": 2514266,
+  "activities": 41,
+  "first_event": "2014-05-03T22:00:00+00:00",
+  "last_event": "2018-01-19T12:03:02+00:00",
+  "case_length": {
+    "q0": 24.0,
+    "q25": 44.0,
+    "q50": 49.0,
+    "q75": 59.0,
+    "q90": 79.0,
+    "q99": 170.0,
+    "q100": 2973.0
+  },
+  "case_duration_days": {
+    "q0": 113.76,
+    "q25": 246.698,
+    "q50": 266.652,
+    "q75": 304.38,
+    "q90": 622.378,
+    "q99": 903.602,
+    "q100": 1011.401
+  },
+  "events_tied_with_previous": 0.0819,
+  "usable": false,
+  "split": null,
+  "split_error": "no training cases finish before the test period"
+}

@@ -1,0 +1,275 @@
+{
+  "dataset": "sepsis",
+  "cases": 1050,
+  "events": 15214,
+  "activities": 16,
+  "resources": 26,
+  "events_without_resource": 0,
+  "first_event": "2013-11-07T07:18:29+00:00",
+  "last_event": "2015-06-05T10:25:11+00:00",
+  "case_length": {
+    "q0": 3.0,
+    "q25": 9.0,
+    "q50": 13.0,
+    "q75": 16.0,
+    "q90": 23.0,
+    "q99": 51.51,
+    "q100": 185.0
+  },
+  "case_duration_days": {
+    "q0": 0.001,
+    "q25": 0.643,
+    "q50": 5.343,
+    "q75": 17.997,
+    "q90": 92.734,
+    "q99": 298.435,
+    "q100": 422.324
+  },
+  "split": {
+    "val_start": "2014-07-08T21:19:10+00:00",
+    "test_start": "2014-09-18T20:24:34+00:00",
+    "test_end": "2014-11-23T16:32:06+00:00",
+    "first_month": null,
+    "last_month": null,
+    "max_days": 165.0442,
+    "max_days_source": "searched",
+    "max_days_from_search": 165.0442,
+    "train_plus_val_pool_from_search": 632,
+    "cases_total": 1050,
+    "cases_after_outlier_months": 1050,
+    "removed_starts_too_early": 0,
+    "removed_ends_too_late": 0,
+    "removed_too_long": 51,
+    "removed_starts_in_final_window": 140,
+    "dropped_overlaps_validation": 27,
+    "train": 478,
+    "val": 127,
+    "test": 227,
+    "train_plus_val_pool": 632,
+    "test_cases_started_before_test_start": 55,
+    "test_cases_running_past_test_end": 46
+  },
+  "events_tied_with_previous": 0.2923,
+  "usable": true,
+  "max_prefix": 22,
+  "outcomes": {
+    "return_28d": {
+      "cases": 782,
+      "positive_share": 0.1419,
+      "published_cases_and_share": [
+        754,
+        0.14
+      ],
+      "unlabelled_cases": 268,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 5.0,
+        "q25": 12.0,
+        "q50": 14.0,
+        "q75": 17.0,
+        "q90": 25.0,
+        "q99": 58.38,
+        "q100": 185.0
+      },
+      "splits": {
+        "train": {
+          "cases": 334,
+          "positive_cases": 55,
+          "prefixes": 5451,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 3,
+            "0.1": 33,
+            "1": 334
+          }
+        },
+        "val": {
+          "cases": 87,
+          "positive_cases": 13,
+          "prefixes": 1374,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 8,
+            "1": 87
+          }
+        },
+        "test": {
+          "cases": 145,
+          "positive_cases": 22,
+          "prefixes": 2151,
+          "labelled_cases_without_usable_prefix": 35
+        }
+      }
+    },
+    "intensive_care": {
+      "cases": 782,
+      "positive_share": 0.1368,
+      "published_cases_and_share": [
+        782,
+        0.14
+      ],
+      "unlabelled_cases": 268,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 4.0,
+        "q25": 10.0,
+        "q50": 12.0,
+        "q75": 14.75,
+        "q90": 18.9,
+        "q99": 29.0,
+        "q100": 60.0
+      },
+      "splits": {
+        "train": {
+          "cases": 334,
+          "positive_cases": 42,
+          "prefixes": 4296,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 3,
+            "0.1": 33,
+            "1": 334
+          }
+        },
+        "val": {
+          "cases": 87,
+          "positive_cases": 10,
+          "prefixes": 1101,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 8,
+            "1": 87
+          }
+        },
+        "test": {
+          "cases": 132,
+          "positive_cases": 14,
+          "prefixes": 1641,
+          "labelled_cases_without_usable_prefix": 48
+        }
+      }
+    },
+    "release_not_a": {
+      "cases": 782,
+      "positive_share": 0.1419,
+      "published_cases_and_share": [
+        782,
+        0.14
+      ],
+      "unlabelled_cases": 268,
+      "cases_without_usable_prefix": 0,
+      "usable_events_per_case": {
+        "q0": 4.0,
+        "q25": 11.0,
+        "q50": 13.0,
+        "q75": 16.0,
+        "q90": 24.0,
+        "q99": 57.38,
+        "q100": 184.0
+      },
+      "splits": {
+        "train": {
+          "cases": 334,
+          "positive_cases": 51,
+          "prefixes": 5114,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 3,
+            "0.1": 33,
+            "1": 334
+          }
+        },
+        "val": {
+          "cases": 87,
+          "positive_cases": 12,
+          "prefixes": 1287,
+          "labelled_cases_without_usable_prefix": 0,
+          "label_budget": {
+            "0.01": 0,
+            "0.1": 8,
+            "1": 87
+          }
+        },
+        "test": {
+          "cases": 138,
+          "positive_cases": 24,
+          "prefixes": 2017,
+          "labelled_cases_without_usable_prefix": 42
+        }
+      }
+    }
+  },
+  "next_activity": {
+    "splits": {
+      "train": {
+        "cases": 478,
+        "prefixes": 6026,
+        "label_budget": {
+          "0.01": 4,
+          "0.1": 47,
+          "1": 478
+        }
+      },
+      "val": {
+        "cases": 127,
+        "prefixes": 1553,
+        "label_budget": {
+          "0.01": 1,
+          "0.1": 12,
+          "1": 127
+        }
+      },
+      "test": {
+        "cases": 208,
+        "prefixes": 2240
+      }
+    },
+    "classes_in_training_with_end": 17,
+    "classes_not_in_training": {
+      "val": 0,
+      "test": 0
+    },
+    "majority_class": "Leucocytes",
+    "majority_share_training": 0.2096,
+    "majority_accuracy_validation": 0.208,
+    "end_share_training": 0.072
+  },
+  "remaining_time": {
+    "splits": {
+      "train": {
+        "cases": 478,
+        "prefixes": 6026,
+        "label_budget": {
+          "0.01": 4,
+          "0.1": 47,
+          "1": 478
+        }
+      },
+      "val": {
+        "cases": 127,
+        "prefixes": 1553,
+        "label_budget": {
+          "0.01": 1,
+          "0.1": 12,
+          "1": 127
+        }
+      },
+      "test": {
+        "cases": 208,
+        "prefixes": 2240
+      }
+    },
+    "training_days": {
+      "median": 5.078,
+      "mean": 14.236
+    },
+    "validation_days": {
+      "median": 4.822,
+      "mean": 6.777
+    },
+    "median_floor_mae_training": 12.47,
+    "median_floor_mae_validation": 5.084
+  }
+}

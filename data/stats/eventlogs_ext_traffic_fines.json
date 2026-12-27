@@ -1,0 +1,177 @@
+{
+  "dataset": "traffic_fines",
+  "cases": 150370,
+  "events": 561470,
+  "activities": 11,
+  "resources": 148,
+  "events_without_resource": 410545,
+  "first_event": "1999-12-31T23:00:00+00:00",
+  "last_event": "2013-06-17T22:00:00+00:00",
+  "case_length": {
+    "q0": 2.0,
+    "q25": 2.0,
+    "q50": 5.0,
+    "q75": 5.0,
+    "q90": 5.0,
+    "q99": 6.0,
+    "q100": 20.0
+  },
+  "case_duration_days": {
+    "q0": 0.0,
+    "q25": 12.0,
+    "q50": 198.042,
+    "q75": 605.042,
+    "q90": 787.0,
+    "q99": 1232.326,
+    "q100": 4372.0
+  },
+  "split": {
+    "val_start": "2006-02-04T23:00:00+00:00",
+    "test_start": "2008-07-07T22:00:00+00:00",
+    "test_end": "2010-08-31T22:00:00+00:00",
+    "first_month": null,
+    "last_month": null,
+    "max_days": 1021.0,
+    "max_days_source": "searched",
+    "max_days_from_search": 1021.0,
+    "train_plus_val_pool_from_search": 92071,
+    "cases_total": 150370,
+    "cases_after_outlier_months": 150370,
+    "removed_starts_too_early": 0,
+    "removed_ends_too_late": 0,
+    "removed_too_long": 4653,
+    "removed_starts_in_final_window": 17184,
+    "dropped_overlaps_validation": 11366,
+    "train": 62290,
+    "val": 18415,
+    "test": 36462,
+    "train_plus_val_pool": 92071,
+    "test_cases_started_before_test_start": 10754,
+    "test_cases_running_past_test_end": 12611
+  },
+  "events_tied_with_previous": 0.0214,
+  "usable": true,
+  "max_prefix": 6,
+  "outcomes": {
+    "credit_collection": {
+      "cases": 129615,
+      "positive_share": 0.4553,
+      "published_cases_and_share": [
+        129615,
+        0.46
+      ],
+      "unlabelled_cases": 20755,
+      "cases_without_usable_prefix": 4809,
+      "usable_events_per_case": {
+        "q0": 0.0,
+        "q25": 1.0,
+        "q50": 4.0,
+        "q75": 4.0,
+        "q90": 4.0,
+        "q99": 6.0,
+        "q100": 9.0
+      },
+      "splits": {
+        "train": {
+          "cases": 52446,
+          "positive_cases": 23956,
+          "prefixes": 149915,
+          "labelled_cases_without_usable_prefix": 1725,
+          "label_budget": {
+            "0.01": 524,
+            "0.1": 5244,
+            "1": 52446
+          }
+        },
+        "val": {
+          "cases": 12459,
+          "positive_cases": 15,
+          "prefixes": 22226,
+          "labelled_cases_without_usable_prefix": 1347,
+          "label_budget": {
+            "0.01": 124,
+            "0.1": 1245,
+            "1": 12459
+          }
+        },
+        "test": {
+          "cases": 22491,
+          "positive_cases": 10296,
+          "prefixes": 56046,
+          "labelled_cases_without_usable_prefix": 9183
+        }
+      }
+    }
+  },
+  "next_activity": {
+    "splits": {
+      "train": {
+        "cases": 62290,
+        "prefixes": 229781,
+        "label_budget": {
+          "0.01": 622,
+          "0.1": 6229,
+          "1": 62290
+        }
+      },
+      "val": {
+        "cases": 18415,
+        "prefixes": 47023,
+        "label_budget": {
+          "0.01": 184,
+          "0.1": 1841,
+          "1": 18415
+        }
+      },
+      "test": {
+        "cases": 36400,
+        "prefixes": 85428
+      }
+    },
+    "classes_in_training_with_end": 11,
+    "classes_not_in_training": {
+      "val": 0,
+      "test": 0
+    },
+    "majority_class": "<end of case>",
+    "majority_share_training": 0.2691,
+    "majority_accuracy_validation": 0.3889,
+    "end_share_training": 0.2691
+  },
+  "remaining_time": {
+    "splits": {
+      "train": {
+        "cases": 62290,
+        "prefixes": 229781,
+        "label_budget": {
+          "0.01": 622,
+          "0.1": 6229,
+          "1": 62290
+        }
+      },
+      "val": {
+        "cases": 18415,
+        "prefixes": 47023,
+        "label_budget": {
+          "0.01": 184,
+          "0.1": 1841,
+          "1": 18415
+        }
+      },
+      "test": {
+        "cases": 36400,
+        "prefixes": 85428
+      }
+    },
+    "training_days": {
+      "median": 143.042,
+      "mean": 250.488
+    },
+    "validation_days": {
+      "median": 4.0,
+      "mean": 68.848
+    },
+    "median_floor_mae_training": 227.048,
+    "median_floor_mae_validation": 126.282
+  }
+}
